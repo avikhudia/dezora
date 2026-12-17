@@ -1,0 +1,28 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600;700;800&display=swap");
+@import "./components/Loader.css";
+@import "./components/Course page/CourseCommon.css";
+@import "./components/Services page/ServiceCommon.css";
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  min-height: 100%;
+  max-width: 100%;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: #f5f6f3;
+  color: #171a1d;
+  overflow-x: hidden;
+  position: relative;
+  width: 100%;
+}

@@ -1,0 +1,370 @@
+/* =====================================================
+   DEZORA TECHNOLOGIES - FOOTER (HOMEPAGE LUXURY THEME)
+   ===================================================== */
+
+.dz-footer-main {
+  background: #0b0d10;
+  color: #ffffff;
+  padding: 80px 0 35px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  position: relative;
+  overflow: hidden;
+}
+
+.dz-footer-container {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.dz-footer-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 0.9fr 1fr 1.3fr;
+  gap: 48px;
+  align-items: start;
+}
+
+@media (max-width: 1100px) {
+  .dz-footer-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+  }
+}
+
+@media (max-width: 640px) {
+  .dz-footer-grid {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+}
+
+/* BRAND COLUMN */
+.dz-footer-logo-link {
+  display: inline-block;
+  margin-bottom: 22px;
+  background: #ffffff;
+  padding: 6px 14px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+.dz-footer-logo-img {
+  height: 44px;
+  width: auto;
+  max-width: 190px;
+  display: block;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+}
+
+.dz-footer-desc {
+  font-size: 14.5px;
+  line-height: 1.7;
+  color: #8b9398;
+  margin-bottom: 28px;
+  max-width: 360px;
+}
+
+.dz-footer-socials {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.dz-social-btn {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  color: #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 15px;
+  text-decoration: none;
+  transition: all 0.3s cubic-bezier(0.2, 1, 0.3, 1);
+}
+
+.dz-social-btn:hover {
+  background: #ffffff;
+  color: #0b0d10;
+  transform: translateY(-3px);
+  border-color: #ffffff;
+  box-shadow: 0 6px 20px rgba(255, 255, 255, 0.15);
+}
+
+/* FOOTER TITLES */
+.dz-footer-title {
+  font-size: 17px;
+  font-weight: 700;
+  color: #ffffff;
+  margin-bottom: 26px;
+  letter-spacing: -0.2px;
+  position: relative;
+  padding-bottom: 12px;
+}
+
+.dz-footer-title::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 32px;
+  height: 2px;
+  background: #ffffff;
+  border-radius: 2px;
+}
+
+/* LINKS */
+.dz-footer-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.dz-footer-links li a {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  color: #8b9398;
+  font-size: 14.5px;
+  text-decoration: none;
+  transition: all 0.25s ease;
+  font-weight: 500;
+}
+
+.dz-chevron {
+  font-size: 10px;
+  color: #6f777c;
+  transition: transform 0.25s ease, color 0.25s ease;
+}
+
+.dz-footer-links li a:hover {
+  color: #ffffff;
+  transform: translateX(4px);
+}
+
+.dz-footer-links li a:hover .dz-chevron {
+  color: #ffffff;
+}
+
+.dz-verify-link {
+  color: #ffffff !important;
+  font-weight: 600 !important;
+}
+
+.dz-shield-icon {
+  color: #2f6df6;
+  font-size: 14px;
+}
+
+/* STAY CONNECTED / NEWSLETTER */
+.dz-footer-sub-text {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #8b9398;
+  margin-bottom: 20px;
+}
+
+.dz-newsletter-box {
+  display: flex;
+  align-items: center;
+  background: #15181c;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 50px;
+  padding: 4px 5px 4px 18px;
+  margin-bottom: 24px;
+  transition: border-color 0.25s ease;
+}
+
+.dz-newsletter-box:focus-within {
+  border-color: rgba(255, 255, 255, 0.4);
+}
+
+.dz-newsletter-input {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: #ffffff;
+  font-size: 14px;
+  flex: 1;
+  padding: 8px 0;
+  font-family: inherit;
+}
+
+.dz-newsletter-input::placeholder {
+  color: #6f777c;
+}
+
+.dz-newsletter-btn {
+  background: #ffffff;
+  color: #0b0d10;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 50px;
+  font-weight: 700;
+  font-size: 13.5px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  white-space: nowrap;
+}
+
+.dz-newsletter-btn:hover {
+  background: #e2e8f0;
+  transform: scale(1.02);
+}
+
+.dz-newsletter-success {
+  display: block;
+  font-size: 13px;
+  color: #10b981;
+  margin-top: -16px;
+  margin-bottom: 20px;
+}
+
+/* CONTACT LIST */
+.dz-contact-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.dz-contact-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  color: #8b9398;
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.dz-contact-item:hover {
+  color: #ffffff;
+}
+
+.dz-contact-icon {
+  font-size: 14px;
+  color: #ffffff;
+  flex-shrink: 0;
+}
+
+.dz-contact-address {
+  align-items: flex-start;
+  line-height: 1.5;
+}
+
+.dz-contact-address .dz-contact-icon {
+  margin-top: 3px;
+}
+
+/* BOTTOM COPYRIGHT BAR */
+.dz-footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  margin-top: 50px;
+  padding-top: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 13.5px;
+  color: #6f777c;
+}
+
+.dz-copyright {
+  line-height: 1.5;
+}
+
+.dz-copyright strong {
+  color: #cbd5e1;
+  font-weight: 700;
+}
+
+.dz-legal-links {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.dz-legal-links a {
+  color: #6f777c;
+  text-decoration: none;
+  transition: color 0.2s ease;
+  white-space: nowrap;
+}
+
+.dz-legal-links a:hover {
+  color: #ffffff;
+}
+
+@media (max-width: 768px) {
+  .dz-footer-main {
+    padding: 60px 0 70px;
+  }
+
+  .dz-footer-container {
+    padding: 0 16px;
+  }
+
+  .dz-footer-bottom {
+    flex-direction: column;
+    text-align: center;
+    gap: 14px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 40px;
+  }
+
+  .dz-copyright {
+    text-align: center;
+    width: 100%;
+    font-size: 13px;
+  }
+
+  .dz-legal-links {
+    justify-content: center;
+    gap: 10px 18px;
+    width: 100%;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 480px) {
+  .dz-footer-main {
+    padding: 45px 0 65px;
+  }
+
+  .dz-newsletter-box {
+    border-radius: 16px;
+    padding: 6px 6px 6px 14px;
+    gap: 8px;
+  }
+
+  .dz-newsletter-input {
+    min-width: 0;
+    font-size: 13px;
+  }
+
+  .dz-newsletter-btn {
+    padding: 9px 15px;
+    font-size: 12.5px;
+  }
+
+  .dz-footer-desc,
+  .dz-footer-sub-text,
+  .dz-contact-item {
+    font-size: 13.5px;
+  }
+
+  .dz-legal-links {
+    gap: 8px 14px;
+    font-size: 12.5px;
+  }
+}
