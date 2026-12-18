@@ -75,7 +75,7 @@ function BasicComputerCourse() {
 
             <div className="dz-course-badge">
               <span className="pulse-dot"></span>
-              DEZORA INSTITUTE • ESSENTIAL DIGITAL SKILLS
+              DEZORA TECHNOLOGIES • ESSENTIAL DIGITAL SKILLS
             </div>
 
             <h1 className="dz-course-title">

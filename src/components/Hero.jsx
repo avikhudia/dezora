@@ -52,7 +52,7 @@ const Hero = () => {
       id: 4,
       image: img4,
       category: "Travel",
-      title: "Smart move overseas",
+      title: "Smart Move Overseas",
       description: "Travel Community Platform.",
       link: "/services/web-development",
     },

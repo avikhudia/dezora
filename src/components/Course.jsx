@@ -53,7 +53,7 @@ const PortfolioSlider = () => {
       id: 4,
       image: img4,
       category: "Graphic Design",
-      title: "Graphic Desigen",
+      title: "Graphic Design",
       description: "Photoshop, Illustrator, Figma, Brand Identity & Commercial Creatives.",
       link: "/course/graphic-design",
     },

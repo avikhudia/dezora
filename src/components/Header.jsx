@@ -19,7 +19,7 @@ const menuData = [
     ],
   },
   {
-    title: "Course",
+    title: "Courses",
     links: [
       { label: "Web Development", href: "/course/web-development" },
       { label: "Digital Marketing", href: "/course/digital-marketing" },

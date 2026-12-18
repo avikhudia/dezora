@@ -276,131 +276,6 @@ const Co = () => {
 
       <section className="founders-section">
         <div className="container founders-container">
-          {/* =================================
-              TOP FOUNDERS VISUAL
-          ================================== */}
-          <div className="founders-visual">
-            <div className="visual-panel"></div>
-
-            {/* Left Name */}
-            <div className="founder-name left-name">
-              <span className="name-arrow"></span>
-              Narinder
-            </div>
-
-            {/* Right Name */}
-            <div className="founder-name right-name">
-              <span className="name-arrow"></span>
-              Avinash
-            </div>
-
-            {/* Founder 1 */}
-            <div className="founder-person founder-left">
-              <img
-                src="/assets/images/character.png"
-                alt="Narinder"
-                onError={(e) => {
-                  e.currentTarget.style.display = "none";
-                }}
-              />
-            </div>
-
-            {/* Founder 2 */}
-            <div className="founder-person founder-right">
-              <img
-                src="/assets/images/character.png"
-                alt="Avinash"
-                onError={(e) => {
-                  e.currentTarget.style.display = "none";
-                }}
-              />
-            </div>
-
-            {/* Premium Rotating Center Badge */}
-            <div
-              className="co-creative-badge"
-              style={{
-                position: "absolute",
-                zIndex: 8,
-                top: "50%",
-                left: "50%",
-                transform: "translate(-50%, -50%)",
-                borderRadius: "50%",
-                background: "#0b0d10",
-                border: "4px solid #ffffff",
-                display: "flex",
-                alignItems: "center",
-                justifyContent: "center",
-              }}
-            >
-              <svg
-                className="co-badge-text-ring"
-                viewBox="0 0 100 100"
-                style={{
-                  position: "absolute",
-                  inset: 0,
-                  width: "100%",
-                  height: "100%",
-                  display: "block",
-                  pointerEvents: "none",
-                }}
-              >
-                <defs>
-                  <path
-                    id="coFoundersBadgePath"
-                    d="M 50, 15
-                       a 35, 35 0 1, 1 0, 70
-                       a 35, 35 0 1, 1 0, -70"
-                  />
-                </defs>
-                <g className="co-badge-spin-group">
-                  <text
-                    className="co-badge-svg-text"
-                    fill="#ffffff"
-                    style={{
-                      fill: "#ffffff",
-                      fontSize: "7.8px",
-                      fontWeight: "750",
-                      letterSpacing: "1.6px",
-                      textTransform: "uppercase",
-                      fontFamily: "Inter, Arial, sans-serif",
-                    }}
-                  >
-                    <textPath
-                      href="#coFoundersBadgePath"
-                      startOffset="0%"
-                      textLength="214"
-                      lengthAdjust="spacing"
-                    >
-                      • DEZORA TECHNOLOGIES • DEZORA TECHNOLOGIES 
-                    </textPath>
-                  </text>
-                </g>
-              </svg>
-
-              <div
-                className="co-badge-center"
-                style={{
-                  position: "absolute",
-                  top: "50%",
-                  left: "50%",
-                  transform: "translate(-50%, -50%)",
-                  borderRadius: "50%",
-                  background: "#ffffff",
-                  color: "#0b0d10",
-                  display: "flex",
-                  alignItems: "center",
-                  justifyContent: "center",
-                }}
-              >
-                <i
-                  className="bi bi-arrow-up-right"
-                  style={{ color: "#0b0d10", display: "block" }}
-                ></i>
-              </div>
-            </div>
-          </div>
-
         {/* =================================
             INTRO TEXT
         ================================== */}
@@ -453,25 +328,21 @@ const Co = () => {
             <h3>Avinash Khudia</h3>
 
             <p>
-              <strong>Avinash Khudia</strong> is the
-              <strong> Founder &amp; CEO</strong> of
-              <strong> Dezora Technologies</strong>.
-              With over <strong>5 years of professional experience</strong>,
-              he leads the company with expertise in
-              <strong> Website Development, Custom Software Development,
-              SEO, Google Ads, Digital Marketing, Branding, Graphic Design,
-              Video Editing, UI/UX Design,</strong> and innovative digital
-              solutions. He is responsible for company strategy, client
-              success, project management, and building high-performance
-              digital experiences that help businesses grow online.
+              <strong>Avinash Khudia</strong> is the <strong>Founder &amp; CEO</strong> of <strong>Dezora Technologies</strong>.
+              With over <strong>5 years of professional experience</strong>, he leads the company with expertise in <strong>Website Development, Custom Software Development, SEO, Google Ads, Digital Marketing, Branding, Graphic Design, Video Editing, and UI/UX Design</strong>, and innovative digital solutions. He is responsible for company strategy, client success, project management, and building high-performance digital experiences that help businesses grow online.
             </p>
 
           </div>
 
           <div className="founder-footer">
 
-            <a href="#" className="profile-link">
-              <span>View Profile</span>
+            <a
+              href="https://www.linkedin.com/company/dezoratechnologies"
+              target="_blank"
+              rel="noreferrer"
+              className="profile-link"
+            >
+              <span>LinkedIn</span>
 
               <span className="profile-arrow">
                 <i className="bi bi-arrow-up-right"></i>
@@ -479,9 +350,11 @@ const Co = () => {
             </a>
 
             <a
-              href="#"
+              href="https://www.linkedin.com/company/dezoratechnologies"
+              target="_blank"
+              rel="noreferrer"
               className="linkedin-btn"
-              aria-label="Avinash Khudia LinkedIn"
+              aria-label="Dezora Technologies on LinkedIn"
             >
               <i className="bi bi-linkedin"></i>
             </a>
@@ -524,26 +397,21 @@ const Co = () => {
             <h3>Narinder Yadav</h3>
 
             <p>
-              <strong>Narinder Yadav</strong> is the
-              <strong> Co-Founder &amp; Director</strong> of
-              <strong> Dezora Technologies</strong>.
-              With more than <strong>5 years of industry experience</strong>,
-              he specializes in
-              <strong> Website Development, Software Solutions,
-              SEO, Digital Marketing, Branding, Business Strategy,
-              and Creative Technology Services.</strong>
-              Working closely with the leadership team, he ensures
-              quality execution, innovation, client satisfaction,
-              and sustainable business growth through reliable
-              digital solutions.
+              <strong>Narinder Yadav</strong> is the <strong>Co-Founder &amp; Director</strong> of <strong>Dezora Technologies</strong>.
+              With more than <strong>5 years of industry experience</strong>, he specializes in <strong>Website Development, Software Solutions, SEO, Digital Marketing, Branding, Business Strategy, and Creative Technology Services</strong>. Working closely with the leadership team, he ensures quality execution, innovation, client satisfaction, and sustainable business growth through reliable digital solutions.
             </p>
 
           </div>
 
           <div className="founder-footer">
 
-            <a href="#" className="profile-link">
-              <span>View Profile</span>
+            <a
+              href="https://www.linkedin.com/company/dezoratechnologies"
+              target="_blank"
+              rel="noreferrer"
+              className="profile-link"
+            >
+              <span>LinkedIn</span>
 
               <span className="profile-arrow">
                 <i className="bi bi-arrow-up-right"></i>
@@ -551,9 +419,11 @@ const Co = () => {
             </a>
 
             <a
-              href="#"
+              href="https://www.linkedin.com/company/dezoratechnologies"
+              target="_blank"
+              rel="noreferrer"
               className="linkedin-btn"
-              aria-label="Narinder Yadav LinkedIn"
+              aria-label="Dezora Technologies on LinkedIn"
             >
               <i className="bi bi-linkedin"></i>
             </a>

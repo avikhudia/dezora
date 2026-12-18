@@ -49,7 +49,7 @@ function GraphicDesigen() {
               <div className="wdx-breadcrumb">
                 <a href="/">Home</a>
                 <i className="bi bi-chevron-right"></i>
-                <a href="/services">Services</a>
+                <a href="/#services">Services</a>
                 <i className="bi bi-chevron-right"></i>
                 <span>Graphic Design</span>
               </div>

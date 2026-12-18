@@ -47,7 +47,7 @@ const testimonialsData = [
     code: "04",
     avatar: "VS",
     name: "Vishal Singh",
-    role: "Dezora Institute Learner",
+    role: "Dezora Technologies Learner",
     rating: "5.0",
     quote:
       "The training is practical and easy to follow. I worked with real tools and projects instead of only learning theory from slides.",

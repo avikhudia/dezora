@@ -75,7 +75,7 @@ function DigitalMarketingCourse() {
 
             <div className="dz-course-badge">
               <span className="pulse-dot"></span>
-              DEZORA INSTITUTE • HIGH-DEMAND CAREER
+              DEZORA TECHNOLOGIES • HIGH-DEMAND CAREER
             </div>
 
             <h1 className="dz-course-title">

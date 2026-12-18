@@ -332,7 +332,7 @@ const Services = () => {
               {/* Featured Badge */}
               <div className="dzsvc-featured-badge">
                 <span></span>
-                DEZORA INSTITUTE
+                DEZORA TECHNOLOGIES
               </div>
 
 

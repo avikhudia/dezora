@@ -75,7 +75,7 @@ function GraphicDesignCourse() {
 
             <div className="dz-course-badge">
               <span className="pulse-dot"></span>
-              DEZORA INSTITUTE • CREATIVE DESIGN LAB
+              DEZORA TECHNOLOGIES • CREATIVE DESIGN LAB
             </div>
 
             <h1 className="dz-course-title">

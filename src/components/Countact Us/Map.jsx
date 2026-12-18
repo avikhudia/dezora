@@ -58,7 +58,7 @@ const Map = () => {
           <div className="dzmap-map-wrap">
 
             <iframe
-              src="https://www.google.com/maps?q=Abohar,Punjab,India&z=14&output=embed"
+              src="https://www.google.com/maps?q=South+Avenue,+Street+No.+5,+Abohar,+Punjab+152116&z=16&output=embed"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
               title="Dezora Technologies Office Location"
@@ -96,7 +96,7 @@ const Map = () => {
 
               <div>
                 <small>DEZORA TECHNOLOGIES</small>
-                <strong>Abohar, Punjab</strong>
+                <strong>Street No. 5, Abohar</strong>
               </div>
 
               <span className="dzmap-floating-arrow">
@@ -162,8 +162,8 @@ const Map = () => {
 
               <div>
                 <small>OFFICE ADDRESS</small>
-                <strong>Abohar, Punjab</strong>
-                <span>India</span>
+                <strong>South Avenue, Street No. 5</strong>
+                <span>Abohar, Punjab - 152116</span>
               </div>
 
             </div>
@@ -187,7 +187,7 @@ const Map = () => {
             </div>
 
             <a
-              href="https://www.google.com/maps/search/?api=1&query=Abohar+Punjab"
+              href="https://www.google.com/maps/search/?api=1&query=South+Avenue,+Street+No.+5,+Abohar,+Punjab+152116"
               target="_blank"
               rel="noopener noreferrer"
               className="dzmap-direction-btn"
@@ -234,7 +234,7 @@ const Map = () => {
 
       <div className="dzmap-quick-divider"></div>
 
-      <a href="mailto:hello@dezora.in" className="dzmap-quick-item">
+      <a href="mailto:info@dezoratechnologies.com" className="dzmap-quick-item">
 
         <span className="dzmap-quick-icon">
           <i className="bi bi-envelope"></i>
@@ -242,7 +242,7 @@ const Map = () => {
 
         <div>
           <small>EMAIL US</small>
-          <strong>hello@dezora.in</strong>
+          <strong>info@dezoratechnologies.com</strong>
         </div>
 
         <i className="bi bi-arrow-up-right dzmap-quick-arrow"></i>

@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 import "./OurSolution.css";
 
@@ -269,13 +270,13 @@ const DztSuccessSection = () => {
               <strong>Let's Build Something Amazing.</strong>
             </div>
 
-            <a
-              href="#contact"
+            <Link
+              to="/contact"
               className="dzt-circle-btn"
               aria-label="Contact Dezora Technologies"
             >
               <i className="bi bi-arrow-up-right"></i>
-            </a>
+            </Link>
 
           </div>
 
