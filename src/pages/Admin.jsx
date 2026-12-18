@@ -37,7 +37,24 @@ function formatReference(value, prefix) {
   if (!normalized || /^(DT|DZ|DEZ)/.test(normalized)) return normalized;
   return `${prefix}${normalized.replace(/\s+/g, "")}`;
 }
-
+function nextSeriesId(values, defaultPrefix, defaultNumber) {
+  let maxNum = 0;
+  let prefix = defaultPrefix;
+  let padLength = String(defaultNumber).length;
+  for (const val of values) {
+    const match = String(val || "").trim().toUpperCase().match(/^([A-Z]*)(\d+)$/);
+    if (match) {
+      const num = parseInt(match[2], 10);
+      if (num > maxNum) {
+        maxNum = num;
+        if (match[1]) prefix = match[1];
+        padLength = match[2].length;
+      }
+    }
+  }
+  const nextNum = maxNum > 0 ? maxNum + 1 : defaultNumber;
+  return `${prefix}${String(nextNum).padStart(padLength, "0")}`;
+}
 async function readResponse(response) {
   const data = await response.json().catch(() => ({}));
   if (!response.ok) throw new Error(data.error || "The request could not be completed.");
@@ -148,7 +165,11 @@ function AdminDashboard({ admin, csrfToken, onLogout, onProfileUpdate }) {
   }, [query, refresh]);
 
   function resetForm() {
-    setForm(emptyForm);
+    setForm({
+      ...emptyForm,
+      certificate_id: nextSeriesId(records.map((r) => r.certificate_id), "DTB", 1001),
+      student_id: nextSeriesId(records.map((r) => r.student_id), "DT", 2026001),
+    });
     setStudentPhoto(null);
     setRemoveStudentPhoto(false);
     setEditingId("");
@@ -324,7 +345,18 @@ function AdminDashboard({ admin, csrfToken, onLogout, onProfileUpdate }) {
   useEffect(() => {
     if (currentPath === "/admin" || currentPath === "/admin/login") navigate("/admin/dashboard", { replace: true });
   }, [currentPath, navigate]);
-
+  useEffect(() => {
+    if (isStudentForm && !editingId) {
+      setForm((current) => {
+        if (current.certificate_id || current.student_id) return current;
+        return {
+          ...current,
+          certificate_id: nextSeriesId(records.map((r) => r.certificate_id), "DTB", 1001),
+          student_id: nextSeriesId(records.map((r) => r.student_id), "DT", 2026001),
+        };
+      });
+    }
+  }, [isStudentForm, editingId, records]);
   return (
     <main className="dz-admin-shell">
       <aside className="dz-admin-sidebar">
@@ -432,10 +464,10 @@ function AdminDashboard({ admin, csrfToken, onLogout, onProfileUpdate }) {
                   <label>City<input maxLength={120} value={form.city} onChange={(event) => setForm({ ...form, city: event.target.value })} placeholder="Optional" /></label>
                   <label>Course / internship<select required value={form.course_name} onChange={(event) => setForm({ ...form, course_name: event.target.value })}><option value="">Choose a saved course</option>{availableCourses.map((courseName) => <option key={courseName} value={courseName}>{courseName}</option>)}</select></label>
                   <label>Course Duration<input required maxLength={120} value={form.internship_duration} onChange={(event) => setForm({ ...form, internship_duration: event.target.value })} placeholder="2 Month (120 Hours)" /></label>
-                  <label>Training Start Date<input required={!editingId} type="date" value={form.start_date} onChange={(event) => setForm({ ...form, start_date: event.target.value })} /></label>
-                  <label>Training End Date<input required={!editingId} type="date" value={form.end_date} onChange={(event) => setForm({ ...form, end_date: event.target.value })} /></label>
-                  <label>Training Mode<select required={!editingId} value={form.training_mode} onChange={(event) => setForm({ ...form, training_mode: event.target.value })}><option value="">Select training mode</option><option value="Offline">Offline</option><option value="Online">Online</option><option value="Hybrid">Hybrid</option></select></label>
-                  <label>Issue date<input required type="date" value={form.issue_date} onChange={(event) => setForm({ ...form, issue_date: event.target.value })} /></label>
+                 <label>Course Start Date<input required={!editingId} type="date" value={form.start_date} onChange={(event) => setForm({ ...form, start_date: event.target.value })} /></label>
+<label>Course End Date<input required={!editingId} type="date" value={form.end_date} onChange={(event) => setForm({ ...form, end_date: event.target.value })} /></label>
+<label>Course Mode<select required={!editingId} value={form.training_mode} onChange={(event) => setForm({ ...form, training_mode: event.target.value })}><option value="">Select course mode</option><option value="Offline">Offline</option><option value="Online">Online</option><option value="Hybrid">Hybrid</option></select></label>
+<label>Issue Date<input required type="date" value={form.issue_date} onChange={(event) => setForm({ ...form, issue_date: event.target.value })} /></label>
                   <label className="dz-admin-form-full">Performance / Training Details<textarea maxLength={3000} rows={4} value={form.performance} onChange={(event) => setForm({ ...form, performance: event.target.value })} placeholder="Describe the internship work or skills completed" /></label>
                 </div>
                 <div className="dz-admin-form-actions"><Link className="dz-admin-cancel-link" to="/admin/students" onClick={resetForm}>Cancel</Link><button className="dz-admin-save" type="submit" disabled={busy}><i className={`bi ${editingId ? "bi-check2-circle" : "bi-plus-circle"}`} />{busy ? "Saving..." : editingId ? "Save Changes" : "Save Student Record"}</button></div>

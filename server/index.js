@@ -268,6 +268,9 @@ app.get("/api/admin/certificates", requireAdmin, async (req, res, next) => {
         [like, like, like, like, like, like, like, like],
       );
     }
+        rows.sort((a, b) =>
+      String(a.certificate_id || "").localeCompare(String(b.certificate_id || ""), undefined, { numeric: true, sensitivity: "base" })
+    );
     res.json(rows);
   } catch (error) {
     next(error);

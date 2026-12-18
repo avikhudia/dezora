@@ -64,7 +64,8 @@ function VerificationRecord({ certificate, onVerifyAnother }) {
             {certificate.batch_name && <div><dt><i className="bi bi-collection" /> Assigned Batch</dt><dd>{certificate.batch_name}</dd></div>}
             <div><dt><i className="bi bi-mortarboard" /> Enrolled Program</dt><dd>{certificate.course_name}</dd></div>
             <div><dt><i className="bi bi-calendar-range" /> Course Duration</dt><dd>{certificate.internship_duration}</dd></div>
-            {(certificate.start_date || certificate.end_date) && <div><dt><i className="bi bi-calendar2-week" /> Training Period</dt><dd>{formatDate(certificate.start_date)} – {formatDate(certificate.end_date)}</dd></div>}
+            {(certificate.start_date || certificate.end_date) && <div><dt><i className="bi bi-calendar2-week" /> Course Period</dt><dd>{formatDate(certificate.start_date)} – {formatDate(certificate.end_date)}</dd></div>}
+            {certificate.training_mode && <div><dt><i className="bi bi-laptop" /> Course Mode</dt><dd>{certificate.training_mode}</dd></div>}
             {certificate.training_mode && <div><dt><i className="bi bi-laptop" /> Training Mode</dt><dd>{certificate.training_mode}</dd></div>}
             {certificate.mentor_name && <div><dt><i className="bi bi-person-workspace" /> Trainer / Course Coordinator</dt><dd>{certificate.mentor_name}</dd></div>}
             {certificate.grade && <div><dt><i className="bi bi-award" /> Grade / Distinction</dt><dd>{certificate.grade}</dd></div>}
