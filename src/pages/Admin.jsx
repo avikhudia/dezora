@@ -4,8 +4,8 @@ import dezoraLogo from "../assets/Dezora_logo.png";
 import "./Admin.css";
 
 const emptyForm = {
-  certificate_id: "",
   student_id: "",
+  certificate_id: "",
   student_name: "",
   guardian_name: "",
   city: "",
