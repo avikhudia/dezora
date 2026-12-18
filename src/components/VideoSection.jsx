@@ -208,7 +208,7 @@ const VideoSection = () => {
     <div className="item"><span>✔</span>Branding & Software Solutions</div>
   </div>
 
-  <a href="#services" className="btn">
+  <a href="/#services" className="btn">
     Explore Services →
   </a>
 

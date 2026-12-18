@@ -75,7 +75,7 @@ function WebDevelopmentCourse() {
 
             <div className="dz-course-badge">
               <span className="pulse-dot"></span>
-              DEZORA INSTITUTE • CERTIFIED COURSE
+              DEZORA TECHNOLOGIES • CERTIFIED COURSE
             </div>
 
             <h1 className="dz-course-title">

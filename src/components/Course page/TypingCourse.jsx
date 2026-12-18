@@ -75,7 +75,7 @@ function TypingCourse() {
 
             <div className="dz-course-badge">
               <span className="pulse-dot"></span>
-              DEZORA INSTITUTE • SPEED & ACCURACY CERTIFICATION
+              DEZORA TECHNOLOGIES • SPEED & ACCURACY CERTIFICATION
             </div>
 
             <h1 className="dz-course-title">

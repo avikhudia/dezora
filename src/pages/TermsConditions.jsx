@@ -368,7 +368,7 @@ const TermsConditions = () => {
                 </div>
                 <div>
                   <span style={{ color: "#64748b" }}>Location: </span>
-                  <strong style={{ color: "#1e293b" }}>Abohar, Punjab, India</strong>
+                  <strong style={{ color: "#1e293b" }}>South Avenue, Street No. 5, Abohar, Punjab - 152116</strong>
                 </div>
               </div>
               <p style={{ marginTop: "16px", fontSize: "14px", color: "#64748b", fontStyle: "italic" }}>

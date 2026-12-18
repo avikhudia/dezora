@@ -50,12 +50,11 @@
 }
 
 .dz-footer-logo-img {
-  height: 44px;
+  height: 46px;
   width: auto;
-  max-width: 190px;
+  max-width: 210px;
   display: block;
   object-fit: contain;
-  filter: brightness(0) invert(1);
 }
 
 .dz-footer-desc {
@@ -306,7 +305,7 @@
 
 @media (max-width: 768px) {
   .dz-footer-main {
-    padding: 60px 0 70px;
+    padding: 60px 0 150px;
   }
 
   .dz-footer-container {
@@ -338,7 +337,7 @@
 
 @media (max-width: 480px) {
   .dz-footer-main {
-    padding: 45px 0 65px;
+    padding: 45px 0 148px;
   }
 
   .dz-newsletter-box {

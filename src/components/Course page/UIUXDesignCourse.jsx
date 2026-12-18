@@ -75,7 +75,7 @@ function UIUXDesignCourse() {
 
             <div className="dz-course-badge">
               <span className="pulse-dot"></span>
-              DEZORA INSTITUTE • PRODUCT DESIGN
+              DEZORA TECHNOLOGIES • PRODUCT DESIGN
             </div>
 
             <h1 className="dz-course-title">

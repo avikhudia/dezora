@@ -204,10 +204,23 @@ const Support = () => {
                   </div>
 
                   <div className="dz-support-detail-item">
+                    <i className="bi bi-telephone-fill" />
+                    <div>
+                      <span style={{ color: "#64748b" }}>Phone: </span>
+                      <a
+                        href="tel:+917837878383"
+                        style={{ color: "#2563eb", fontWeight: 600, textDecoration: "none" }}
+                      >
+                        +91 78378 78383
+                      </a>
+                    </div>
+                  </div>
+
+                  <div className="dz-support-detail-item">
                     <i className="bi bi-geo-alt-fill" />
                     <div>
                       <span style={{ color: "#64748b" }}>Location: </span>
-                      <strong style={{ color: "#1e293b" }}>Abohar, Punjab, India</strong>
+                      <strong style={{ color: "#1e293b" }}>South Avenue, Street No. 5, Abohar, Punjab - 152116</strong>
                     </div>
                   </div>
                 </div>

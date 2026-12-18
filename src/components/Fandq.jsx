@@ -66,7 +66,7 @@ function FandQ() {
             <div className="col-lg-7">
               <div className="dzfaq-kicker">
                 <span></span>
-                FAQS
+                FAQs
               </div>
 
               <h2>
@@ -191,7 +191,7 @@ function FandQ() {
                     <span>
                       POPULAR
                       <br />
-                      FAQS
+                      FAQs
                     </span>
                   </div>
                 </div>

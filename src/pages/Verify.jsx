@@ -4,7 +4,7 @@ import "./Verify.css";
 
 function formatDate(value) {
   if (!value) return "—";
-  return new Date(`${value}T00:00:00`).toLocaleDateString(undefined, {
+  return new Date(`${value}T00:00:00`).toLocaleDateString("en-IN", {
     day: "2-digit",
     month: "short",
     year: "numeric",
@@ -66,7 +66,6 @@ function VerificationRecord({ certificate, onVerifyAnother }) {
             <div><dt><i className="bi bi-calendar-range" /> Course Duration</dt><dd>{certificate.internship_duration}</dd></div>
             {(certificate.start_date || certificate.end_date) && <div><dt><i className="bi bi-calendar2-week" /> Course Period</dt><dd>{formatDate(certificate.start_date)} – {formatDate(certificate.end_date)}</dd></div>}
             {certificate.training_mode && <div><dt><i className="bi bi-laptop" /> Course Mode</dt><dd>{certificate.training_mode}</dd></div>}
-            {certificate.training_mode && <div><dt><i className="bi bi-laptop" /> Training Mode</dt><dd>{certificate.training_mode}</dd></div>}
             {certificate.mentor_name && <div><dt><i className="bi bi-person-workspace" /> Trainer / Course Coordinator</dt><dd>{certificate.mentor_name}</dd></div>}
             {certificate.grade && <div><dt><i className="bi bi-award" /> Grade / Distinction</dt><dd>{certificate.grade}</dd></div>}
             <div><dt><i className="bi bi-calendar-check" /> Issue Date</dt><dd>{formatDate(certificate.issue_date)}</dd></div>

@@ -79,7 +79,7 @@ function VideoEditingCourse() {
 
             <div className="dz-course-badge">
               <span className="pulse-dot"></span>
-              DEZORA INSTITUTE • CREATIVE MEDIA
+              DEZORA TECHNOLOGIES • CREATIVE MEDIA
             </div>
 
             <h1 className="dz-course-title">

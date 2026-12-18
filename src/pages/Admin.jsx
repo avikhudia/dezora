@@ -1,6 +1,8 @@
 import { useCallback, useEffect, useState } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import dezoraLogo from "../assets/Dezora_logo.png";
+import DateInput from "../components/DateInput";
+import { formatIssueDate } from "../components/dateFormat";
 import "./Admin.css";
 
 const emptyForm = {
@@ -177,9 +179,17 @@ function AdminDashboard({ admin, csrfToken, onLogout, onProfileUpdate }) {
 
   async function handleSave(event) {
     event.preventDefault();
-    setBusy(true);
     setError("");
     setMessage("");
+    if ((form.start_date && !form.end_date) || (!form.start_date && form.end_date)) {
+      setError("Enter both the course start date and course end date, or leave both blank.");
+      return;
+    }
+    if (form.start_date && form.end_date && form.start_date > form.end_date) {
+      setError("Course end date must be on or after the course start date.");
+      return;
+    }
+    setBusy(true);
     try {
       const url = editingId ? `/api/admin/certificates/${encodeURIComponent(editingId)}` : "/api/admin/certificates";
       const result = await api(url, { method: editingId ? "PUT" : "POST", body: JSON.stringify({ ...form, student_image: studentPhoto?.dataUrl || "", remove_student_image: removeStudentPhoto }) });
@@ -418,7 +428,7 @@ function AdminDashboard({ admin, csrfToken, onLogout, onProfileUpdate }) {
             <section className="dz-admin-panel" id="certificates">
               <div className="dz-admin-panel-heading"><div><h2>{isDashboard ? "Recent Student Records" : "All Students"}</h2><p>{isDashboard ? "Latest student certificate entries" : "Search, edit, revoke, restore, or delete records"}</p></div><span>{records.length} shown</span></div>
               <div className="dz-admin-table-wrap"><table><thead><tr><th>Certificate No.</th><th>Student ID</th><th>Student</th><th>Course</th><th>Issue Date</th><th>Status</th><th>Actions</th></tr></thead><tbody>
-                {(isDashboard ? records.slice(0, 6) : records).map((record) => <tr key={record.certificate_id}><td>{record.certificate_id}</td><td>{record.student_id}</td><td>{record.student_name}</td><td>{record.course_name}</td><td>{record.issue_date}</td><td><span className={`dz-admin-status ${record.status === "Valid" ? "is-valid" : "is-revoked"}`}>{record.status}</span></td><td><div className="dz-admin-row-actions"><button type="button" onClick={() => editRecord(record)}>Edit</button><button type="button" className={record.status === "Valid" ? "is-revoke" : "is-restore"} onClick={() => toggleStatus(record)}>{record.status === "Valid" ? "Revoke" : "Restore"}</button><button type="button" className="is-delete" onClick={() => deleteRecord(record)}>Delete</button></div></td></tr>)}
+                {(isDashboard ? records.slice(0, 6) : records).map((record) => <tr key={record.certificate_id}><td>{record.certificate_id}</td><td>{record.student_id}</td><td>{record.student_name}</td><td>{record.course_name}</td><td>{formatIssueDate(record.issue_date)}</td><td><span className={`dz-admin-status ${record.status === "Valid" ? "is-valid" : "is-revoked"}`}>{record.status}</span></td><td><div className="dz-admin-row-actions"><button type="button" onClick={() => editRecord(record)}>Edit</button><button type="button" className={record.status === "Valid" ? "is-revoke" : "is-restore"} onClick={() => toggleStatus(record)}>{record.status === "Valid" ? "Revoke" : "Restore"}</button><button type="button" className="is-delete" onClick={() => deleteRecord(record)}>Delete</button></div></td></tr>)}
                 {!records.length && <tr><td colSpan="7" className="dz-admin-empty">{query ? "No records match that search." : "No certificates yet. Add the first student record using the form."}</td></tr>}
               </tbody></table></div>
             </section>
@@ -464,10 +474,10 @@ function AdminDashboard({ admin, csrfToken, onLogout, onProfileUpdate }) {
                   <label>City<input maxLength={120} value={form.city} onChange={(event) => setForm({ ...form, city: event.target.value })} placeholder="Optional" /></label>
                   <label>Course / internship<select required value={form.course_name} onChange={(event) => setForm({ ...form, course_name: event.target.value })}><option value="">Choose a saved course</option>{availableCourses.map((courseName) => <option key={courseName} value={courseName}>{courseName}</option>)}</select></label>
                   <label>Course Duration<input required maxLength={120} value={form.internship_duration} onChange={(event) => setForm({ ...form, internship_duration: event.target.value })} placeholder="2 Month (120 Hours)" /></label>
-                 <label>Course Start Date<input required={!editingId} type="date" value={form.start_date} onChange={(event) => setForm({ ...form, start_date: event.target.value })} /></label>
-<label>Course End Date<input required={!editingId} type="date" value={form.end_date} onChange={(event) => setForm({ ...form, end_date: event.target.value })} /></label>
-<label>Course Mode<select required={!editingId} value={form.training_mode} onChange={(event) => setForm({ ...form, training_mode: event.target.value })}><option value="">Select course mode</option><option value="Offline">Offline</option><option value="Online">Online</option><option value="Hybrid">Hybrid</option></select></label>
-<label>Issue Date<input required type="date" value={form.issue_date} onChange={(event) => setForm({ ...form, issue_date: event.target.value })} /></label>
+                  <label>Course Start Date<DateInput required={!editingId} value={form.start_date} onChange={(start_date) => setForm({ ...form, start_date })} /></label>
+                  <label>Course End Date<DateInput required={!editingId} value={form.end_date} onChange={(end_date) => setForm({ ...form, end_date })} /></label>
+                  <label>Course Mode<select required={!editingId} value={form.training_mode} onChange={(event) => setForm({ ...form, training_mode: event.target.value })}><option value="">Select course mode</option><option value="Offline">Offline</option><option value="Online">Online</option><option value="Hybrid">Hybrid</option></select></label>
+                  <label>Issue Date<DateInput required value={form.issue_date} onChange={(issue_date) => setForm({ ...form, issue_date })} /></label>
                   <label className="dz-admin-form-full">Performance / Training Details<textarea maxLength={3000} rows={4} value={form.performance} onChange={(event) => setForm({ ...form, performance: event.target.value })} placeholder="Describe the internship work or skills completed" /></label>
                 </div>
                 <div className="dz-admin-form-actions"><Link className="dz-admin-cancel-link" to="/admin/students" onClick={resetForm}>Cancel</Link><button className="dz-admin-save" type="submit" disabled={busy}><i className={`bi ${editingId ? "bi-check2-circle" : "bi-plus-circle"}`} />{busy ? "Saving..." : editingId ? "Save Changes" : "Save Student Record"}</button></div>

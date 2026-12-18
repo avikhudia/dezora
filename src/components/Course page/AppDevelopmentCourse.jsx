@@ -75,7 +75,7 @@ function AppDevelopmentCourse() {
 
             <div className="dz-course-badge">
               <span className="pulse-dot"></span>
-              DEZORA INSTITUTE • MOBILE ENGINEERING
+              DEZORA TECHNOLOGIES • MOBILE ENGINEERING
             </div>
 
             <h1 className="dz-course-title">

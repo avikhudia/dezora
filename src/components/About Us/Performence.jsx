@@ -251,7 +251,7 @@ const Performence = () => {
                   DEZORA ECOSYSTEM
                 </div>
 
-                <a href="#services" className="dzimpact-explore">
+                <a href="/#services" className="dzimpact-explore">
                   Explore
                   <i className="bi bi-arrow-right"></i>
                 </a>

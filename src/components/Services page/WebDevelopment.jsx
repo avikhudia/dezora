@@ -49,7 +49,7 @@ function WebDevelopment() {
               <div className="wdx-breadcrumb">
                 <a href="/">Home</a>
                 <i className="bi bi-chevron-right"></i>
-                <a href="/services">Services</a>
+                <a href="/#services">Services</a>
                 <i className="bi bi-chevron-right"></i>
                 <span>Web Development</span>
               </div>
@@ -577,7 +577,7 @@ function WebDevelopment() {
                   <li><i className="bi bi-check2"></i>Social links</li>
                 </ul>
 
-                <a href="#contact" className="wdx-price-btn">
+                <a href="/contact" className="wdx-price-btn">
                   Start Project
                   <i className="bi bi-arrow-up-right"></i>
                 </a>
@@ -607,7 +607,7 @@ function WebDevelopment() {
                   <li><i className="bi bi-check2"></i>Speed optimization</li>
                 </ul>
 
-                <a href="#contact" className="wdx-price-btn">
+                <a href="/contact" className="wdx-price-btn">
                   Choose Growth
                   <i className="bi bi-arrow-up-right"></i>
                 </a>
@@ -636,7 +636,7 @@ function WebDevelopment() {
                   <li><i className="bi bi-check2"></i>API possibilities</li>
                 </ul>
 
-                <a href="#contact" className="wdx-price-btn">
+                <a href="/contact" className="wdx-price-btn">
                   Request Quote
                   <i className="bi bi-arrow-up-right"></i>
                 </a>

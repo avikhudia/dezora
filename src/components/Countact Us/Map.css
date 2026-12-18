@@ -516,9 +516,10 @@
 
 .dzmap-address-box span {
     display: block;
-    margin-top: 2px;
-    color: #8a9196;
-    font-size: 9px;
+    margin-top: 3px;
+    color: #3f4852;
+    font-size: 13px;
+    line-height: 1.4;
 }
 
 .dzmap-availability {

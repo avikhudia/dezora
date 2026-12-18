@@ -15,7 +15,7 @@ function CoursesHub() {
             <div className="col-lg-8">
               <div className="dz-hero-badge" style={{ display: "inline-flex", alignItems: "center", gap: "8px", background: "rgba(255, 255, 255, 0.08)", border: "1px solid rgba(255, 255, 255, 0.15)", color: "#ffffff", fontSize: "13px", fontWeight: 700, letterSpacing: "1px", padding: "8px 18px", borderRadius: "50px", marginBottom: "22px" }}>
                 <span style={{ width: "8px", height: "8px", borderRadius: "50%", background: "#8b9398", boxShadow: "0 0 10px #8b9398" }}></span>
-                DEZORA INSTITUTE • ABOHAR, PUNJAB
+                DEZORA TECHNOLOGIES • ABOHAR, PUNJAB
               </div>
               <h1 className="display-3 fw-bold text-white mb-4" style={{ letterSpacing: "-2px", lineHeight: 1.1 }}>
                 Master High-Income <br />
@@ -25,7 +25,7 @@ function CoursesHub() {
                 Experience practical, project-based IT and digital media training designed to make you industry-ready. Learn directly from working developers, marketers, and creative designers.
               </p>
               <div className="d-flex flex-wrap gap-3 align-items-center">
-                <Link to="/contact" className="dz-btn-pill-arrow" style={{ background: "#ffffff", color: "#0b0d10 !important" }}>
+                <Link to="/contact" className="dz-btn-pill-arrow" style={{ background: "#ffffff", color: "#0b0d10" }}>
                   <span style={{ color: "#0b0d10" }}>Book Free Demo Class</span>
                   <span className="arrow-circle" style={{ background: "#0b0d10", color: "#ffffff" }}><i className="fas fa-arrow-right"></i></span>
                 </Link>
@@ -359,7 +359,7 @@ function CoursesHub() {
               The Dezora Advantage
             </span>
             <h2 className="display-5 fw-bold mt-2" style={{ letterSpacing: "-1px" }}>
-              Why Students Trust Dezora Institute
+              Why Students Trust Dezora Technologies
             </h2>
           </div>
 
@@ -434,8 +434,8 @@ function CoursesHub() {
               </p>
             </div>
             <div className="col-lg-4 text-lg-end">
-              <Link to="/contact" className="dz-btn-pill-arrow" style={{ background: "#ffffff", color: "#0b0d10 !important" }}>
-                <span style={{ color: "#0b0d10" }}>Contact Institute</span>
+              <Link to="/contact" className="dz-btn-pill-arrow" style={{ background: "#ffffff", color: "#0b0d10" }}>
+                <span style={{ color: "#0b0d10" }}>Contact Us</span>
                 <span className="arrow-circle" style={{ background: "#0b0d10", color: "#ffffff" }}><i className="fas fa-arrow-right"></i></span>
               </Link>
             </div>

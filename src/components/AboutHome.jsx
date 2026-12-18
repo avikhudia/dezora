@@ -443,12 +443,12 @@ function About() {
   </p>
 
   <div className="inst-action-group">
-    <a href="#services" className="inst-btn-outline">
+    <a href="/#services" className="inst-btn-outline">
       Explore Services
     </a>
 
     <a
-      href="https://wa.me/911234567890"
+      href="https://wa.me/917837878383?text=Hello%20Dezora%20Technologies,%20I%20would%20like%20a%20free%20consultation."
       className="inst-btn-solid-green"
       target="_blank"
       rel="noopener noreferrer"

@@ -108,9 +108,9 @@ const Footer = () => {
                 </Link>
               </li>
               <li>
-                <a href="#blogs">
-                  <FaChevronRight className="dz-chevron" /> Insights & Blogs
-                </a>
+                <Link to="/#faq">
+                  <FaChevronRight className="dz-chevron" /> FAQs
+                </Link>
               </li>
               <li>
                 <Link to="/verify" className="dz-verify-link">
@@ -170,7 +170,7 @@ const Footer = () => {
               <span>Stay Connected</span>
             </h4>
             <p className="dz-footer-sub-text">
-              Subscribe to receive latest course updates and technology insights.
+              Subscribe to receive the latest course updates and technology insights.
             </p>
 
             <form className="dz-newsletter-box" onSubmit={handleSubscribe}>
@@ -202,14 +202,14 @@ const Footer = () => {
                 <span>+91 78378 78383</span>
               </a>
               <a
-                href="https://maps.google.com/?q=South+Avenue,+St+No.+5,+Abohar,+Punjab+-+152116"
+                href="https://www.google.com/maps/search/?api=1&query=South+Avenue,+Street+No.+5,+Abohar,+Punjab+152116"
                 target="_blank"
                 rel="noreferrer"
                 className="dz-contact-item dz-contact-address"
                 aria-label="View Dezora Technologies location on Google Maps"
               >
                 <FaMapMarkerAlt className="dz-contact-icon" />
-                <span>South Avenue, St No. 5, Abohar, Punjab - 152116</span>
+                <span>South Avenue, Street No. 5, Abohar, Punjab - 152116</span>
               </a>
             </div>
           </div>

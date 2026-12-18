@@ -412,7 +412,7 @@ const PrivacyPolicy = () => {
                   </li>
                   <li>
                     <i className="bi bi-geo-alt-fill" />
-                    <strong>Location:</strong> Abohar, Punjab, India
+                    <strong>Location:</strong> South Avenue, Street No. 5, Abohar, Punjab - 152116
                   </li>
                 </ul>
                 <p style={{ marginTop: "14px", fontSize: "14px", color: "#64748b", lineHeight: 1.6 }}>

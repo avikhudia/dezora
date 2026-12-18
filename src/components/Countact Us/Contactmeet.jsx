@@ -113,12 +113,18 @@ const Contactmeet = () => {
         <h3>Abohar, Punjab</h3>
 
         <p>
+          South Avenue, Street No. 5, Abohar, Punjab - 152116.
           Visit Dezora Technologies for business consultation,
           web development, digital marketing, software solutions,
           and practical IT training.
         </p>
 
-        <a href="#" className="dzcontact-link">
+        <a
+          href="https://www.google.com/maps/search/?api=1&query=South+Avenue,+Street+No.+5,+Abohar,+Punjab+152116"
+          target="_blank"
+          rel="noreferrer"
+          className="dzcontact-link"
+        >
           <span>Get Directions</span>
           <i className="bi bi-arrow-up-right"></i>
         </a>
@@ -160,8 +166,8 @@ const Contactmeet = () => {
           will contact you soon.
         </p>
 
-        <a href="mailto:hello@dezora.in" className="dzcontact-link">
-          <span>dezoratechnologies@gmail.com</span>
+        <a href="mailto:info@dezoratechnologies.com" className="dzcontact-link">
+          <span>info@dezoratechnologies.com</span>
           <i className="bi bi-arrow-up-right"></i>
         </a>
 
