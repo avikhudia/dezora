@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import "./WebDevelopment.css";
+import EnquiryForm from "../EnquiryForm";
 
 const faqData = [
   {
@@ -93,7 +94,7 @@ function WebDevelopment() {
                     <span></span>
 
                     <div className="wdx-browser-url">
-                      dezora.tech / build
+                      dezoratechnologies.com / build
                     </div>
                   </div>
 
@@ -759,6 +760,8 @@ function WebDevelopment() {
           </div>
         </div>
       </section>
+
+      <EnquiryForm kind="service" topic="Web Development" heading="Enquire about web development" intro="Share the project you have in mind. This enquiry goes to the Dezora Technologies team." />
 
       {/* FINAL CTA */}
       <section className="wdx-final" id="contact">

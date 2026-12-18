@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import "./AppDevelopmentCourse.css";
+import EnquiryForm from "../EnquiryForm";
 import courseImg from "../../assets/smartmove.webp";
 
 function AppDevelopmentCourse() {
@@ -119,7 +120,7 @@ function AppDevelopmentCourse() {
                 <span></span>
                 <span></span>
                 <span></span>
-                <div className="dz-course-hero-url">dezora.tech / course / mobile-apps</div>
+                <div className="dz-course-hero-url">dezoratechnologies.com / course / mobile-apps</div>
               </div>
               <div className="dz-course-hero-img-wrap">
                 <img src={courseImg} alt="App Development Course" />
@@ -254,6 +255,8 @@ function AppDevelopmentCourse() {
             </div>
           ))}
         </div>
+
+        <EnquiryForm kind="course" topic="App Development" heading="Enquire about this course" intro="Ask about the batch, fees, or a demo class. This enquiry goes to the Dezora Technologies team." />
 
         {/* ENROLL BANNER */}
         <div className="dz-enroll-cta">

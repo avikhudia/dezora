@@ -12,18 +12,40 @@ import {
   FaShieldAlt,
 } from "react-icons/fa";
 import logo from "../assets/dezora logo.jpeg";
+import { BUSINESS_EMAIL, whatsAppLink } from "../siteContact";
 import "./Footer.css";
+import "./EnquiryForm.css";
 
 const Footer = () => {
   const [email, setEmail] = useState("");
   const [subscribed, setSubscribed] = useState(false);
+  const [subscribeError, setSubscribeError] = useState("");
+  const [sending, setSending] = useState(false);
+  const [honeypot, setHoneypot] = useState("");
 
-  const handleSubscribe = (e) => {
+  const handleSubscribe = async (e) => {
     e.preventDefault();
-    if (email.trim()) {
+    setSubscribeError("");
+    setSubscribed(false);
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.trim())) {
+      setSubscribeError("Enter a valid email address.");
+      return;
+    }
+    setSending(true);
+    try {
+      const response = await fetch("/api/newsletter", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ email, website: honeypot }),
+      });
+      const data = await response.json().catch(() => ({}));
+      if (!response.ok) throw new Error(data.error || "The subscription could not be sent.");
       setSubscribed(true);
       setEmail("");
-      setTimeout(() => setSubscribed(false), 4000);
+    } catch (requestError) {
+      setSubscribeError(requestError.message);
+    } finally {
+      setSending(false);
     }
   };
 
@@ -75,7 +97,7 @@ const Footer = () => {
                 <FaFacebookF />
               </a>
               <a
-                href="https://wa.me/917837878383"
+                href={whatsAppLink()}
                 target="_blank"
                 rel="noreferrer"
                 className="dz-social-btn"
@@ -173,22 +195,31 @@ const Footer = () => {
               Subscribe to receive the latest course updates and technology insights.
             </p>
 
-            <form className="dz-newsletter-box" onSubmit={handleSubscribe}>
+            <form className="dz-newsletter-box" onSubmit={handleSubscribe} noValidate>
+              <label className="dz-enquiry-honeypot" htmlFor="footer-website">Website</label>
+              <input className="dz-enquiry-honeypot" id="footer-website" value={honeypot} onChange={(event) => setHoneypot(event.target.value)} tabIndex={-1} autoComplete="off" />
               <input
                 type="email"
                 placeholder="Enter your email"
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 required
+                maxLength={254}
+                aria-label="Email address for the newsletter"
                 className="dz-newsletter-input"
               />
-              <button type="submit" className="dz-newsletter-btn">
-                Subscribe
+              <button type="submit" className="dz-newsletter-btn" disabled={sending}>
+                {sending ? "Sending..." : "Subscribe"}
               </button>
             </form>
+            {subscribeError && (
+              <span className="dz-newsletter-error" role="alert">
+                {subscribeError}
+              </span>
+            )}
             {subscribed && (
-              <span className="dz-newsletter-success">
-                ✓ Thank you for subscribing!
+              <span className="dz-newsletter-success" role="status">
+                Thank you. Your subscription request was sent to {BUSINESS_EMAIL}.
               </span>
             )}
 

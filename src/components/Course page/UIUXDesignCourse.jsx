@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import "./UIUXDesignCourse.css";
+import EnquiryForm from "../EnquiryForm";
 import courseImg from "../../assets/web design1.webp";
 
 function UIUXDesignCourse() {
@@ -119,7 +120,7 @@ function UIUXDesignCourse() {
                 <span></span>
                 <span></span>
                 <span></span>
-                <div className="dz-course-hero-url">dezora.tech / course / ui-ux</div>
+                <div className="dz-course-hero-url">dezoratechnologies.com / course / ui-ux</div>
               </div>
               <div className="dz-course-hero-img-wrap">
                 <img src={courseImg} alt="UI/UX Design Course" />
@@ -254,6 +255,8 @@ function UIUXDesignCourse() {
             </div>
           ))}
         </div>
+
+        <EnquiryForm kind="course" topic="UI/UX Designing" heading="Enquire about this course" intro="Ask about the batch, fees, or a demo class. This enquiry goes to the Dezora Technologies team." />
 
         {/* ENROLL BANNER */}
         <div className="dz-enroll-cta">

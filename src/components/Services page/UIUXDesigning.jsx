@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import "./UIUXDesigning.css";
+import EnquiryForm from "../EnquiryForm";
 
 const faqData = [
   {
@@ -92,7 +93,7 @@ function UIUXDesigning() {
                     <span></span>
 
                     <div className="wdx-browser-url">
-                      dezora.tech / ux-studio
+                      dezoratechnologies.com / ux-studio
                     </div>
                   </div>
 
@@ -755,6 +756,8 @@ function UIUXDesigning() {
           </div>
         </div>
       </section>
+
+      <EnquiryForm kind="service" topic="UI/UX Designing" heading="Enquire about UI/UX design" intro="Share the project you have in mind. This enquiry goes to the Dezora Technologies team." />
 
       {/* FINAL CTA */}
       <section className="wdx-final" id="contact">

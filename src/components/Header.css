@@ -9,16 +9,6 @@
   --dz-luxury-shadow: 0 15px 35px rgba(0, 0, 0, 0.08), 0 5px 15px rgba(0, 0, 0, 0.04);
 }
 
-* {
-  box-sizing: border-box;
-}
-
-body {
-  margin: 0;
-  font-family: "Poppins", sans-serif;
-  background: var(--dz-body-bg);
-}
-
 .dezora-header-shell {
   position: fixed;
   top: 0;

@@ -1,7 +1,8 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import "./TypingCourse.css";
-import courseImg from "../../assets/basic computer.webp";
+import EnquiryForm from "../EnquiryForm";
+const courseImg = "/images/typing-course.webp";
 
 function TypingCourse() {
   const [activeFaq, setActiveFaq] = useState(0);
@@ -119,7 +120,7 @@ function TypingCourse() {
                 <span></span>
                 <span></span>
                 <span></span>
-                <div className="dz-course-hero-url">dezora.tech / course / typing-lab</div>
+                <div className="dz-course-hero-url">dezoratechnologies.com / course / typing-lab</div>
               </div>
               <div className="dz-course-hero-img-wrap">
                 <img src={courseImg} alt="Typing Course" />
@@ -254,6 +255,8 @@ function TypingCourse() {
             </div>
           ))}
         </div>
+
+        <EnquiryForm kind="course" topic="Typing Course" heading="Enquire about this course" intro="Ask about the batch, fees, or a demo class. This enquiry goes to the Dezora Technologies team." />
 
         {/* ENROLL BANNER */}
         <div className="dz-enroll-cta">

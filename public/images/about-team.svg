@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Placeholder for the Dezora Technologies team photo">
+  <rect width="1200" height="800" fill="#0b0d10"/>
+  <rect x="48" y="48" width="1104" height="704" fill="none" stroke="#ffffff" stroke-width="4" stroke-dasharray="18 12"/>
+  <circle cx="600" cy="300" r="72" fill="#2563eb"/>
+  <text x="600" y="420" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700">Dezora Technologies team</text>
+  <text x="600" y="470" text-anchor="middle" fill="#c5ccd1" font-family="Arial, Helvetica, sans-serif" font-size="24">Demo photo. Replace this file:</text>
+  <text x="600" y="514" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="26">/images/about-team.svg</text>
+</svg>

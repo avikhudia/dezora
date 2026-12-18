@@ -218,12 +218,21 @@
   transform: scale(1.02);
 }
 
-.dz-newsletter-success {
+.dz-newsletter-success,
+.dz-newsletter-error {
   display: block;
   font-size: 13px;
-  color: #10b981;
   margin-top: -16px;
   margin-bottom: 20px;
+  line-height: 1.5;
+}
+
+.dz-newsletter-success {
+  color: #10b981;
+}
+
+.dz-newsletter-error {
+  color: #fca5a5;
 }
 
 /* CONTACT LIST */

@@ -23,10 +23,10 @@ const Contactmeet = () => {
     <div className="row align-items-end g-4">
 
       <div className="col-lg-7">
-        <h2>
-          Let's Build Your
+        <h1>
+          Let&apos;s Build Your
           <span> Next Digital Project.</span>
-        </h2>
+        </h1>
       </div>
 
       <div className="col-lg-5">

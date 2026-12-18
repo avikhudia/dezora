@@ -1,10 +1,11 @@
 import React, { useEffect, useState } from "react";
+import { whatsAppLink } from "../siteContact";
 
 function About() {
   const imageSlides = [
-    "https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=1400&q=80",
-    "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=1400&q=80",
-    "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=1400&q=80",
+    "/images/about-home-class.svg",
+    "/images/about-home-students.svg",
+    "/images/about-home-mentor.svg",
   ];
 
   const [activeSlide, setActiveSlide] = useState(0);
@@ -448,7 +449,7 @@ function About() {
     </a>
 
     <a
-      href="https://wa.me/917837878383?text=Hello%20Dezora%20Technologies,%20I%20would%20like%20a%20free%20consultation."
+      href={whatsAppLink("Hello Dezora Technologies, I would like a free consultation.")}
       className="inst-btn-solid-green"
       target="_blank"
       rel="noopener noreferrer"

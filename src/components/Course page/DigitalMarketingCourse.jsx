@@ -1,6 +1,7 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import "./DigitalMarketingCourse.css";
+import EnquiryForm from "../EnquiryForm";
 import courseImg from "../../assets/digital marketing.webp";
 
 function DigitalMarketingCourse() {
@@ -119,7 +120,7 @@ function DigitalMarketingCourse() {
                 <span></span>
                 <span></span>
                 <span></span>
-                <div className="dz-course-hero-url">dezora.tech / course / digital-marketing</div>
+                <div className="dz-course-hero-url">dezoratechnologies.com / course / digital-marketing</div>
               </div>
               <div className="dz-course-hero-img-wrap">
                 <img src={courseImg} alt="Digital Marketing Course" />
@@ -254,6 +255,8 @@ function DigitalMarketingCourse() {
             </div>
           ))}
         </div>
+
+        <EnquiryForm kind="course" topic="Digital Marketing" heading="Enquire about this course" intro="Ask about the batch, fees, or a demo class. This enquiry goes to the Dezora Technologies team." />
 
         {/* ENROLL BANNER */}
         <div className="dz-enroll-cta">

@@ -8,6 +8,7 @@ import express from "express";
 import session from "express-session";
 import bcrypt from "bcryptjs";
 import mysql from "mysql2/promise";
+import { createPublicMailRouter } from "./siteMail.js";
 
 const app = express();
 const port = Number(process.env.PORT || process.env.API_PORT || 3001);
@@ -32,6 +33,7 @@ const pool = mysql.createPool({
 app.disable("x-powered-by");
 if (process.env.NODE_ENV === "production") app.set("trust proxy", 1);
 app.use(express.json({ limit: "6mb" }));
+app.use("/api", createPublicMailRouter());
 app.use(session({
   name: "dezora_admin_session",
   secret: process.env.SESSION_SECRET || "local-development-only-change-this-secret",
@@ -262,7 +264,7 @@ app.get("/api/admin/certificates", requireAdmin, async (req, res, next) => {
     if (!search) {
       [rows] = await pool.query(`${baseSelect} ORDER BY created_at DESC LIMIT 500`);
     } else {
-      const like = `%${search}%`;
+      const like = `%${search.replace(/[\\%_]/g, "\\$&")}%`;
       [rows] = await pool.execute(
         `${baseSelect} WHERE certificate_id LIKE ? OR student_id LIKE ? OR student_name LIKE ? OR course_name LIKE ? OR guardian_name LIKE ? OR city LIKE ? OR batch_name LIKE ? OR mentor_name LIKE ? ORDER BY created_at DESC LIMIT 500`,
         [like, like, like, like, like, like, like, like],

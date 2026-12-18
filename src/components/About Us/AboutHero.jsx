@@ -106,7 +106,7 @@ const AboutHero = () => {
           user-select: none;
         }
 
-        .we-text h2 {
+        .we-text h1 {
           margin: 0;
           font-family: Inter, Arial, sans-serif;
           font-size: clamp(130px, 13vw, 205px);
@@ -120,6 +120,7 @@ const AboutHero = () => {
         .we-text .line2 {
           position: relative;
           z-index: 1;
+          display: block;
         }
 
         .we-creative-badge {
@@ -320,7 +321,7 @@ const AboutHero = () => {
             min-height: 560px;
           }
 
-          .we-text h2 {
+          .we-text h1 {
             font-size: clamp(120px, 16vw, 180px);
           }
 
@@ -338,7 +339,7 @@ const AboutHero = () => {
             min-height: 520px;
           }
 
-          .we-text h2 {
+          .we-text h1 {
             font-size: clamp(110px, 19vw, 165px);
             letter-spacing: -8px;
           }
@@ -444,7 +445,7 @@ const AboutHero = () => {
             padding: 45px 10px 35px;
           }
 
-          .we-text h2 {
+          .we-text h1 {
             font-size: clamp(92px, 29vw, 145px);
             line-height: .76;
             letter-spacing: -7px;
@@ -520,7 +521,7 @@ const AboutHero = () => {
             padding: 40px 5px 30px;
           }
 
-          .we-text h2 {
+          .we-text h1 {
             font-size: clamp(82px, 30vw, 125px);
             line-height: .77;
             letter-spacing: -6px;
@@ -585,7 +586,7 @@ const AboutHero = () => {
             min-height: 390px;
           }
 
-          .we-text h2 {
+          .we-text h1 {
             font-size: 88px;
           }
 
@@ -672,8 +673,10 @@ const AboutHero = () => {
         <div className="container">
           <div className="we-wrapper">
             <div className="we-text">
-              <h2 className="line1">WE</h2>
-              <h2 className="line2">ARE</h2>
+              <h1>
+                <span className="line1">WE</span>
+                <span className="line2">ARE</span>
+              </h1>
             </div>
 
             <div className="we-creative-badge">

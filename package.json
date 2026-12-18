@@ -7,14 +7,14 @@
     "node": ">=22 <25"
   },
   "scripts": {
-     "dev": "concurrently -k \"npm:dev:api\" \"vite\"",
-  "dev:api": "node server/index.js",
-  "start": "node server/index.js",
-  "create-admin": "node server/create-admin.js",
-  "build": "vite build",
-  "postinstall": "vite build",
-  "lint": "eslint .",
-  "preview": "vite preview"
+    "dev": "concurrently -k \"npm:dev:api\" \"vite\"",
+    "dev:api": "node server/index.js",
+    "start": "node server/index.js",
+    "create-admin": "node server/create-admin.js",
+    "build": "vite build",
+    "postinstall": "vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
   },
   "dependencies": {
     "@fortawesome/fontawesome-free": "^7.3.0",
@@ -26,6 +26,7 @@
     "express": "^5.2.1",
     "express-session": "^1.19.0",
     "mysql2": "^3.24.5",
+    "nodemailer": "^7.0.13",
     "qrcode.react": "^4.2.0",
     "react": "^19.2.7",
     "react-dom": "^19.2.7",
@@ -43,6 +44,5 @@
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.5.3",
     "globals": "^17.6.0"
-   
   }
 }

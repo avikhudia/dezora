@@ -40,6 +40,7 @@ import Header from "./components/Header";
 import Footer from "./components/Footer";
 import ScrollToTop from "./components/ScrollToTop";
 import FloatingActions from "./components/FloatingActions";
+import Seo from "./components/Seo";
 
 // Global style injection for the Top Progress Bar
 const globalStyles = `
@@ -114,40 +115,9 @@ function App() {
   const location = useLocation();
   const isAdminRoute = location.pathname.startsWith("/admin");
 
-  useEffect(() => {
-    const titles = {
-      "/": "Dezora Technologies | Websites, Marketing & Innovation",
-      "/AboutUs": "About Us | Dezora Technologies",
-      "/contact": "Contact Us | Dezora Technologies",
-      "/verify": "Student Certificate Verification | Dezora Technologies",
-      "/courses": "Courses Hub | Dezora Technologies",
-      "/course": "Courses Hub | Dezora Technologies",
-      "/privacy-policy": "Privacy Policy | Dezora Technologies",
-      "/terms-conditions": "Terms & Conditions | Dezora Technologies",
-      "/terms": "Terms & Conditions | Dezora Technologies",
-      "/support": "Help & Support | Dezora Technologies",
-      "/WebDevelopment": "Web Development Services | Dezora Technologies",
-      "/services/web-development": "Web Development Services | Dezora Technologies",
-      "/services/digital-marketing": "Digital Marketing Services | Dezora Technologies",
-      "/services/ui-ux": "UI/UX Design Services | Dezora Technologies",
-      "/services/software": "Custom Software Development | Dezora Technologies",
-      "/services/seo-services": "SEO Services | Dezora Technologies",
-      "/services/app-development": "App Development Services | Dezora Technologies",
-      "/services/graphic-design": "Graphic Design Services | Dezora Technologies",
-      "/services/video-editing": "Video Editing Services | Dezora Technologies",
-    };
-
-    if (location.pathname.startsWith("/admin")) {
-      document.title = "Admin Portal | Dezora Technologies";
-    } else {
-      document.title =
-        titles[location.pathname] ||
-        "Dezora Technologies | Websites, Marketing & Innovation";
-    }
-  }, [location.pathname]);
-
   return (
     <div className="app-layout">
+      <Seo />
       <ScrollToTop /> 
       {!isAdminRoute && <Header />}
 

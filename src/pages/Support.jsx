@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
+import EnquiryForm from "../components/EnquiryForm";
 import "./Support.css";
 
 const Support = () => {
@@ -247,6 +248,13 @@ const Support = () => {
           </div>
         </div>
       </section>
+
+      <EnquiryForm
+        kind="question"
+        topic="Support request"
+        heading="Send a support question"
+        intro="Include your name, project, and what you need help with. This message goes to the Dezora Technologies team."
+      />
 
       {/* Tagline Footer */}
       <div className="dz-support-container">

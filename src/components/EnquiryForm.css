@@ -1,0 +1,134 @@
+.dz-enquiry {
+  padding: 28px 16px 8px;
+}
+
+.dz-enquiry-card {
+  width: min(980px, 100%);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(220px, 0.8fr) 1.4fr;
+  gap: 28px;
+  padding: 28px;
+  background: #ffffff;
+  color: #171a1d;
+  border: 1px solid rgba(15, 18, 22, 0.08);
+  border-radius: 20px;
+  box-shadow: 0 16px 40px rgba(11, 13, 16, 0.06);
+  font-family: Inter, sans-serif;
+}
+
+.dz-enquiry-kicker {
+  margin: 0 0 8px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #2563eb;
+}
+
+.dz-enquiry-copy h2 {
+  margin: 0 0 10px;
+  font-family: Poppins, Inter, sans-serif;
+  font-size: clamp(1.4rem, 2vw, 1.8rem);
+  line-height: 1.25;
+  color: #0b0d10;
+}
+
+.dz-enquiry-copy p:last-child {
+  margin: 0;
+  color: #5c6770;
+  line-height: 1.6;
+}
+
+.dz-enquiry-fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.dz-enquiry-fields label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 13px;
+  font-weight: 600;
+  color: #171a1d;
+}
+
+.dz-enquiry-fields label span {
+  font-weight: 500;
+  color: #6f777c;
+}
+
+.dz-enquiry-wide {
+  grid-column: 1 / -1;
+}
+
+.dz-enquiry-fields input,
+.dz-enquiry-fields textarea {
+  width: 100%;
+  border: 1px solid rgba(15, 18, 22, 0.16);
+  border-radius: 10px;
+  padding: 12px 12px;
+  font: inherit;
+  font-weight: 500;
+  color: #171a1d;
+  background: #f7f8f7;
+}
+
+.dz-enquiry-fields textarea {
+  resize: vertical;
+  min-height: 110px;
+}
+
+.dz-enquiry-fields button {
+  justify-self: start;
+  border: 0;
+  border-radius: 999px;
+  background: #0b0d10;
+  color: #ffffff;
+  font: inherit;
+  font-weight: 700;
+  padding: 12px 22px;
+  cursor: pointer;
+}
+
+.dz-enquiry-fields button:disabled {
+  opacity: 0.7;
+  cursor: progress;
+}
+
+.dz-enquiry-error,
+.dz-enquiry-success {
+  grid-column: 1 / -1;
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.dz-enquiry-error {
+  color: #b42318;
+}
+
+.dz-enquiry-success {
+  color: #067647;
+}
+
+.dz-enquiry-honeypot {
+  position: absolute;
+  left: -10000px;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+}
+
+@media (max-width: 800px) {
+  .dz-enquiry-card,
+  .dz-enquiry-fields {
+    grid-template-columns: 1fr;
+  }
+
+  .dz-enquiry-card {
+    padding: 22px 18px;
+  }
+}

@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import "./DigitalMarketing.css";
+import EnquiryForm from "../EnquiryForm";
 
 const faqData = [
   {
@@ -92,7 +93,7 @@ function DigitalMarketing() {
                     <span></span>
 
                     <div className="wdx-browser-url">
-                      dezora.tech / growth-engine
+                      dezoratechnologies.com / growth-engine
                     </div>
                   </div>
 
@@ -759,6 +760,8 @@ function DigitalMarketing() {
           </div>
         </div>
       </section>
+
+      <EnquiryForm kind="service" topic="Digital Marketing" heading="Enquire about digital marketing" intro="Share the project you have in mind. This enquiry goes to the Dezora Technologies team." />
 
       {/* FINAL CTA */}
       <section className="wdx-final" id="contact">

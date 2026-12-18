@@ -1,14 +1,13 @@
 import React, { useState } from "react";
 import "./Before.css";
 
-import beforeImg from "../assets/zavoragroupafter.webp";
-import afterImg from "../assets/zavoragroupbefore.webp";
+import beforeImg from "../assets/zavoragroupbefore.webp";
+import afterImg from "../assets/zavoragroupafter.webp";
 
 const Before = () => {
   const [isAfter, setIsAfter] = useState(true);
 
-  const bgSmokeTexture =
-    "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=1500&q=80";
+  const bgSmokeTexture = "/images/project-texture.svg";
 
   return (
     <section className="beforeSection">
