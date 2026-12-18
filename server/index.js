@@ -67,6 +67,25 @@ function requireAdmin(req, res, next) {
   next();
 }
 
+function nextSeriesId(values, defaultPrefix, defaultNumber) {
+  let maxNum = 0;
+  let prefix = defaultPrefix;
+  let padLength = String(defaultNumber).length;
+  for (const val of values) {
+    const match = String(val || "").trim().toUpperCase().match(/^([A-Z]*)(\d+)$/);
+    if (match) {
+      const num = parseInt(match[2], 10);
+      if (num > maxNum) {
+        maxNum = num;
+        if (match[1]) prefix = match[1];
+        padLength = match[2].length;
+      }
+    }
+  }
+  const nextNum = maxNum > 0 ? maxNum + 1 : defaultNumber;
+  return `${prefix}${String(nextNum).padStart(padLength, "0")}`;
+}
+
 function referenceNumber(value, prefix) {
   const normalized = String(value || "").trim().toUpperCase();
   if (!normalized || /^(DT|DZ|DEZ)/.test(normalized)) return normalized;
@@ -154,7 +173,7 @@ app.post("/api/auth/login", requireCsrf, async (req, res, next) => {
   }
 });
 
-app.post("/api/auth/logout", requireCsrf, requireAdmin, (req, res, next) => {
+app.post("/api/auth/logout", requireCsrf, (req, res, next) => {
   req.session.destroy((error) => {
     if (error) return next(error);
     res.clearCookie("dezora_admin_session", { httpOnly: true, sameSite: "lax", secure: process.env.NODE_ENV === "production" });
@@ -240,6 +259,18 @@ app.get("/api/certificates/:certificateId/photo", async (req, res, next) => {
     const [rows] = await pool.execute("SELECT student_image, student_image_mime FROM certificates WHERE certificate_id = ? AND student_image IS NOT NULL LIMIT 1", [String(req.params.certificateId || "").trim().toUpperCase()]);
     if (!rows.length) return sendError(res, 404, "Student photo was not found.");
     res.set({ "Content-Type": rows[0].student_image_mime, "Cache-Control": "public, max-age=300", "X-Content-Type-Options": "nosniff" }).send(rows[0].student_image);
+  } catch (error) {
+    next(error);
+  }
+});
+
+app.get("/api/admin/next-ids", requireAdmin, async (req, res, next) => {
+  try {
+    const [rows] = await pool.query("SELECT certificate_id, student_id FROM certificates");
+    res.json({
+      certificate_id: nextSeriesId(rows.map((row) => row.certificate_id), "DTB", 1001),
+      student_id: nextSeriesId(rows.map((row) => row.student_id), "DT", 2026001),
+    });
   } catch (error) {
     next(error);
   }

@@ -140,7 +140,7 @@ const AboutHero = () => {
           box-shadow:
             0 16px 45px rgba(0, 0, 0, 0.20),
             0 0 0 1px rgba(0, 0, 0, 0.08);
-          cursor: pointer;
+          cursor: default;
           transition:
             transform 0.4s cubic-bezier(0.2, 0.8, 0.2, 1),
             box-shadow 0.4s ease;

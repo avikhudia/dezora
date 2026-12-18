@@ -1,5 +1,5 @@
 import React from "react";
-import { Link } from "react-router-dom";
+import { Link, useNavigate } from "react-router-dom";
 import "./Hero.css";
 import { FaArrowUpRightFromSquare } from "react-icons/fa6";
 
@@ -9,6 +9,7 @@ import img3 from "../assets/smartmove.webp";
 import img4 from "../assets/asess.webp";
 
 const Hero = () => {
+  const navigate = useNavigate();
   const scrollTo = (id) => (e) => {
     e.preventDefault();
     const el = document.getElementById(id);
@@ -139,7 +140,16 @@ const Hero = () => {
         <div className="container">
           <div className="portfolio-grid">
             {projects.map((project) => (
-              <div className="project-card" key={project.id}>
+              <div
+                className="project-card"
+                key={project.id}
+                role="link"
+                tabIndex={0}
+                onClick={() => navigate(project.link)}
+                onKeyDown={(event) => {
+                  if (event.key === "Enter") navigate(project.link);
+                }}
+              >
                 <img
                   src={project.image}
                   alt={project.title}
@@ -155,7 +165,7 @@ const Hero = () => {
                   <h3>{project.title}</h3>
                   <p>{project.description}</p>
                   <Link to={project.link}>
-                    View Project <span>→</span>
+                    View service <span>→</span>
                   </Link>
                 </div>
               </div>
