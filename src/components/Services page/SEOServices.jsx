@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import "./SEOServices.css";
+import EnquiryForm from "../EnquiryForm";
 
 const faqData = [
   {
@@ -92,7 +93,7 @@ function SEOServices() {
                     <span></span>
 
                     <div className="wdx-browser-url">
-                      dezora.tech / serp-rankings
+                      dezoratechnologies.com / serp-rankings
                     </div>
                   </div>
 
@@ -751,6 +752,8 @@ function SEOServices() {
           </div>
         </div>
       </section>
+
+      <EnquiryForm kind="service" topic="SEO Services" heading="Enquire about SEO" intro="Share the project you have in mind. This enquiry goes to the Dezora Technologies team." />
 
       {/* FINAL CTA */}
       <section className="wdx-final" id="contact">

@@ -63,7 +63,7 @@ async function readResponse(response) {
   return data;
 }
 
-function AdminLogin({ csrfToken, onSignedIn, busy, setBusy }) {
+function AdminLogin({ csrfToken, onSignedIn, busy, setBusy, sessionError = "" }) {
   const [username, setUsername] = useState("");
   const [password, setPassword] = useState("");
   const [showPassword, setShowPassword] = useState(false);
@@ -97,13 +97,13 @@ function AdminLogin({ csrfToken, onSignedIn, busy, setBusy }) {
         <h1>Dezora Technologies</h1>
         <p className="dz-admin-login-subtitle">Student Management &amp; Academic ERP Portal</p>
         <span className="dz-admin-portal-badge">Administrator Portal</span>
-        {error && <p className="dz-admin-alert" role="alert">{error}</p>}
+        {(sessionError || error) && <p className="dz-admin-alert" role="alert">{sessionError || error}</p>}
         <form className="dz-admin-login-form" onSubmit={handleSubmit}>
           <label htmlFor="admin-username">Administrator Email or Username</label>
           <div className="dz-admin-login-input"><i className="bi bi-person-fill" /><input id="admin-username" autoComplete="username" value={username} onChange={(event) => setUsername(event.target.value)} placeholder="admin@dezoratechnologies.com" required /></div>
           <label htmlFor="admin-password">Password</label>
           <div className="dz-admin-login-input"><i className="bi bi-lock-fill" /><input id="admin-password" type={showPassword ? "text" : "password"} autoComplete="current-password" value={password} onChange={(event) => setPassword(event.target.value)} placeholder="Enter your password" required /><button type="button" aria-label={showPassword ? "Hide password" : "Show password"} onClick={() => setShowPassword((visible) => !visible)}><i className={`bi ${showPassword ? "bi-eye-slash" : "bi-eye"}`} /></button></div>
-          <button className="dz-admin-login-submit" type="submit" disabled={busy}><i className="bi bi-box-arrow-in-right" /> {busy ? "Signing in..." : "Sign In to ERP"}</button>
+          <button className="dz-admin-login-submit" type="submit" disabled={busy || !csrfToken}><i className="bi bi-box-arrow-in-right" /> {busy ? "Signing in..." : "Sign In to ERP"}</button>
         </form>
         <Link className="dz-admin-public-link" to="/verify"><i className="bi bi-patch-check-fill" /> Public Student &amp; Certificate Verification Portal <span>→</span></Link>
         <div className="dz-admin-login-divider" />
@@ -143,8 +143,14 @@ function AdminDashboard({ admin, csrfToken, onLogout, onProfileUpdate }) {
   const api = useCallback(async (url, options = {}) => {
     const method = options.method || "GET";
     const headers = { ...(options.body ? { "Content-Type": "application/json" } : {}), ...(method === "GET" ? {} : { "X-CSRF-Token": csrfToken }), ...options.headers };
-    return readResponse(await fetch(url, { ...options, method, credentials: "same-origin", headers }));
-  }, [csrfToken]);
+    const response = await fetch(url, { ...options, method, credentials: "same-origin", headers });
+    if (response.status === 401) {
+      const data = await response.json().catch(() => ({}));
+      if (data.error === "Please sign in to continue.") onLogout();
+      throw new Error(data.error || "The request could not be completed.");
+    }
+    return readResponse(response);
+  }, [csrfToken, onLogout]);
 
   const refresh = useCallback(async (search = query) => {
     const params = new URLSearchParams();
@@ -166,15 +172,24 @@ function AdminDashboard({ admin, csrfToken, onLogout, onProfileUpdate }) {
     return () => window.clearTimeout(timer);
   }, [query, refresh]);
 
+  async function applyNextIds() {
+    try {
+      const ids = await api("/api/admin/next-ids");
+      setForm({ ...emptyForm, certificate_id: ids.certificate_id, student_id: ids.student_id });
+    } catch {
+      setForm({
+        ...emptyForm,
+        certificate_id: nextSeriesId(records.map((r) => r.certificate_id), "DTB", 1001),
+        student_id: nextSeriesId(records.map((r) => r.student_id), "DT", 2026001),
+      });
+    }
+  }
+
   function resetForm() {
-    setForm({
-      ...emptyForm,
-      certificate_id: nextSeriesId(records.map((r) => r.certificate_id), "DTB", 1001),
-      student_id: nextSeriesId(records.map((r) => r.student_id), "DT", 2026001),
-    });
     setStudentPhoto(null);
     setRemoveStudentPhoto(false);
     setEditingId("");
+    applyNextIds();
   }
 
   async function handleSave(event) {
@@ -258,7 +273,7 @@ function AdminDashboard({ admin, csrfToken, onLogout, onProfileUpdate }) {
           new_password: accountForm.new_password,
         }),
       });
-      onProfileUpdate(result.admin);
+      onProfileUpdate({ ...admin, ...result.admin });
       setAccountForm({ current_password: "", new_username: result.admin.username, new_password: "", confirm_password: "" });
       setMessage(result.message);
     } catch (requestError) {
@@ -356,17 +371,29 @@ function AdminDashboard({ admin, csrfToken, onLogout, onProfileUpdate }) {
     if (currentPath === "/admin" || currentPath === "/admin/login") navigate("/admin/dashboard", { replace: true });
   }, [currentPath, navigate]);
   useEffect(() => {
-    if (isStudentForm && !editingId) {
-      setForm((current) => {
-        if (current.certificate_id || current.student_id) return current;
-        return {
-          ...current,
-          certificate_id: nextSeriesId(records.map((r) => r.certificate_id), "DTB", 1001),
-          student_id: nextSeriesId(records.map((r) => r.student_id), "DT", 2026001),
-        };
+    if (!isStudentForm || editingId) return undefined;
+    let active = true;
+    api("/api/admin/next-ids")
+      .then((ids) => {
+        if (!active) return;
+        setForm((current) => {
+          if (current.certificate_id || current.student_id) return current;
+          return { ...current, certificate_id: ids.certificate_id, student_id: ids.student_id };
+        });
+      })
+      .catch(() => {
+        if (!active) return;
+        setForm((current) => {
+          if (current.certificate_id || current.student_id) return current;
+          return {
+            ...current,
+            certificate_id: nextSeriesId(records.map((r) => r.certificate_id), "DTB", 1001),
+            student_id: nextSeriesId(records.map((r) => r.student_id), "DT", 2026001),
+          };
+        });
       });
-    }
-  }, [isStudentForm, editingId, records]);
+    return () => { active = false; };
+  }, [isStudentForm, editingId, records, api]);
   return (
     <main className="dz-admin-shell">
       <aside className="dz-admin-sidebar">
@@ -540,6 +567,7 @@ export default function Admin() {
   const [csrfToken, setCsrfToken] = useState("");
   const [admin, setAdmin] = useState(undefined);
   const [busy, setBusy] = useState(false);
+  const [sessionError, setSessionError] = useState("");
 
   useEffect(() => {
     let alive = true;
@@ -551,7 +579,9 @@ export default function Admin() {
         setAdmin(data.admin || null);
       })
       .catch(() => {
-        if (alive) setAdmin(null);
+        if (!alive) return;
+        setAdmin(null);
+        setSessionError("The admin service is unavailable. Refresh the page and try again.");
       });
     return () => { alive = false; };
   }, []);
@@ -570,15 +600,17 @@ export default function Admin() {
         credentials: "same-origin",
         headers: { "X-CSRF-Token": csrfToken },
       }));
+    } catch {
+      // The session may already be gone. Leave the portal either way.
+    } finally {
       setAdmin(null);
       setCsrfToken("");
-      navigate("/admin/login", { replace: true, state: { loggedOut: true } });
-    } finally {
       setBusy(false);
+      navigate("/admin/login", { replace: true, state: { loggedOut: true } });
     }
   }
 
   if (admin === undefined) return <main className="dz-admin-loading"><span className="spinner-border" role="status" /><span>Loading admin portal...</span></main>;
-  if (!admin) return <AdminLogin csrfToken={csrfToken} onSignedIn={signIn} busy={busy} setBusy={setBusy} />;
+  if (!admin) return <AdminLogin csrfToken={csrfToken} onSignedIn={signIn} busy={busy} setBusy={setBusy} sessionError={sessionError} />;
   return <AdminDashboard admin={admin} csrfToken={csrfToken} onLogout={signOut} onProfileUpdate={setAdmin} />;
 }

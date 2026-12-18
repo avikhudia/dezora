@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import "./Form.css";
+import "./EnquiryForm.css";
 
 const Form = () => {
   const [formData, setFormData] = useState({
@@ -14,6 +15,8 @@ const Form = () => {
   const [selectedCourses, setSelectedCourses] = useState([]);
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);
+  const [error, setError] = useState("");
+  const [honeypot, setHoneypot] = useState("");
 
   const handleInputChange = (e) => {
     const { name, value } = e.target;
@@ -36,28 +39,39 @@ const Form = () => {
     );
   };
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
+    setError("");
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email.trim())) {
+      setError("Enter a valid email address.");
+      return;
+    }
     setIsSubmitting(true);
 
-    // Simulate submission
-    setTimeout(() => {
-      setIsSubmitting(false);
+    try {
+      const response = await fetch("/api/inquiries", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({
+          kind: "contact",
+          name: formData.name,
+          email: formData.email,
+          phone: formData.phone,
+          company: formData.company,
+          message: formData.message,
+          services: selectedServices,
+          courses: selectedCourses,
+          website: honeypot,
+        }),
+      });
+      const data = await response.json().catch(() => ({}));
+      if (!response.ok) throw new Error(data.error || "The message could not be sent.");
       setIsSubmitted(true);
-    }, 600);
-  };
-
-  const resetForm = () => {
-    setFormData({
-      name: "",
-      email: "",
-      phone: "",
-      company: "",
-      message: "",
-    });
-    setSelectedServices([]);
-    setSelectedCourses([]);
-    setIsSubmitted(false);
+    } catch (requestError) {
+      setError(requestError.message);
+    } finally {
+      setIsSubmitting(false);
+    }
   };
 
   return (
@@ -167,8 +181,18 @@ const Form = () => {
                 className="dzform-main"
                 id="dezoraContactForm"
                 onSubmit={handleSubmit}
-                noValidate={false}
+                noValidate
               >
+                <label className="dz-enquiry-honeypot" htmlFor="dzWebsite">Website</label>
+                <input
+                  className="dz-enquiry-honeypot"
+                  id="dzWebsite"
+                  name="website"
+                  value={honeypot}
+                  onChange={(event) => setHoneypot(event.target.value)}
+                  tabIndex={-1}
+                  autoComplete="off"
+                />
                 {/* Name + Email */}
                 <div className="row g-3">
                   <div className="col-md-6">
@@ -260,7 +284,10 @@ const Form = () => {
                   <div className="dzform-service-options">
                     {[
                       { label: "Website Development", icon: "bi-code-slash" },
+                      { label: "Web Design", icon: "bi-window" },
+                      { label: "UI/UX Design", icon: "bi-columns-gap" },
                       { label: "Software Development", icon: "bi-window-stack" },
+                      { label: "App Development", icon: "bi-phone" },
                       { label: "SEO Services", icon: "bi-search" },
                       { label: "Google Ads", icon: "bi-badge-ad" },
                       { label: "Social Media Marketing", icon: "bi-instagram" },
@@ -311,6 +338,9 @@ const Form = () => {
                       { label: "Digital Marketing", icon: "bi-graph-up-arrow" },
                       { label: "Graphic Design", icon: "bi-palette2" },
                       { label: "Video Editing", icon: "bi-camera-video" },
+                      { label: "UI/UX Designing", icon: "bi-columns-gap" },
+                      { label: "App Development", icon: "bi-phone" },
+                      { label: "Typing Course", icon: "bi-keyboard" },
                       { label: "MS Office", icon: "bi-file-earmark-word" },
                       { label: "Advanced Excel", icon: "bi-file-earmark-excel" },
                       { label: "AI Tools", icon: "bi-cpu" },
@@ -363,6 +393,10 @@ const Form = () => {
                 {/* =====================================
                      SUBMIT AREA
                 ====================================== */}
+                {error && (
+                  <p className="dz-enquiry-error" role="alert">{error}</p>
+                )}
+
                 <div className="dzform-submit-area">
                   <div className="dzform-submit-note">
                     <i className="bi bi-clock"></i>

@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import "./VideoEditing.css";
+import EnquiryForm from "../EnquiryForm";
 
 const faqData = [
   {
@@ -92,7 +93,7 @@ function VideoEditing() {
                     <span></span>
 
                     <div className="wdx-browser-url">
-                      dezora.tech / timeline-studio
+                      dezoratechnologies.com / timeline-studio
                     </div>
                   </div>
 
@@ -759,6 +760,8 @@ function VideoEditing() {
           </div>
         </div>
       </section>
+
+      <EnquiryForm kind="service" topic="Video Editing" heading="Enquire about video editing" intro="Share the project you have in mind. This enquiry goes to the Dezora Technologies team." />
 
       {/* FINAL CTA */}
       <section className="wdx-final" id="contact">

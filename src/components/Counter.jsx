@@ -108,7 +108,7 @@ function Counter() {
 </h2>
 
 <p>
-  Trusted by businesses worldwide.
+  Trusted by growing businesses.
 </p>
 </div>
 

@@ -8,6 +8,7 @@ import express from "express";
 import session from "express-session";
 import bcrypt from "bcryptjs";
 import mysql from "mysql2/promise";
+import { createPublicMailRouter } from "./siteMail.js";
 
 const app = express();
 const port = Number(process.env.PORT || process.env.API_PORT || 3001);
@@ -32,6 +33,7 @@ const pool = mysql.createPool({
 app.disable("x-powered-by");
 if (process.env.NODE_ENV === "production") app.set("trust proxy", 1);
 app.use(express.json({ limit: "6mb" }));
+app.use("/api", createPublicMailRouter());
 app.use(session({
   name: "dezora_admin_session",
   secret: process.env.SESSION_SECRET || "local-development-only-change-this-secret",
@@ -63,6 +65,25 @@ function requireCsrf(req, res, next) {
 function requireAdmin(req, res, next) {
   if (!req.session.admin) return sendError(res, 401, "Please sign in to continue.");
   next();
+}
+
+function nextSeriesId(values, defaultPrefix, defaultNumber) {
+  let maxNum = 0;
+  let prefix = defaultPrefix;
+  let padLength = String(defaultNumber).length;
+  for (const val of values) {
+    const match = String(val || "").trim().toUpperCase().match(/^([A-Z]*)(\d+)$/);
+    if (match) {
+      const num = parseInt(match[2], 10);
+      if (num > maxNum) {
+        maxNum = num;
+        if (match[1]) prefix = match[1];
+        padLength = match[2].length;
+      }
+    }
+  }
+  const nextNum = maxNum > 0 ? maxNum + 1 : defaultNumber;
+  return `${prefix}${String(nextNum).padStart(padLength, "0")}`;
 }
 
 function referenceNumber(value, prefix) {
@@ -152,7 +173,7 @@ app.post("/api/auth/login", requireCsrf, async (req, res, next) => {
   }
 });
 
-app.post("/api/auth/logout", requireCsrf, requireAdmin, (req, res, next) => {
+app.post("/api/auth/logout", requireCsrf, (req, res, next) => {
   req.session.destroy((error) => {
     if (error) return next(error);
     res.clearCookie("dezora_admin_session", { httpOnly: true, sameSite: "lax", secure: process.env.NODE_ENV === "production" });
@@ -243,6 +264,18 @@ app.get("/api/certificates/:certificateId/photo", async (req, res, next) => {
   }
 });
 
+app.get("/api/admin/next-ids", requireAdmin, async (req, res, next) => {
+  try {
+    const [rows] = await pool.query("SELECT certificate_id, student_id FROM certificates");
+    res.json({
+      certificate_id: nextSeriesId(rows.map((row) => row.certificate_id), "DTB", 1001),
+      student_id: nextSeriesId(rows.map((row) => row.student_id), "DT", 2026001),
+    });
+  } catch (error) {
+    next(error);
+  }
+});
+
 app.get("/api/admin/dashboard", requireAdmin, async (req, res, next) => {
   try {
     const [[stats]] = await pool.query(
@@ -262,7 +295,7 @@ app.get("/api/admin/certificates", requireAdmin, async (req, res, next) => {
     if (!search) {
       [rows] = await pool.query(`${baseSelect} ORDER BY created_at DESC LIMIT 500`);
     } else {
-      const like = `%${search}%`;
+      const like = `%${search.replace(/[\\%_]/g, "\\$&")}%`;
       [rows] = await pool.execute(
         `${baseSelect} WHERE certificate_id LIKE ? OR student_id LIKE ? OR student_name LIKE ? OR course_name LIKE ? OR guardian_name LIKE ? OR city LIKE ? OR batch_name LIKE ? OR mentor_name LIKE ? ORDER BY created_at DESC LIMIT 500`,
         [like, like, like, like, like, like, like, like],

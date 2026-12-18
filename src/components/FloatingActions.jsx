@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { FaWhatsapp, FaArrowUp } from "react-icons/fa";
+import { whatsAppLink } from "../siteContact";
 import "./FloatingActions.css";
 
 const FloatingActions = () => {
@@ -33,7 +34,7 @@ const FloatingActions = () => {
     <>
       {/* WhatsApp Button (Upper Position with Breathing Glow & Contained Ripple) */}
       <a
-        href="https://wa.me/917837878383?text=Hello%20Dezora%20Technologies,%20I%20would%20like%20to%20know%20more%20about%20your%20services."
+        href={whatsAppLink()}
         target="_blank"
         rel="noreferrer"
         className="dz-float-btn dz-float-wa"

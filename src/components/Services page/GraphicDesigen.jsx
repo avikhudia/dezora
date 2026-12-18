@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import "./GraphicDesigen.css";
+import EnquiryForm from "../EnquiryForm";
 
 const faqData = [
   {
@@ -92,7 +93,7 @@ function GraphicDesigen() {
                     <span></span>
 
                     <div className="wdx-browser-url">
-                      dezora.tech / brand-studio
+                      dezoratechnologies.com / brand-studio
                     </div>
                   </div>
 
@@ -755,6 +756,8 @@ function GraphicDesigen() {
           </div>
         </div>
       </section>
+
+      <EnquiryForm kind="service" topic="Graphic Design" heading="Enquire about graphic design" intro="Share the project you have in mind. This enquiry goes to the Dezora Technologies team." />
 
       {/* FINAL CTA */}
       <section className="wdx-final" id="contact">

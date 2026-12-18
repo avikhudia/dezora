@@ -1,5 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
+import EnquiryForm from "../EnquiryForm";
 import "./CoursesHub.css";
 
 function CoursesHub() {
@@ -442,6 +443,12 @@ function CoursesHub() {
           </div>
         </div>
       </section>
+      <EnquiryForm
+        kind="course"
+        topic="Course enquiry"
+        heading="Ask about a course"
+        intro="Tell us which course you want and when you can start. This enquiry goes to the Dezora Technologies team."
+      />
     </div>
   );
 }

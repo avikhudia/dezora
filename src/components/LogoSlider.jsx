@@ -39,12 +39,12 @@ function LogoSlider() {
  
 
   <h2>
-    Brands <span>That Trust Dezora</span>
+    Brands <span>That Trust Dezora Technologies</span>
   </h2>
 
   <p>
     Trusted by startups, enterprises, educational institutions, and growing
-    businesses worldwide for innovative web development, digital marketing,
+    businesses for web development, digital marketing,
     branding, and software solutions.
   </p>
 </div>

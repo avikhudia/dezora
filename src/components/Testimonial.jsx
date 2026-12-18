@@ -11,7 +11,7 @@ const testimonialsData = [
     role: "Business Owner",
     rating: "5.0",
     quote:
-      "Dezora helped us turn a basic digital presence into something professional, structured and genuinely useful for our business.",
+      "Dezora Technologies helped us turn a basic digital presence into something professional, structured and genuinely useful for our business.",
     category: "DIGITAL MARKETING",
     link: "/services/digital-marketing",
     featured: false,

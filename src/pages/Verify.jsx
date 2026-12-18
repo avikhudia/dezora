@@ -1,15 +1,7 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { useSearchParams } from "react-router-dom";
+import { formatIssueDate } from "../components/dateFormat";
 import "./Verify.css";
-
-function formatDate(value) {
-  if (!value) return "—";
-  return new Date(`${value}T00:00:00`).toLocaleDateString("en-IN", {
-    day: "2-digit",
-    month: "short",
-    year: "numeric",
-  });
-}
 
 function VerificationRecord({ certificate, onVerifyAnother }) {
   const valid = certificate.status === "Valid";
@@ -64,11 +56,11 @@ function VerificationRecord({ certificate, onVerifyAnother }) {
             {certificate.batch_name && <div><dt><i className="bi bi-collection" /> Assigned Batch</dt><dd>{certificate.batch_name}</dd></div>}
             <div><dt><i className="bi bi-mortarboard" /> Enrolled Program</dt><dd>{certificate.course_name}</dd></div>
             <div><dt><i className="bi bi-calendar-range" /> Course Duration</dt><dd>{certificate.internship_duration}</dd></div>
-            {(certificate.start_date || certificate.end_date) && <div><dt><i className="bi bi-calendar2-week" /> Course Period</dt><dd>{formatDate(certificate.start_date)} – {formatDate(certificate.end_date)}</dd></div>}
+            {(certificate.start_date || certificate.end_date) && <div><dt><i className="bi bi-calendar2-week" /> Course Period</dt><dd>{formatIssueDate(certificate.start_date)} – {formatIssueDate(certificate.end_date)}</dd></div>}
             {certificate.training_mode && <div><dt><i className="bi bi-laptop" /> Course Mode</dt><dd>{certificate.training_mode}</dd></div>}
             {certificate.mentor_name && <div><dt><i className="bi bi-person-workspace" /> Trainer / Course Coordinator</dt><dd>{certificate.mentor_name}</dd></div>}
             {certificate.grade && <div><dt><i className="bi bi-award" /> Grade / Distinction</dt><dd>{certificate.grade}</dd></div>}
-            <div><dt><i className="bi bi-calendar-check" /> Issue Date</dt><dd>{formatDate(certificate.issue_date)}</dd></div>
+            <div><dt><i className="bi bi-calendar-check" /> Issue Date</dt><dd>{formatIssueDate(certificate.issue_date)}</dd></div>
             {certificate.performance && <div className="verify-record-performance"><dt><i className="bi bi-card-text" /> Performance</dt><dd>{certificate.performance}</dd></div>}
             <div><dt><i className="bi bi-shield-check" /> Status &amp; Validity</dt><dd><span className={`verify-record-inline-status ${valid ? "is-valid" : "is-revoked"}`}>{valid ? "Verified and valid" : "Revoked"}</span></dd></div>
             <div><dt><i className="bi bi-building" /> Issuing Authority</dt><dd>Dezora Technologies</dd></div>
@@ -91,6 +83,11 @@ function Verify() {
   const [searchParams] = useSearchParams();
   const linkedIdentifier = searchParams.get("identifier") || "";
   const [certificateId, setCertificateId] = useState(linkedIdentifier);
+  const [seenIdentifier, setSeenIdentifier] = useState(linkedIdentifier);
+  if (linkedIdentifier !== seenIdentifier) {
+    setSeenIdentifier(linkedIdentifier);
+    setCertificateId(linkedIdentifier);
+  }
   const [certificate, setCertificate] = useState(null);
   const [message, setMessage] = useState("");
   const [loading, setLoading] = useState(Boolean(linkedIdentifier));

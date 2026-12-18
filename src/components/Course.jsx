@@ -6,7 +6,6 @@ import img4 from "../assets/graphic design.webp";
 import img2 from "../assets/digital marketing.webp";
 import img3 from "../assets/video edit.webp";
 import img5 from "../assets/basic computer.webp";
-import img6 from "../assets/Typeing.webp";
 import dezoraLogo from "../assets/Dezora_logo.png";
 
 const PortfolioSlider = () => {
@@ -67,7 +66,7 @@ const PortfolioSlider = () => {
     },
     {
       id: 6,
-      image: img6,
+      image: "/images/typing-course.webp",
       category: "Professional Skills",
       title: "Typing Course",
       description: "High-Speed Touch Typing & Accuracy in Hindi & English.",

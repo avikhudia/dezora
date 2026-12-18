@@ -38,8 +38,8 @@ const accordionData = [
             <div className="dzabout-visual">
               <div className="dzabout-main-image">
                 <img
-                  src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=1200&q=85"
-                  alt="Dezora Technologies Team"
+                  src="/images/about-team.svg"
+                  alt="Dezora Technologies team. Replace public/images/about-team.svg with the studio photo."
                 />
                 <div className="dzabout-image-overlay"></div>
                 <div className="dzabout-scan-beam"></div>
@@ -52,8 +52,8 @@ const accordionData = [
 
               <div className="dzabout-secondary-image">
                 <img
-                  src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=800&q=85"
-                  alt="Digital Collaboration"
+                  src="/images/about-collaboration.svg"
+                  alt="Dezora Technologies collaboration. Replace public/images/about-collaboration.svg with the final photo."
                 />
 
                 <div className="dzabout-secondary-label">
