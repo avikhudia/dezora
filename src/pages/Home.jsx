@@ -20,21 +20,26 @@ import "./Home.css";
 
 function Home() {
   return (
-    <div style={{ animation: "fadeIn 0.5s ease-in-out" }}>
+    <div>
       <Hero />
       <Services />
-      <section className="container dz-home-plain">
-        <h2>Why Choose Dezora</h2>
-        <ul>
-          <li>Website, marketing and training under one roof</li>
-          <li>Local team in Abohar, easy to meet and easy to reach</li>
-          <li>Clear pricing and regular progress updates</li>
-          <li>Real projects, not just theory</li>
-          <li>250+ projects delivered, with practical training for students in Abohar</li>
-        </ul>
-        <p>
-          <Link to="/courses">View all courses</Link>
-        </p>
+      <section className="dz-home-plain">
+        <div className="container">
+          <div className="dz-home-plain-card">
+            <p className="dz-home-kicker">Why Dezora</p>
+            <h2>Why Choose Dezora</h2>
+            <ul>
+              <li>Website, marketing and training under one roof</li>
+              <li>Local team in Abohar, easy to meet and easy to reach</li>
+              <li>Clear pricing and regular progress updates</li>
+              <li>Real projects, not just theory</li>
+              <li>250+ projects delivered, with practical training for students in Abohar</li>
+            </ul>
+            <p>
+              <Link to="/courses" className="dz-home-text-link">View all courses</Link>
+            </p>
+          </div>
+        </div>
       </section>
       <Counter />
       <HowIt />
@@ -44,26 +49,32 @@ function Home() {
       <FandQ />
       <Testimonial />
       <LogoSlider />
-      <section className="container dz-home-contact">
-        <h2>Contact</h2>
-        <p>
-          Dezora Technologies, {BUSINESS_ADDRESS_DISPLAY}. Phone:{" "}
-          <a href={BUSINESS_PHONE_TEL}>{BUSINESS_PHONE_DISPLAY}</a>. Email:{" "}
-          <a href={`mailto:${BUSINESS_EMAIL}`}>{BUSINESS_EMAIL}</a>.
-        </p>
-        <p>
-          <Link to="/contact" data-cta="Contact Dezora">Get a Free Website Consultation</Link>
-        </p>
+      <section className="dz-home-contact">
+        <div className="container">
+          <div className="dz-home-contact-card">
+            <div className="dz-home-contact-copy">
+              <p className="dz-home-kicker">Contact</p>
+              <h2>Talk to Dezora Technologies</h2>
+              <p>
+                Dezora Technologies, {BUSINESS_ADDRESS_DISPLAY}. Phone:{" "}
+                <a href={BUSINESS_PHONE_TEL}>{BUSINESS_PHONE_DISPLAY}</a>. Email:{" "}
+                <a href={`mailto:${BUSINESS_EMAIL}`}>{BUSINESS_EMAIL}</a>.
+              </p>
+            </div>
+            <div className="dz-home-contact-actions">
+              <a href={BUSINESS_PHONE_TEL} className="dz-home-cta">
+                Call {BUSINESS_PHONE_DISPLAY}
+              </a>
+              <a href={`mailto:${BUSINESS_EMAIL}`} className="dz-home-cta dz-home-cta-secondary">
+                Email {BUSINESS_EMAIL}
+              </a>
+              <Link to="/contact" className="dz-home-cta" data-cta="Contact Dezora">
+                Get a Free Website Consultation
+              </Link>
+            </div>
+          </div>
+        </div>
       </section>
-
-      <style>
-        {`
-          @keyframes fadeIn {
-            from { opacity: 0; }
-            to { opacity: 1; }
-          }
-        `}
-      </style>
     </div>
   );
 }

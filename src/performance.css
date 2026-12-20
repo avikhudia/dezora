@@ -1,0 +1,123 @@
+/* Keep scrolling cheap: no infinite decorative motion, no large-area blur. */
+html {
+  scroll-behavior: auto;
+}
+
+.dezora-header-shell,
+.dezora-header-shell.dz-scrolled-state,
+.dzcontact-card,
+.dzcontact-bottom,
+.dzmap-map-label,
+.dzmap-floating-info,
+.dzmap-coordinates,
+.dzmap-quick-row,
+.counter-card,
+.dz-float-top,
+.dz-node,
+.dz-mini-card,
+.dz-floating-badge,
+.beforeSection__toggle,
+.beforeSection__stat,
+.beforeSection__frame {
+  backdrop-filter: none !important;
+  -webkit-backdrop-filter: none !important;
+}
+
+.dzfaq-grid,
+.dzfaq-beam,
+.dzfaq-availability span,
+.dzfaq-live-dot,
+.dzfaq-panel::before,
+.dzfaq-visual-icon,
+.dzfaq-data-bars span,
+.dzfaq-data-lines span,
+.dzfaq-status-dot,
+.dzcontact-bg-grid,
+.dzcontact-icon-ring,
+.dzmap-grid-bg,
+.dzmap-scan-line,
+.dzmap-live-dot,
+.dzmap-hub-orbit,
+.dzmap-orbit-a,
+.dzmap-orbit-b,
+.dzmap-pin-core,
+.dzmap-floating-info,
+.dzmap-panel-icon-ring,
+.dzform-ring,
+.dzform-ring-one,
+.dzform-ring-two,
+.dzform-tag-one,
+.dzform-tag-two,
+.dzform-tag-three,
+.dzform-tag-four,
+.dzform-availability-core,
+.dzform-float-tag,
+.dzform-live-dot,
+.dz-float-wa,
+.dz-wa-ripple-ring,
+.dztest-live-dot,
+.dztest-signal,
+.dztest-signal span,
+.dz-grid-bg,
+.dz-floating-badge,
+.dz-orbit,
+.orbit-one,
+.orbit-two,
+.dz-float-chip,
+.dz-engine-card::before,
+.dz-node,
+.node-1,
+.node-2,
+.node-3,
+.node-4,
+.dz-mini-card,
+.counter-glow,
+.counter-bg,
+.counter-bg-1,
+.counter-bg-2,
+.counter-shine,
+.counter-icon-glow,
+.counter-card::before,
+.logo-track,
+.wdx-grid,
+.wdx-beam,
+.wdx-live-dot,
+.wdx-browser,
+.wdx-code-sweep,
+.wdx-float-card,
+.dz-course-grid,
+.dz-course-beam,
+.dz-course-live-dot,
+.dz-course-float,
+.gridMotion,
+.dz-service-grid,
+.dz-service-grid-alt,
+.we-creative-badge,
+.we-badge-spin-group,
+.left-card,
+.right-card,
+.dzabout-main-image,
+.founder-card,
+.co-badge {
+  animation: none !important;
+}
+
+.dzfaq-glow,
+.dzcontact-glow,
+.dzmap-orb,
+.dz-glow,
+.counter-glow,
+.counter-bg,
+.counter-icon-glow,
+.wdx-beam {
+  filter: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}

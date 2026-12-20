@@ -21,7 +21,7 @@ const TermsConditions = () => {
           </h1>
           <p className="dz-legal-subtitle">
             Welcome to Dezora Technologies (&ldquo;Dezora,&rdquo; &ldquo;we,&rdquo; &ldquo;our,&rdquo; or &ldquo;us&rdquo;). These Terms and Conditions govern your use of our website,{" "}
-            <a href="https://dezoratechnologies.com/" target="_blank" rel="noopener noreferrer" style={{ color: "#2563eb", fontWeight: 600, textDecoration: "none" }}>
+            <a href="https://dezoratechnologies.com/" target="_blank" rel="noopener noreferrer" style={{ color: "#0b0d10", fontWeight: 600, textDecoration: "none" }}>
               https://dezoratechnologies.com/
             </a>
             , and the services we provide.
@@ -267,14 +267,14 @@ const TermsConditions = () => {
                     display: "inline-flex",
                     alignItems: "center",
                     gap: "8px",
-                    background: "#eff6ff",
-                    color: "#2563eb",
+                    background: "#f5f6f3",
+                    color: "#0b0d10",
                     padding: "10px 18px",
                     borderRadius: "12px",
                     fontWeight: 650,
                     fontSize: "14.5px",
                     textDecoration: "none",
-                    border: "1px solid rgba(37,99,235,0.2)"
+                    border: "1px solid rgba(11,13,16,0.2)"
                   }}
                 >
                   <i className="bi bi-shield-lock-fill" />
@@ -340,7 +340,7 @@ const TermsConditions = () => {
               </p>
               <div
                 style={{
-                  background: "#f8fafc",
+                  background: "#f5f6f3",
                   border: "1px solid rgba(15,18,22,.08)",
                   borderRadius: "16px",
                   padding: "20px 24px",
@@ -355,23 +355,23 @@ const TermsConditions = () => {
                   <strong style={{ color: "#0b0d10", fontSize: "16px" }}>Dezora Technologies</strong>
                 </div>
                 <div>
-                  <span style={{ color: "#64748b" }}>Website: </span>
-                  <a href="https://dezoratechnologies.com/" target="_blank" rel="noopener noreferrer" style={{ color: "#2563eb", fontWeight: 600, textDecoration: "none" }}>
+                  <span style={{ color: "#5c656a" }}>Website: </span>
+                  <a href="https://dezoratechnologies.com/" target="_blank" rel="noopener noreferrer" style={{ color: "#0b0d10", fontWeight: 600, textDecoration: "none" }}>
                     https://dezoratechnologies.com/
                   </a>
                 </div>
                 <div>
-                  <span style={{ color: "#64748b" }}>Email: </span>
-                  <a href="mailto:info@dezoratechnologies.com" style={{ color: "#2563eb", fontWeight: 600, textDecoration: "none" }}>
+                  <span style={{ color: "#5c656a" }}>Email: </span>
+                  <a href="mailto:info@dezoratechnologies.com" style={{ color: "#0b0d10", fontWeight: 600, textDecoration: "none" }}>
                     info@dezoratechnologies.com
                   </a>
                 </div>
                 <div>
-                  <span style={{ color: "#64748b" }}>Location: </span>
-                  <strong style={{ color: "#1e293b" }}>South Avenue, Street No. 5, Abohar, Punjab - 152116</strong>
+                  <span style={{ color: "#5c656a" }}>Location: </span>
+                  <strong style={{ color: "#171a1d" }}>South Avenue, Street No. 5, Abohar, Punjab - 152116</strong>
                 </div>
               </div>
-              <p style={{ marginTop: "16px", fontSize: "14px", color: "#64748b", fontStyle: "italic" }}>
+              <p style={{ marginTop: "16px", fontSize: "14px", color: "#5c656a", fontStyle: "italic" }}>
                 Please include &ldquo;Terms and Conditions Enquiry&rdquo; in the subject line of your email.
               </p>
             </article>
@@ -408,11 +408,11 @@ const TermsConditions = () => {
               border: "1px solid rgba(15,18,22,.08)",
               borderRadius: "16px",
               marginTop: "20px",
-              color: "#1e293b",
+              color: "#171a1d",
               fontWeight: 700,
               fontSize: "15px"
             }}>
-              <i className="bi bi-shield-check" style={{ color: "#2563eb", marginRight: "8px", fontSize: "17px" }} />
+              <i className="bi bi-shield-check" style={{ color: "#0b0d10", marginRight: "8px", fontSize: "17px" }} />
               Dezora Technologies — Clear Agreements, High Standards, and Client Trust.
             </div>
           </div>

@@ -672,7 +672,7 @@
 
     color: var(--dzt-text);
 
-    font-size: clamp(42px, 5vw, 68px);
+    font-size: clamp(1.85rem, 3vw, 2.75rem);
     line-height: .98;
 
     font-weight: 550;
@@ -995,7 +995,7 @@
     }
 
     .dzt-title {
-        font-size: clamp(45px, 8vw, 65px);
+        font-size: clamp(1.8rem, 4.4vw, 2.5rem);
     }
 }
 
@@ -1112,7 +1112,7 @@
     }
 
     .dzt-title {
-        font-size: clamp(39px, 12vw, 53px);
+        font-size: clamp(1.7rem, 6vw, 2.2rem);
 
         letter-spacing: -2.5px;
     }

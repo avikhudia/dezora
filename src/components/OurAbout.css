@@ -533,7 +533,7 @@
   .dzabout-visual{min-height:590px;}
   .dzabout-main-image{height:430px;}
   .dzabout-secondary-image{height:280px;}
-  .dzabout-content > h2{font-size:clamp(32px,4.8vw,52px);}
+  .dzabout-content > h2{font-size:clamp(1.75rem, 3vw, 2.5rem);}
 }
 
 @media(max-width:991px){

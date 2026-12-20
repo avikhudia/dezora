@@ -260,7 +260,7 @@
 }
 
 .course-text {
-    font-size: clamp(28px, 4vw, 48px);
+    font-size: clamp(1.7rem, 3vw, 2.4rem);
     font-weight: 800;
     line-height: 1.2;
     color: #111111;
