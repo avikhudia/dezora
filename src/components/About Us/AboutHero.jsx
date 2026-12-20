@@ -106,7 +106,11 @@ const AboutHero = () => {
           user-select: none;
         }
 
-        .we-text h1 {
+        .we-text .line1,
+        .we-text .line2 {
+          position: relative;
+          z-index: 1;
+          display: block;
           margin: 0;
           font-family: Inter, Arial, sans-serif;
           font-size: clamp(130px, 13vw, 205px);
@@ -116,11 +120,20 @@ const AboutHero = () => {
           color: var(--wa-black);
         }
 
-        .we-text .line1,
-        .we-text .line2 {
-          position: relative;
-          z-index: 1;
-          display: block;
+        .about-seo-heading {
+          background: #f8f6f2;
+          padding: 28px 16px 8px;
+          text-align: center;
+        }
+
+        .about-seo-heading h1 {
+          max-width: 860px;
+          margin: 0 auto;
+          font-size: clamp(24px, 3.4vw, 38px);
+          line-height: 1.25;
+          letter-spacing: -0.4px;
+          font-weight: 800;
+          color: #050505;
         }
 
         .we-creative-badge {
@@ -321,7 +334,8 @@ const AboutHero = () => {
             min-height: 560px;
           }
 
-          .we-text h1 {
+          .we-text .line1,
+        .we-text .line2 {
             font-size: clamp(120px, 16vw, 180px);
           }
 
@@ -339,7 +353,8 @@ const AboutHero = () => {
             min-height: 520px;
           }
 
-          .we-text h1 {
+          .we-text .line1,
+        .we-text .line2 {
             font-size: clamp(110px, 19vw, 165px);
             letter-spacing: -8px;
           }
@@ -445,7 +460,8 @@ const AboutHero = () => {
             padding: 45px 10px 35px;
           }
 
-          .we-text h1 {
+          .we-text .line1,
+        .we-text .line2 {
             font-size: clamp(92px, 29vw, 145px);
             line-height: .76;
             letter-spacing: -7px;
@@ -491,7 +507,7 @@ const AboutHero = () => {
             width: auto;
             min-width: 190px;
             max-width: 220px;
-            right: -4%;
+            right: 2%;
             bottom: 13%;
             transform: rotate(7deg);
           }
@@ -521,7 +537,8 @@ const AboutHero = () => {
             padding: 40px 5px 30px;
           }
 
-          .we-text h1 {
+          .we-text .line1,
+        .we-text .line2 {
             font-size: clamp(82px, 30vw, 125px);
             line-height: .77;
             letter-spacing: -6px;
@@ -556,7 +573,7 @@ const AboutHero = () => {
 
           .right-card {
             min-width: 170px;
-            right: -9%;
+            right: 2%;
             bottom: 12%;
           }
 
@@ -586,7 +603,8 @@ const AboutHero = () => {
             min-height: 390px;
           }
 
-          .we-text h1 {
+          .we-text .line1,
+        .we-text .line2 {
             font-size: 88px;
           }
 
@@ -673,10 +691,8 @@ const AboutHero = () => {
         <div className="container">
           <div className="we-wrapper">
             <div className="we-text">
-              <h1>
-                <span className="line1">WE</span>
-                <span className="line2">ARE</span>
-              </h1>
+              <p className="line1" aria-hidden="true">WE</p>
+              <p className="line2" aria-hidden="true">ARE</p>
             </div>
 
             <div className="we-creative-badge">
@@ -730,6 +746,11 @@ const AboutHero = () => {
               </div>
             </div>
           </div>
+        </div>
+      </section>
+      <section className="about-seo-heading">
+        <div className="container">
+          <h1>About Dezora Technologies: Websites, Marketing and Tech Training in Abohar</h1>
         </div>
       </section>
     </>

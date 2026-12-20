@@ -45,7 +45,7 @@ function BrandLogo() {
 function CaseCard({ item }) {
   return (
     <article className={`case-card case-card--${item.theme}`}>
-      <img src={item.image} alt={item.title} className="case-card__image" />
+      <img src={item.image} alt={item.title} className="case-card__image" loading="lazy" />
 
       <div className="case-card__overlay case-card__overlay--theme"></div>
       <div className="case-card__overlay case-card__overlay--shade"></div>

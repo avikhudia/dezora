@@ -1,34 +1,10 @@
 import React, { useState } from "react";
 import "./GraphicDesigen.css";
 import EnquiryForm from "../EnquiryForm";
+import RelatedLinks from "../RelatedLinks";
+import { serviceFaqItems } from "../../pageFaqs";
 
-const faqData = [
-  {
-    question: "Will I get full copyright and commercial ownership of the designs?",
-    answer:
-      "Yes, 100%. Upon project completion and final payment, complete commercial intellectual property rights and raw master files belong entirely to you.",
-  },
-  {
-    question: "What file formats will you provide upon delivery?",
-    answer:
-      "You receive infinite-resolution vector master files (Adobe Illustrator .AI, .EPS, .SVG) as well as production-ready print files (high-res CMYK PDF) and digital formats (transparent PNG, WebP, JPG).",
-  },
-  {
-    question: "How many design concepts do you present initially?",
-    answer:
-      "Depending on the package selected, we develop 3 to 5 unique, distinctly different visual directions before refining your chosen path to perfection.",
-  },
-  {
-    question: "Do you design both digital assets and physical print materials?",
-    answer:
-      "Yes! We design everything from social media graphics and digital pitch decks to print-ready business cards, packaging, brochures, billboards, and exhibition booths.",
-  },
-  {
-    question: "How long does a complete brand identity project take?",
-    answer:
-      "A logo and essential stationery project typically takes 5–8 business days, while an exhaustive brand identity with complete guidelines requires approximately 2–3 weeks.",
-  },
-];
+const faqData = serviceFaqItems("/services/graphic-design");
 
 function GraphicDesigen() {
   const [activeFaq, setActiveFaq] = useState(0);
@@ -61,14 +37,11 @@ function GraphicDesigen() {
               </div>
 
               <h1>
-                Visual identity that
-                <span>demands attention.</span>
+                Graphic Design Services in Abohar
               </h1>
 
               <p className="wdx-hero-copy">
-                We build unforgettable brand identities, distinctive logos,
-                striking marketing collaterals, and high-impact social media visuals
-                that make your business instantly recognizable and trusted.
+                A clear, consistent look helps customers trust you. We design visuals that work online and in print, including logo and brand identity, social media posts and banners, brochures, flyers and visiting cards, packaging and label design, and ad creatives for Google and Meta.
               </p>
 
               <div className="wdx-hero-actions">
@@ -756,6 +729,8 @@ function GraphicDesigen() {
           </div>
         </div>
       </section>
+
+      <RelatedLinks />
 
       <EnquiryForm kind="service" topic="Graphic Design" heading="Enquire about graphic design" intro="Share the project you have in mind. This enquiry goes to the Dezora Technologies team." />
 

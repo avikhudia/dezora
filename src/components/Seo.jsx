@@ -1,6 +1,5 @@
 import { useEffect } from "react";
 import { useLocation } from "react-router-dom";
-import { trackPageView } from "../analytics";
 import { resolvePageMeta } from "../siteMeta";
 
 function upsertMeta(attribute, key, content) {
@@ -26,10 +25,16 @@ export default function Seo() {
     upsertMeta("property", "og:url", meta.url);
     upsertMeta("property", "og:type", "website");
     upsertMeta("property", "og:site_name", "Dezora Technologies");
-    upsertMeta("property", "og:image", "https://dezoratechnologies.com/images/dezora-logo.png");
-    upsertMeta("name", "twitter:card", "summary");
+    upsertMeta("property", "og:image", meta.image);
+    upsertMeta("property", "og:image:width", "1200");
+    upsertMeta("property", "og:image:height", "630");
+    upsertMeta("name", "twitter:card", "summary_large_image");
     upsertMeta("name", "twitter:title", meta.title);
     upsertMeta("name", "twitter:description", meta.description);
+    upsertMeta("name", "twitter:image", meta.image);
+
+    const keywords = document.head.querySelector('meta[name="keywords"]');
+    if (keywords) keywords.remove();
 
     let canonical = document.head.querySelector('link[rel="canonical"]');
     if (!canonical) {
@@ -48,8 +53,6 @@ export default function Seo() {
       document.head.appendChild(script);
     }
     script.textContent = JSON.stringify(meta.jsonLd);
-
-    trackPageView(`${location.pathname}${location.search}`);
   }, [location.pathname, location.search]);
 
   return null;

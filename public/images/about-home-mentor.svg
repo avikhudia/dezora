@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-label="Placeholder for a Dezora Technologies mentor photo">
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900" role="img" aria-label="Dezora Technologies mentor">
   <rect width="1400" height="900" fill="#10141a"/>
   <rect x="48" y="48" width="1304" height="804" fill="none" stroke="#ffffff" stroke-width="4" stroke-dasharray="18 12"/>
   <text x="700" y="420" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="700">Mentor with students</text>
-  <text x="700" y="478" text-anchor="middle" fill="#c5ccd1" font-family="Arial, Helvetica, sans-serif" font-size="24">Replace /images/about-home-mentor.svg</text>
+  <text x="700" y="478" text-anchor="middle" fill="#c5ccd1" font-family="Arial, Helvetica, sans-serif" font-size="24">Mentor guidance</text>
 </svg>

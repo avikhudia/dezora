@@ -1,0 +1,35 @@
+.dz-home-plain {
+  padding: 56px 0 16px;
+}
+
+.dz-home-plain h2 {
+  font-size: clamp(28px, 4vw, 40px);
+  margin-bottom: 16px;
+  color: #0f172a;
+}
+
+.dz-home-plain ul {
+  padding-left: 18px;
+  color: #334155;
+  line-height: 1.8;
+}
+
+.dz-home-plain a {
+  color: #2563eb;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.dz-home-contact {
+  padding: 24px 0 72px;
+}
+
+.dz-home-contact h2 {
+  font-size: clamp(28px, 4vw, 40px);
+  margin-bottom: 12px;
+}
+
+.dz-home-contact p {
+  color: #334155;
+  line-height: 1.7;
+}

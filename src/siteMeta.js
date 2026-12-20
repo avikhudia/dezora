@@ -1,57 +1,66 @@
-import faqItems from "./faqItems";
+import { faqsForPath } from "./pageFaqs.js";
+import {
+  BUSINESS_EMAIL,
+  BUSINESS_LOCALITY,
+  BUSINESS_NAME,
+  BUSINESS_PHONE_DISPLAY,
+  BUSINESS_POSTAL_CODE,
+  BUSINESS_REGION,
+  BUSINESS_SOCIAL,
+  BUSINESS_STREET,
+} from "./siteContact.js";
 
 export const SITE_ORIGIN = "https://dezoratechnologies.com";
-const SHARE_IMAGE = `${SITE_ORIGIN}/images/dezora-logo.png`;
+export const SHARE_IMAGE = `${SITE_ORIGIN}/images/dezora-og.jpg`;
+export const LOGO_IMAGE = `${SITE_ORIGIN}/images/dezora-logo.png`;
 
 const organization = {
-  "@type": ["Organization", "LocalBusiness", "EducationalOrganization"],
+  "@type": ["LocalBusiness", "EducationalOrganization"],
   "@id": `${SITE_ORIGIN}/#organization`,
-  name: "Dezora Technologies",
-  url: SITE_ORIGIN,
-  email: "info@dezoratechnologies.com",
-  telephone: "+917837878383",
+  name: BUSINESS_NAME,
+  url: `${SITE_ORIGIN}/`,
+  email: BUSINESS_EMAIL,
+  telephone: BUSINESS_PHONE_DISPLAY,
   image: SHARE_IMAGE,
-  logo: SHARE_IMAGE,
+  logo: LOGO_IMAGE,
   address: {
     "@type": "PostalAddress",
-    streetAddress: "South Avenue, Street No. 5",
-    addressLocality: "Abohar",
-    addressRegion: "Punjab",
-    postalCode: "152116",
+    streetAddress: BUSINESS_STREET,
+    addressLocality: BUSINESS_LOCALITY,
+    addressRegion: BUSINESS_REGION,
+    postalCode: BUSINESS_POSTAL_CODE,
     addressCountry: "IN",
   },
-  sameAs: [
-    "https://www.instagram.com/dezoratechnologies",
-    "https://www.linkedin.com/company/dezoratechnologies",
-    "https://www.facebook.com/dezoratechnologies",
-  ],
+  areaServed: "Abohar, Punjab",
+  sameAs: [BUSINESS_SOCIAL.instagram, BUSINESS_SOCIAL.linkedin, BUSINESS_SOCIAL.facebook],
 };
 
 const pages = {
   "/": {
-    title: "Dezora Technologies | Websites, Marketing & Innovation",
+    title: "Web Development, SEO & Computer Courses in Abohar | Dezora",
     description:
-      "Dezora Technologies builds websites, software, SEO, and digital marketing for businesses in Abohar, and trains students in practical technology courses.",
+      "Dezora Technologies, Abohar: website development, SEO, Google Ads and app development for businesses, plus job-ready courses in web, marketing and design.",
   },
-  "/AboutUs": {
-    title: "About Us | Dezora Technologies",
+  "/about-us": {
+    title: "About Dezora Technologies | Web & Training Company, Abohar",
     description:
-      "Dezora Technologies is a digital agency and training institute in Abohar, Punjab, helping businesses grow and students learn practical tech skills.",
+      "Meet Dezora Technologies in Abohar. We build websites, run SEO and ads for local businesses and train students in web, marketing and design skills.",
   },
   "/contact": {
-    title: "Contact Us | Dezora Technologies",
+    title: "Contact Dezora Technologies | Abohar Web & Training Office",
     description:
-      "Contact Dezora Technologies for a website, marketing, software, or course enquiry. Visit South Avenue, Street No. 5, Abohar, Punjab 152116.",
+      "Call or visit Dezora Technologies in Abohar for website quotes, SEO and marketing help, or course admission. Share your requirement and get a quick reply.",
   },
   "/verify": {
     title: "Student Certificate Verification | Dezora Technologies",
     description:
       "Verify a Dezora Technologies student registration ID or certificate number against the official training records.",
+    robots: "noindex, follow",
   },
   "/courses": {
-    title: "Courses Hub | Dezora Technologies",
+    title: "Computer & IT Courses in Abohar | Dezora Tech Institute",
     description:
-      "Explore practical courses at Dezora Technologies: web development, digital marketing, design, video editing, typing, and basic computer training.",
+      "Join practical courses in Abohar: web development, digital marketing, graphic design, video editing, UI/UX, app development, basic computer and typing.",
   },
   "/privacy-policy": {
     title: "Privacy Policy | Dezora Technologies",
@@ -59,7 +68,7 @@ const pages = {
       "Read how Dezora Technologies collects, uses, and protects information submitted through this website, forms, and student services.",
   },
   "/terms-conditions": {
-    title: "Terms & Conditions | Dezora Technologies",
+    title: "Terms and Conditions | Dezora Technologies",
     description:
       "Terms for using the Dezora Technologies website, enquiring about services, and enrolling in training courses.",
   },
@@ -67,103 +76,106 @@ const pages = {
     title: "Help & Support | Dezora Technologies",
     description:
       "Get help from Dezora Technologies with a website project, marketing work, course question, or technical support request.",
+    robots: "noindex, follow",
   },
   "/services/web-development": {
-    title: "Web Development Services | Dezora Technologies",
+    title: "Website Development Company in Abohar | Dezora",
     description:
-      "Custom website development from Dezora Technologies: responsive business sites, web apps, and launch support for growing brands.",
+      "Custom, fast and secure websites for businesses in Abohar and Punjab. Dezora builds business sites, e-commerce stores and web apps that bring enquiries.",
   },
   "/services/web-design": {
-    title: "Web Design Services | Dezora Technologies",
+    title: "Website Design Services in Abohar | Dezora Technologies",
     description:
-      "Website design by Dezora Technologies, with clear layouts, brand-focused visuals, and pages built to work on mobile and desktop.",
+      "Modern, mobile-friendly website design in Abohar. Dezora designs clean layouts that match your brand and turn visitors into customers. Get a free quote.",
   },
   "/services/ui-ux": {
-    title: "UI/UX Design Services | Dezora Technologies",
+    title: "UI/UX Design Services in Abohar | Dezora Technologies",
     description:
-      "UI and UX design from Dezora Technologies for websites and apps, from research and wireframes through a usable interface.",
+      "User-friendly UI/UX design for websites and apps. Dezora creates wireframes, prototypes and interfaces that are easy to use and improve conversions.",
   },
   "/services/digital-marketing": {
-    title: "Digital Marketing Services | Dezora Technologies",
+    title: "Digital Marketing Services in Abohar | Dezora",
     description:
-      "Digital marketing from Dezora Technologies, including SEO, Google Ads, and social campaigns that help local and growing businesses.",
+      "Grow with Google Ads, social media and content marketing. Dezora runs digital marketing campaigns for Abohar businesses with clear monthly reports.",
   },
   "/services/graphic-design": {
-    title: "Graphic Design Services | Dezora Technologies",
+    title: "Graphic Design Services in Abohar | Dezora Technologies",
     description:
-      "Graphic design from Dezora Technologies for brands, social posts, brochures, and campaign creatives.",
+      "Logos, social media posts, brochures and branding by Dezora Technologies, Abohar. Professional graphic design that makes your business look trusted.",
   },
   "/services/video-editing": {
-    title: "Video Editing Services | Dezora Technologies",
+    title: "Video Editing Services in Abohar | Dezora Technologies",
     description:
-      "Video editing from Dezora Technologies for reels, ads, explainers, and brand films.",
+      "Professional video editing in Abohar: reels, YouTube videos, ads and promos with clean cuts, captions and motion graphics. Send your footage for a quote.",
   },
   "/services/app-development": {
-    title: "App Development Services | Dezora Technologies",
+    title: "App Development Company in Abohar | Dezora",
     description:
-      "Mobile app development from Dezora Technologies for business tools, customer apps, and practical product launches.",
+      "Android and iOS app development for businesses. Dezora plans, designs and builds mobile apps that are fast, secure and easy to use. Request a quote.",
   },
   "/services/seo-services": {
-    title: "SEO Services | Dezora Technologies",
+    title: "SEO Services in Abohar | Rank Higher on Google | Dezora",
     description:
-      "Search engine optimization from Dezora Technologies to improve visibility, on-page structure, and local discovery.",
+      "Get more calls and enquiries with SEO from Dezora Technologies, Abohar. Keyword research, on-page SEO, local SEO and monthly reports. Request a free audit.",
   },
   "/services/software": {
-    title: "Custom Software Development | Dezora Technologies",
+    title: "Custom Software Development in Abohar | Dezora",
     description:
-      "Custom software from Dezora Technologies for business workflows, dashboards, and tools that fit how a team actually works.",
+      "Custom billing, management and automation software for businesses. Dezora builds web-based tools that save time and reduce manual work. Talk to us.",
   },
   "/course/web-development": {
-    title: "Web Development Course | Dezora Technologies",
+    title: "Web Development Course in Abohar | Dezora Tech Institute",
     description:
-      "Learn full-stack web development at Dezora Technologies with lab practice, live projects, and a certificate.",
-    courseName: "Web Development",
+      "Learn HTML, CSS, JavaScript and modern frameworks in Abohar. Build real websites, get trainer support and a project portfolio. Book a free demo class.",
+    courseName: "Web Development Course in Abohar",
   },
   "/course/digital-marketing": {
-    title: "Digital Marketing Course | Dezora Technologies",
+    title: "Digital Marketing Course in Abohar | Dezora Tech Institute",
     description:
-      "Learn digital marketing at Dezora Technologies, including SEO, ads, and social media, with practical campaign work.",
-    courseName: "Digital Marketing",
+      "Learn SEO, Google Ads, social media and content marketing in Abohar with live practice. Get hands-on training and a certificate. Book a free demo class.",
+    courseName: "Digital Marketing Course in Abohar",
   },
   "/course/video-editing": {
-    title: "Video Editing Course | Dezora Technologies",
+    title: "Video Editing Course in Abohar | Dezora Tech Institute",
     description:
-      "Learn video editing at Dezora Technologies in a studio lab, from cuts and color to reels and client projects.",
-    courseName: "Video Editing",
+      "Learn video editing for reels, YouTube and ads in Abohar. Hands-on training in cutting, colour, sound and motion graphics. Book a free demo class.",
+    courseName: "Video Editing Course in Abohar",
   },
   "/course/graphic-design": {
-    title: "Graphic Design Course | Dezora Technologies",
+    title: "Graphic Design Course in Abohar | Dezora Tech Institute",
     description:
-      "Learn graphic design at Dezora Technologies and build a portfolio with branding, layout, and design tools.",
-    courseName: "Graphic Design",
+      "Learn graphic design in Abohar: logos, social media posts, banners and branding with hands-on practice. Build a portfolio. Book a free demo class.",
+    courseName: "Graphic Design Course in Abohar",
   },
   "/course/basic-computer": {
-    title: "Basic Computer Course | Dezora Technologies",
+    title: "Basic Computer Course in Abohar | Dezora Tech Institute",
     description:
-      "Start with computers at Dezora Technologies: Windows, internet, email, and everyday office skills in a guided lab.",
-    courseName: "Basic Computer",
+      "Learn computer basics in Abohar: Windows, MS Word, Excel, PowerPoint, internet and email. Simple classes for students and beginners. Join now.",
+    courseName: "Basic Computer Course in Abohar",
   },
   "/course/typing-course": {
-    title: "Typing Course | Dezora Technologies",
+    title: "Typing Course in Abohar | English & Hindi | Dezora",
     description:
-      "Build typing speed and accuracy at Dezora Technologies with daily lab practice and progress tracking.",
-    courseName: "Typing Course",
+      "Improve your typing speed and accuracy in Abohar. English and Hindi typing practice for exams and office jobs. Join Dezora Tech Institute today.",
+    courseName: "Typing Course in Abohar: English and Hindi",
   },
   "/course/ui-ux": {
-    title: "UI/UX Design Course | Dezora Technologies",
+    title: "UI/UX Design Course in Abohar | Dezora Tech Institute",
     description:
-      "Learn UI and UX design at Dezora Technologies through case studies, wireframes, and portfolio projects.",
-    courseName: "UI/UX Designing",
+      "Learn UI/UX design in Abohar: user research, wireframes, prototypes and Figma. Build a case-study portfolio. Book a free demo class today.",
+    courseName: "UI/UX Design Course in Abohar",
   },
   "/course/app-development": {
-    title: "App Development Course | Dezora Technologies",
+    title: "App Development Course in Abohar | Dezora Tech Institute",
     description:
-      "Learn app development at Dezora Technologies by building a mobile app with guidance from the training team.",
-    courseName: "App Development",
+      "Learn Android and cross-platform app development in Abohar with real projects and trainer support. Build and publish your own app. Book a demo class.",
+    courseName: "App Development Course in Abohar",
   },
 };
 
-const aliases = {
+export const aliases = {
+  "/AboutUs": "/about-us",
+  "/aboutus": "/about-us",
   "/course": "/courses",
   "/terms": "/terms-conditions",
   "/WebDevelopment": "/services/web-development",
@@ -196,8 +208,49 @@ const aliases = {
   "/course/app-development-course": "/course/app-development",
 };
 
+export const PRERENDER_ROUTES = [
+  "/",
+  "/about-us",
+  "/contact",
+  "/courses",
+  "/privacy-policy",
+  "/terms-conditions",
+  "/verify",
+  "/support",
+  "/services/web-development",
+  "/services/web-design",
+  "/services/ui-ux",
+  "/services/digital-marketing",
+  "/services/graphic-design",
+  "/services/video-editing",
+  "/services/app-development",
+  "/services/seo-services",
+  "/services/software",
+  "/course/web-development",
+  "/course/digital-marketing",
+  "/course/video-editing",
+  "/course/graphic-design",
+  "/course/basic-computer",
+  "/course/typing-course",
+  "/course/ui-ux",
+  "/course/app-development",
+];
+
 function absolute(path) {
-  return `${SITE_ORIGIN}${path}`;
+  return path === "/" ? `${SITE_ORIGIN}/` : `${SITE_ORIGIN}${path}`;
+}
+
+function faqSchema(pathname) {
+  const faqs = faqsForPath(pathname);
+  if (!faqs.length) return null;
+  return {
+    "@type": "FAQPage",
+    mainEntity: faqs.map((item) => ({
+      "@type": "Question",
+      name: item.question,
+      acceptedAnswer: { "@type": "Answer", text: item.answer },
+    })),
+  };
 }
 
 export function resolvePageMeta(pathname) {
@@ -214,35 +267,48 @@ export function resolvePageMeta(pathname) {
   const canonicalPath = aliases[pathname] || (pages[pathname] ? pathname : "/");
   const page = pages[canonicalPath] || pages["/"];
   const url = absolute(canonicalPath);
-  const graph = [organization, { "@type": "WebSite", "@id": `${SITE_ORIGIN}/#website`, url: SITE_ORIGIN, name: "Dezora Technologies", publisher: { "@id": `${SITE_ORIGIN}/#organization` } }];
+  const graph = [
+    organization,
+    {
+      "@type": "WebSite",
+      "@id": `${SITE_ORIGIN}/#website`,
+      url: `${SITE_ORIGIN}/`,
+      name: BUSINESS_NAME,
+      publisher: { "@id": `${SITE_ORIGIN}/#organization` },
+    },
+    {
+      "@type": "WebPage",
+      "@id": `${url}#webpage`,
+      url,
+      name: page.title,
+      description: page.description,
+      isPartOf: { "@id": `${SITE_ORIGIN}/#website` },
+    },
+  ];
 
-  if (canonicalPath === "/") {
-    graph.push({
-      "@type": "FAQPage",
-      mainEntity: faqItems.map((item) => ({
-        "@type": "Question",
-        name: item.question,
-        acceptedAnswer: { "@type": "Answer", text: item.answer },
-      })),
-    });
-  }
+  const faqs = faqSchema(canonicalPath);
+  if (faqs) graph.push(faqs);
 
   if (page.courseName) {
     graph.push({
       "@type": "Course",
-      name: `${page.courseName} at Dezora Technologies`,
+      name: page.courseName,
       description: page.description,
       url,
-      provider: { "@id": `${SITE_ORIGIN}/#organization` },
+      provider: {
+        "@type": "Organization",
+        name: BUSINESS_NAME,
+        sameAs: `${SITE_ORIGIN}/`,
+      },
     });
   } else if (canonicalPath.startsWith("/services/")) {
     graph.push({
       "@type": "Service",
-      name: page.title.replace(" | Dezora Technologies", ""),
+      name: page.title.replace(" | Dezora Technologies", "").replace(" | Dezora", ""),
       description: page.description,
       url,
       provider: { "@id": `${SITE_ORIGIN}/#organization` },
-      areaServed: "IN",
+      areaServed: "Abohar, Punjab",
     });
   }
 
@@ -250,7 +316,16 @@ export function resolvePageMeta(pathname) {
     title: page.title,
     description: page.description,
     url,
-    robots: "index, follow",
+    robots: page.robots || "index, follow",
+    image: SHARE_IMAGE,
     jsonLd: { "@context": "https://schema.org", "@graph": graph },
   };
+}
+
+export function escapeHtml(value) {
+  return String(value)
+    .replaceAll("&", "&amp;")
+    .replaceAll("<", "&lt;")
+    .replaceAll(">", "&gt;")
+    .replaceAll('"', "&quot;");
 }

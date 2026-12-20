@@ -36,9 +36,8 @@ function FandQ() {
             <div className="col-lg-5">
               <div className="dzfaq-top-side">
                 <p>
-                  Find answers about website development, SEO, digital
-                  marketing, software development, branding, and training
-                  services.
+                  Answers about website development, SEO, digital marketing,
+                  courses and custom software in Abohar.
                 </p>
 
                 <div className="dzfaq-availability">

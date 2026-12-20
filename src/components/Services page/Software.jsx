@@ -1,34 +1,10 @@
 import React, { useState } from "react";
 import "./Software.css";
 import EnquiryForm from "../EnquiryForm";
+import RelatedLinks from "../RelatedLinks";
+import { serviceFaqItems } from "../../pageFaqs";
 
-const faqData = [
-  {
-    question: "Why should we build custom software instead of buying off-the-shelf SaaS?",
-    answer:
-      "Off-the-shelf software charges recurring monthly per-user licensing fees and forces your business into generic templates. Custom software gives you complete intellectual property ownership, zero per-seat fees, and adapts 100% to your unique operational workflow.",
-  },
-  {
-    question: "How do you ensure data security and multi-role user access?",
-    answer:
-      "We implement enterprise-grade Role-Based Access Control (RBAC), end-to-end data encryption (AES-256), multi-factor authentication (MFA), and secure SQL parameterized queries preventing data leaks.",
-  },
-  {
-    question: "Can our new custom software connect with our existing third-party tools?",
-    answer:
-      "Yes. We specialize in building custom API middleware that integrates smoothly with accounting software (Tally, QuickBooks), payment gateways (Stripe, Razorpay), logistics APIs, and ERP databases.",
-  },
-  {
-    question: "Who owns the code and database when development finishes?",
-    answer:
-      "You own 100% of the proprietary source code, database architecture, and intellectual property. We deploy directly to your private AWS, GCP, or cloud accounts.",
-  },
-  {
-    question: "What level of post-launch maintenance and SLA support do you provide?",
-    answer:
-      "We offer dedicated Service Level Agreement (SLA) support plans covering 24/7 server uptime monitoring, security patches, database backups, and feature sprint additions.",
-  },
-];
+const faqData = serviceFaqItems("/services/software");
 
 function Software() {
   const [activeFaq, setActiveFaq] = useState(0);
@@ -61,14 +37,11 @@ function Software() {
               </div>
 
               <h1>
-                Enterprise software that
-                <span>powers operations.</span>
+                Custom Software Development for Your Business
               </h1>
 
               <p className="wdx-hero-copy">
-                We engineer resilient, scalable custom enterprise software,
-                cloud ERPs, CRM platforms, and high-throughput microservices that
-                automate complex business workflows and eliminate operational drag.
+                If your team still uses registers and spreadsheets, software can save hours every week. We build tools around the way you already work, including billing and inventory systems, school, institute and clinic management software, CRM and lead tracking, reports and dashboards, and integration with WhatsApp, payments and email.
               </p>
 
               <div className="wdx-hero-actions">
@@ -751,6 +724,8 @@ function Software() {
           </div>
         </div>
       </section>
+
+      <RelatedLinks />
 
       <EnquiryForm kind="service" topic="Custom Software" heading="Enquire about custom software" intro="Share the project you have in mind. This enquiry goes to the Dezora Technologies team." />
 

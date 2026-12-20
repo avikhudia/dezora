@@ -1,55 +1,49 @@
-import { Routes, Route, useLocation } from "react-router-dom";
-import { lazy, Suspense, useEffect, useState } from "react";
+import { Routes, Route, useLocation, Navigate } from "react-router-dom";
+import { lazy, Suspense } from "react";
 
 import Home from "./pages/Home";
+import AboutUs from "./pages/AboutUs";
+import Contact from "./pages/Contact";
+import Verify from "./pages/Verify";
+import PrivacyPolicy from "./pages/PrivacyPolicy";
+import TermsConditions from "./pages/TermsConditions";
+import Support from "./pages/Support";
+import WebDevelopment from "./components/Services page/WebDevelopment";
+import WebDesign from "./components/Services page/WebDesign";
+import UIUXDesigning from "./components/Services page/UIUXDesigning";
+import DigitalMarketing from "./components/Services page/DigitalMarketing";
+import GraphicDesigen from "./components/Services page/GraphicDesigen";
+import VideoEditing from "./components/Services page/VideoEditing";
+import AppDevelopment from "./components/Services page/AppDevelopment";
+import SEOServices from "./components/Services page/SEOServices";
+import Software from "./components/Services page/Software";
+import CoursesHub from "./components/Course page/CoursesHub";
+import WebDevelopmentCourse from "./components/Course page/WebDevelopmentCourse";
+import DigitalMarketingCourse from "./components/Course page/DigitalMarketingCourse";
+import VideoEditingCourse from "./components/Course page/VideoEditingCourse";
+import GraphicDesignCourse from "./components/Course page/GraphicDesignCourse";
+import BasicComputerCourse from "./components/Course page/BasicComputerCourse";
+import TypingCourse from "./components/Course page/TypingCourse";
+import UIUXDesignCourse from "./components/Course page/UIUXDesignCourse";
+import AppDevelopmentCourse from "./components/Course page/AppDevelopmentCourse";
 import "./components/Loader.css";
 
-// Lazy loading pages
-const AboutUs = lazy(() => import("./pages/AboutUs"));
-const Contact = lazy(() => import("./pages/Contact"));
-const Verify = lazy(() => import("./pages/Verify"));
 const Admin = lazy(() => import("./pages/Admin"));
-const PrivacyPolicy = lazy(() => import("./pages/PrivacyPolicy"));
-const TermsConditions = lazy(() => import("./pages/TermsConditions"));
-const Support = lazy(() => import("./pages/Support"));
-
-// Services Pages Lazy Loading
-const WebDevelopment = lazy(() => import("./components/Services page/WebDevelopment"));
-const WebDesign = lazy(() => import("./components/Services page/WebDesign"));
-const UIUXDesigning = lazy(() => import("./components/Services page/UIUXDesigning"));
-const DigitalMarketing = lazy(() => import("./components/Services page/DigitalMarketing"));
-const GraphicDesigen = lazy(() => import("./components/Services page/GraphicDesigen"));
-const VideoEditing = lazy(() => import("./components/Services page/VideoEditing"));
-const AppDevelopment = lazy(() => import("./components/Services page/AppDevelopment"));
-const SEOServices = lazy(() => import("./components/Services page/SEOServices"));
-const Software = lazy(() => import("./components/Services page/Software"));
-
-// Course Pages Lazy Loading
-const CoursesHub = lazy(() => import("./components/Course page/CoursesHub"));
-const WebDevelopmentCourse = lazy(() => import("./components/Course page/WebDevelopmentCourse"));
-const DigitalMarketingCourse = lazy(() => import("./components/Course page/DigitalMarketingCourse"));
-const VideoEditingCourse = lazy(() => import("./components/Course page/VideoEditingCourse"));
-const GraphicDesignCourse = lazy(() => import("./components/Course page/GraphicDesignCourse"));
-const BasicComputerCourse = lazy(() => import("./components/Course page/BasicComputerCourse"));
-const TypingCourse = lazy(() => import("./components/Course page/TypingCourse"));
-const UIUXDesignCourse = lazy(() => import("./components/Course page/UIUXDesignCourse"));
-const AppDevelopmentCourse = lazy(() => import("./components/Course page/AppDevelopmentCourse"));
-
 
 import Header from "./components/Header";
 import Footer from "./components/Footer";
 import ScrollToTop from "./components/ScrollToTop";
 import FloatingActions from "./components/FloatingActions";
 import Seo from "./components/Seo";
+import AnalyticsTracker from "./components/AnalyticsTracker";
 
-// Global style injection for the Top Progress Bar
 const globalStyles = `
   @keyframes topBarProgress {
     0% { transform: scaleX(0); }
     20% { transform: scaleX(0.25); }
     60% { transform: scaleX(0.55); }
     85% { transform: scaleX(0.75); }
-    100% { transform: scaleX(0.88); } 
+    100% { transform: scaleX(0.88); }
   }
   @keyframes pulseGlow {
     0%, 100% { opacity: 0.6; }
@@ -71,7 +65,6 @@ const loadingBarStyle = {
   willChange: "transform",
 };
 
-// Full Screen Premium Component
 const FullPremiumLoader = () => (
   <div className="premium-loader-wrap">
     <div className="premium-loader-backdrop" />
@@ -83,7 +76,6 @@ const FullPremiumLoader = () => (
   </div>
 );
 
-// Unified Combined Fallback Loader
 const CombinedLoader = () => (
   <>
     <style>{globalStyles}</style>
@@ -92,20 +84,11 @@ const CombinedLoader = () => (
   </>
 );
 
-// Page wrapper tool for triggering .route-fade-shell dynamically
 const FadeRouteShell = ({ children }) => {
-  const [visible, setVisible] = useState(false);
   const location = useLocation();
 
-  useEffect(() => {
-    const timer = requestAnimationFrame(() => {
-      setVisible(true);
-    });
-    return () => cancelAnimationFrame(timer);
-  }, [location]);
-
   return (
-    <div className={`route-fade-shell ${visible ? "is-visible" : ""}`}>
+    <div key={location.pathname} className="route-fade-shell is-visible">
       {children}
     </div>
   );
@@ -118,15 +101,16 @@ function App() {
   return (
     <div className="app-layout">
       <Seo />
-      <ScrollToTop /> 
+      <AnalyticsTracker />
+      <ScrollToTop />
       {!isAdminRoute && <Header />}
 
       <main className="app-main-content">
-        {/* Modern Suspense with premium dynamic dots feedback */}
         <Suspense fallback={<CombinedLoader />}>
           <Routes>
             <Route path="/" element={<FadeRouteShell><Home /></FadeRouteShell>} />
-            <Route path="/AboutUs" element={<FadeRouteShell><AboutUs /></FadeRouteShell>} />
+            <Route path="/about-us" element={<FadeRouteShell><AboutUs /></FadeRouteShell>} />
+            <Route path="/AboutUs" element={<Navigate to="/about-us" replace />} />
             <Route path="/contact" element={<FadeRouteShell><Contact /></FadeRouteShell>} />
             <Route path="/verify" element={<FadeRouteShell><Verify /></FadeRouteShell>} />
             <Route path="/privacy-policy" element={<FadeRouteShell><PrivacyPolicy /></FadeRouteShell>} />
@@ -134,8 +118,7 @@ function App() {
             <Route path="/terms" element={<FadeRouteShell><TermsConditions /></FadeRouteShell>} />
             <Route path="/support" element={<FadeRouteShell><Support /></FadeRouteShell>} />
             <Route path="/admin/*" element={<FadeRouteShell><Admin /></FadeRouteShell>} />
-            
-            {/* Services Routes */}
+
             <Route path="/WebDevelopment" element={<FadeRouteShell><WebDevelopment /></FadeRouteShell>} />
             <Route path="/services/web-development" element={<FadeRouteShell><WebDevelopment /></FadeRouteShell>} />
             <Route path="/services/web-development-service" element={<FadeRouteShell><WebDevelopment /></FadeRouteShell>} />
@@ -165,7 +148,6 @@ function App() {
             <Route path="/services/software-development-service" element={<FadeRouteShell><Software /></FadeRouteShell>} />
             <Route path="/Software" element={<FadeRouteShell><Software /></FadeRouteShell>} />
 
-            {/* Courses Hub & Individual Course Routes */}
             <Route path="/courses" element={<FadeRouteShell><CoursesHub /></FadeRouteShell>} />
             <Route path="/course" element={<FadeRouteShell><CoursesHub /></FadeRouteShell>} />
             <Route path="/course/web-development" element={<FadeRouteShell><WebDevelopmentCourse /></FadeRouteShell>} />

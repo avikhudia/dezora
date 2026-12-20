@@ -1,34 +1,10 @@
 import React, { useState } from "react";
 import "./WebDesign.css";
 import EnquiryForm from "../EnquiryForm";
+import RelatedLinks from "../RelatedLinks";
+import { serviceFaqItems } from "../../pageFaqs";
 
-const faqData = [
-  {
-    question: "Will I get the original Figma source files?",
-    answer:
-      "Yes, absolutely. You receive complete ownership of all Figma source files, including organized components, typography styles, color tokens, and exported assets.",
-  },
-  {
-    question: "Do you also handle development if we need a working website?",
-    answer:
-      "Yes! In addition to UI/UX and web design, our engineering team can develop your website in modern React, WordPress, or clean custom code.",
-  },
-  {
-    question: "How many revisions are included in the design phase?",
-    answer:
-      "We provide multiple iterative review milestones during wireframing and visual design to ensure the final output aligns 100% with your brand vision.",
-  },
-  {
-    question: "Will the design be responsive across all devices?",
-    answer:
-      "Yes. Every screen is designed with dedicated mobile, tablet, and desktop breakpoints using fluid auto-layout grids.",
-  },
-  {
-    question: "How long does a typical web design project take?",
-    answer:
-      "A high-impact landing page usually takes 4–7 days, while a full corporate website of 5–10 pages typically takes 2–3 weeks depending on feedback cycles.",
-  },
-];
+const faqData = serviceFaqItems("/services/web-design");
 
 function WebDesign() {
   const [activeFaq, setActiveFaq] = useState(0);
@@ -61,14 +37,11 @@ function WebDesign() {
               </div>
 
               <h1>
-                Web design that
-                <span>converts visitors.</span>
+                Website Design Services in Abohar
               </h1>
 
               <p className="wdx-hero-copy">
-                We craft modern, visually magnetic, and conversion-optimized
-                websites. From responsive landing pages to comprehensive design
-                systems in Figma, we turn your brand into a digital benchmark.
+                First impressions decide whether a visitor stays. We design clear, modern layouts that match your brand, load fast and guide people to call, message or buy. Expect custom designs, mobile-first layouts, clear menus, strong headlines, visible buttons, brand colours, fonts and imagery, and redesign of old websites.
               </p>
 
               <div className="wdx-hero-actions">
@@ -756,6 +729,8 @@ function WebDesign() {
           </div>
         </div>
       </section>
+
+      <RelatedLinks />
 
       <EnquiryForm kind="service" topic="Web Design" heading="Enquire about web design" intro="Share the project you have in mind. This enquiry goes to the Dezora Technologies team." />
 

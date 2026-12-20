@@ -1,34 +1,10 @@
 import React, { useState } from "react";
 import "./VideoEditing.css";
 import EnquiryForm from "../EnquiryForm";
+import RelatedLinks from "../RelatedLinks";
+import { serviceFaqItems } from "../../pageFaqs";
 
-const faqData = [
-  {
-    question: "How do we send our raw video footage to your team?",
-    answer:
-      "You can upload your raw video footage and audio files via Google Drive, Dropbox, WeTransfer, or a private AWS S3 link. We handle files of any size without compression.",
-  },
-  {
-    question: "Are background music and sound effects licensed for commercial use?",
-    answer:
-      "Yes, 100%. We use premium, fully licensed royalty-free music libraries (Epidemic Sound, Artlist) and sound design stems, guaranteeing zero copyright strikes on YouTube or social platforms.",
-  },
-  {
-    question: "What is your typical turnaround time for edits?",
-    answer:
-      "Short-form reels and TikToks are delivered within 24 to 48 hours. Long-form YouTube videos or complex commercial edits typically take 3 to 5 business days per cut.",
-  },
-  {
-    question: "Can you create animated subtitles and dynamic captions?",
-    answer:
-      "Yes! We specialize in high-retention animated captions (Hormozi style, sleek modern typography, colored emphasis keywords, and emojis) that drastically boost watch time.",
-  },
-  {
-    question: "Do you offer monthly retainer packages for content creators?",
-    answer:
-      "Yes. Most of our clients prefer our monthly creator and agency retainers, providing consistent batches of edited reels and YouTube videos every week.",
-  },
-];
+const faqData = serviceFaqItems("/services/video-editing");
 
 function VideoEditing() {
   const [activeFaq, setActiveFaq] = useState(0);
@@ -61,14 +37,11 @@ function VideoEditing() {
               </div>
 
               <h1>
-                Stories that
-                <span>hook and convert.</span>
+                Video Editing Services in Abohar
               </h1>
 
               <p className="wdx-hero-copy">
-                We produce high-retention short-form reels, cinematic commercial
-                brand films, viral YouTube edits, and corporate videos with dynamic
-                motion graphics and studio-grade sound engineering.
+                Video gets attention. Send us your footage and we will turn it into polished content for Instagram, YouTube and ads. We edit reels and shorts, YouTube videos, promo and product videos, with captions, colour correction, sound clean-up, motion graphics and intros.
               </p>
 
               <div className="wdx-hero-actions">
@@ -760,6 +733,8 @@ function VideoEditing() {
           </div>
         </div>
       </section>
+
+      <RelatedLinks />
 
       <EnquiryForm kind="service" topic="Video Editing" heading="Enquire about video editing" intro="Share the project you have in mind. This enquiry goes to the Dezora Technologies team." />
 

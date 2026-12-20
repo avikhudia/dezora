@@ -10,20 +10,6 @@ import img4 from "../assets/asess.webp";
 
 const Hero = () => {
   const navigate = useNavigate();
-  const scrollTo = (id) => (e) => {
-    e.preventDefault();
-    const el = document.getElementById(id);
-    if (el) {
-      const navOffset = 70;
-      const elementPosition = el.getBoundingClientRect().top;
-      const offsetPosition = elementPosition + window.pageYOffset - navOffset;
-      window.scrollTo({
-        top: offsetPosition,
-        behavior: "smooth",
-      });
-    }
-  };
-
   const projects = [
     {
       id: 1,
@@ -66,37 +52,35 @@ const Hero = () => {
 
         <div className="container">
           <div className="hero-content">
-            <span className="hero-tag">Your Partner for Digital Growth</span>
+            <span className="hero-tag">Abohar, Punjab</span>
 
             <h1 className="hero-title">
-              Websites, Marketing, and Innovation.
+              Website Development, SEO & Digital Marketing Company in Abohar
             </h1>
 
             <p className="hero-desc">
-              Dezora Technologies helps businesses build a strong online presence
-              and stay ahead of the competition through tailor-made digital
-              solutions. From eye-catching websites and SEO to Google Ads,
-              branding, and custom software development, we create strategies
-              that drive growth, strengthen your brand, and deliver measurable
-              results.
+              Dezora Technologies helps businesses in Abohar and across Punjab grow online with fast
+              websites, SEO, Google Ads and custom software. We also run a tech training institute
+              where students learn web development, digital marketing, graphic design and more
+              through practical, project-based courses.
             </p>
 
             <div className="hero-btn-box">
               <div className="hero-buttons">
-                <a
-                  href="#services"
+                <Link
+                  to="/contact"
                   className="hero-btn"
-                  onClick={scrollTo("services")}
+                  data-cta="Get a Free Website Consultation"
                 >
-                  <span className="text first">Services</span>
-                  <span className="text second">Services</span>
-                </a>
+                  <span className="text first">Get a Free Website Consultation</span>
+                  <span className="text second">Get a Free Website Consultation</span>
+                </Link>
 
-                <a
-                  href="#services"
+                <Link
+                  to="/contact"
                   className="hero-arrow"
-                  aria-label="Services"
-                  onClick={scrollTo("services")}
+                  aria-label="Get a Free Website Consultation"
+                  data-cta="Get a Free Website Consultation"
                 >
                   <span className="icon first">
                     <FaArrowUpRightFromSquare />
@@ -104,24 +88,24 @@ const Hero = () => {
                   <span className="icon second">
                     <FaArrowUpRightFromSquare />
                   </span>
-                </a>
+                </Link>
               </div>
 
               <div className="hero-buttons">
-                <a
-                  href="#courses"
+                <Link
+                  to="/courses"
                   className="hero-btn"
-                  onClick={scrollTo("courses")}
+                  data-cta="Explore Our Courses"
                 >
-                  <span className="text first">Courses</span>
-                  <span className="text second">Courses</span>
-                </a>
+                  <span className="text first">Explore Our Courses</span>
+                  <span className="text second">Explore Our Courses</span>
+                </Link>
 
-                <a
-                  href="#courses"
+                <Link
+                  to="/courses"
                   className="hero-arrow"
-                  aria-label="Courses"
-                  onClick={scrollTo("courses")}
+                  aria-label="Explore Our Courses"
+                  data-cta="Explore Our Courses"
                 >
                   <span className="icon first">
                     <FaArrowUpRightFromSquare />
@@ -129,7 +113,7 @@ const Hero = () => {
                   <span className="icon second">
                     <FaArrowUpRightFromSquare />
                   </span>
-                </a>
+                </Link>
               </div>
             </div>
           </div>
@@ -152,7 +136,7 @@ const Hero = () => {
               >
                 <img
                   src={project.image}
-                  alt={project.title}
+                  alt={`${project.title} ${project.category} project by Dezora Technologies`}
                   className="project-image"
                 />
 

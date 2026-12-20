@@ -28,7 +28,7 @@ const Services = () => {
       </div>
 
       <h2>
-        Smart Digital <span>Solutions for Every Business</span>
+        Our <span>Services</span>
       </h2>
 
     </div>
@@ -38,8 +38,7 @@ const Services = () => {
       <div className="dzsvc-heading-side">
 
         <p>
-          We provide website development, SEO, digital marketing,
-          branding, and software solutions to help businesses grow online.
+          Everything your business needs to be found, trusted and chosen online.
         </p>
 
         <div className="dzsvc-heading-status">

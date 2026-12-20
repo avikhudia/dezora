@@ -2,6 +2,8 @@ import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import "./WebDevelopmentCourse.css";
 import EnquiryForm from "../EnquiryForm";
+import RelatedLinks from "../RelatedLinks";
+import { courseFaqItems } from "../../pageFaqs";
 import courseImg from "../../assets/web design.webp";
 
 function WebDevelopmentCourse() {
@@ -11,24 +13,7 @@ function WebDevelopmentCourse() {
     setActiveFaq(activeFaq === index ? null : index);
   };
 
-  const faqs = [
-    {
-      q: "What prerequisites are required for this Web Development Course?",
-      a: "No prior coding experience is required! We start from fundamental HTML, CSS, JavaScript and take you through modern frameworks like React, Node.js, and databases.",
-    },
-    {
-      q: "Will I get an authorized certificate upon completion?",
-      a: "Yes, you will receive an industry-recognized certificate from Dezora Technologies with verifiable project credentials for your resume and LinkedIn.",
-    },
-    {
-      q: "Are real practical industry projects included?",
-      a: "Yes! You will build 5+ real-world industry projects including e-commerce platforms, SaaS dashboards, and full-stack web applications.",
-    },
-    {
-      q: "Do you provide job and internship assistance?",
-      a: "Yes, we provide resume building, mock interviews, portfolio reviews, and direct placement referrals with our network of tech hiring partners.",
-    },
-  ];
+  const faqs = courseFaqItems("/course/web-development");
 
   const modules = [
     {
@@ -80,12 +65,11 @@ function WebDevelopmentCourse() {
             </div>
 
             <h1 className="dz-course-title">
-              Full Stack <span>Web Development</span>
+              Web Development Course in Abohar
             </h1>
 
             <p className="dz-course-desc">
-              Become a job-ready full stack web developer. Master modern web development
-              technologies from HTML, CSS, JavaScript to React, backend APIs, and real-world deployment.
+              Go from zero to building complete websites. You learn the front end and back end by making real projects. Topics include HTML, CSS, JavaScript, responsive design, React, Node.js, databases and hosting. Projects include a business website, portfolio and small web app. Duration is about 3–6 months. Contact us for current batch timings and fees. Students, job seekers and freelancers can join.
             </p>
 
             <div className="dz-course-meta-tags">
@@ -123,7 +107,7 @@ function WebDevelopmentCourse() {
                 <div className="dz-course-hero-url">dezoratechnologies.com / course / web-dev</div>
               </div>
               <div className="dz-course-hero-img-wrap">
-                <img src={courseImg} alt="Web Development Course" />
+                <img src={courseImg} loading="lazy" alt="Web Development Course" />
               </div>
               <div className="dz-course-quick-info">
                 <div className="dz-quick-info-box">
@@ -249,12 +233,12 @@ function WebDevelopmentCourse() {
                 <span>{faq.q}</span>
                 <i className="bi bi-chevron-down"></i>
               </button>
-              {activeFaq === index && (
-                <div className="dz-faq-body">{faq.a}</div>
-              )}
+              <div className="dz-faq-body">{faq.a}</div>
             </div>
           ))}
         </div>
+
+        <RelatedLinks />
 
         <EnquiryForm kind="course" topic="Web Development" heading="Enquire about this course" intro="Ask about the batch, fees, or a demo class. This enquiry goes to the Dezora Technologies team." />
 

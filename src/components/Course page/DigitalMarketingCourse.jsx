@@ -2,6 +2,8 @@ import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import "./DigitalMarketingCourse.css";
 import EnquiryForm from "../EnquiryForm";
+import RelatedLinks from "../RelatedLinks";
+import { courseFaqItems } from "../../pageFaqs";
 import courseImg from "../../assets/digital marketing.webp";
 
 function DigitalMarketingCourse() {
@@ -11,24 +13,7 @@ function DigitalMarketingCourse() {
     setActiveFaq(activeFaq === index ? null : index);
   };
 
-  const faqs = [
-    {
-      q: "Who can enroll in the Digital Marketing Course?",
-      a: "Students, graduates, business owners, freelancers, and working professionals who want to grow businesses or land high-paying performance marketing jobs.",
-    },
-    {
-      q: "Will I learn paid ads like Google Ads and Meta Ads practically?",
-      a: "Yes! The course covers live ad campaign setup on Google Ads, Meta (Facebook & Instagram), LinkedIn Ads, and YouTube Ads with real budgets.",
-    },
-    {
-      q: "Is SEO (Search Engine Optimization) taught in-depth?",
-      a: "Absolutely! You will learn technical SEO, on-page & off-page optimization, keyword research, backlink building, Google Analytics 4, and Search Console.",
-    },
-    {
-      q: "Do you provide job and internship assistance?",
-      a: "Yes, we provide resume building, mock interviews, live client campaign certifications, and placement referrals with top agencies.",
-    },
-  ];
+  const faqs = courseFaqItems("/course/digital-marketing");
 
   const modules = [
     {
@@ -80,12 +65,11 @@ function DigitalMarketingCourse() {
             </div>
 
             <h1 className="dz-course-title">
-              Complete <span>Digital Marketing</span>
+              Digital Marketing Course in Abohar
             </h1>
 
             <p className="dz-course-desc">
-              Master SEO, Meta Ads, Google Ads, Content Marketing, and Analytics.
-              Drive traffic, generate high-quality leads, and build viral brands with practical hands-on training.
+              Learn how businesses get customers online. You practise on real accounts instead of only reading theory. Topics include SEO, Google Ads, Meta ads, social media, content writing, email marketing and analytics. Projects include running a live campaign, auditing a website and building a content calendar. Duration is about 3 months. Contact us for current batch timings and fees.
             </p>
 
             <div className="dz-course-meta-tags">
@@ -123,7 +107,7 @@ function DigitalMarketingCourse() {
                 <div className="dz-course-hero-url">dezoratechnologies.com / course / digital-marketing</div>
               </div>
               <div className="dz-course-hero-img-wrap">
-                <img src={courseImg} alt="Digital Marketing Course" />
+                <img src={courseImg} loading="lazy" alt="Digital Marketing Course" />
               </div>
               <div className="dz-course-quick-info">
                 <div className="dz-quick-info-box">
@@ -249,12 +233,12 @@ function DigitalMarketingCourse() {
                 <span>{faq.q}</span>
                 <i className="bi bi-chevron-down"></i>
               </button>
-              {activeFaq === index && (
-                <div className="dz-faq-body">{faq.a}</div>
-              )}
+              <div className="dz-faq-body">{faq.a}</div>
             </div>
           ))}
         </div>
+
+        <RelatedLinks />
 
         <EnquiryForm kind="course" topic="Digital Marketing" heading="Enquire about this course" intro="Ask about the batch, fees, or a demo class. This enquiry goes to the Dezora Technologies team." />
 

@@ -2,6 +2,8 @@ import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import "./VideoEditingCourse.css";
 import EnquiryForm from "../EnquiryForm";
+import RelatedLinks from "../RelatedLinks";
+import { courseFaqItems } from "../../pageFaqs";
 import courseImg from "../../assets/video edit.webp";
 
 function VideoEditingCourse() {
@@ -11,28 +13,7 @@ function VideoEditingCourse() {
     setActiveFaq(activeFaq === index ? null : index);
   };
 
-  const faqs = [
-    {
-      q: "Which editing software is taught in the Video Editing Course?",
-      a: "Adobe Premiere Pro, Adobe After Effects, DaVinci Resolve, and CapCut Pro for short-form content creation.",
-    },
-    {
-      q: "Do I need a high-end PC to join this course?",
-      a: "We have fully equipped high-performance editing labs with powerful GPUs, multi-monitors, and studio headphones for your daily practical training.",
-    },
-    {
-      q: "Will I learn short-form editing for Instagram Reels & YouTube Shorts?",
-      a: "Yes! High-retention hooks, dynamic captions, zooms, sound effects, and motion graphic overlays are a core part of the modern curriculum.",
-    },
-    {
-      q: "Will I build a client-ready video editing portfolio?",
-      a: "Absolutely! You will create a showreel with cinematic edits, commercial ads, podcast cuts, documentary style videos, and social media reels.",
-    },
-    {
-      q: "Is there job assistance provided after course completion?",
-      a: "Yes, we connect you with YouTube creators, digital media agencies, production houses, and freelancing clients.",
-    },
-  ];
+  const faqs = courseFaqItems("/course/video-editing");
 
   const modules = [
     {
@@ -84,12 +65,11 @@ function VideoEditingCourse() {
             </div>
 
             <h1 className="dz-course-title">
-              Professional <span>Video Editing</span>
+              Video Editing Course in Abohar
             </h1>
 
             <p className="dz-course-desc">
-              Master Premiere Pro, After Effects, and DaVinci Resolve. Learn high-retention
-              storytelling, cinematic color grading, sound design, and viral short-form reels.
+              Learn video editing for reels, YouTube and ads in Abohar. Topics include cutting and pacing, transitions, colour correction, audio, captions and basic motion graphics, using Premiere Pro, After Effects, DaVinci Resolve and CapCut. Projects include a reel, a YouTube video and a promo ad. Duration is about 3–6 months. Contact us for current batch timings and fees.
             </p>
 
             <div className="dz-course-meta-tags">
@@ -127,7 +107,7 @@ function VideoEditingCourse() {
                 <div className="dz-course-hero-url">dezoratechnologies.com / course / video-editing</div>
               </div>
               <div className="dz-course-hero-img-wrap">
-                <img src={courseImg} alt="Video Editing Course" />
+                <img src={courseImg} loading="lazy" alt="Video Editing Course" />
               </div>
               <div className="dz-course-quick-info">
                 <div className="dz-quick-info-box">
@@ -253,12 +233,12 @@ function VideoEditingCourse() {
                 <span>{faq.q}</span>
                 <i className="bi bi-chevron-down"></i>
               </button>
-              {activeFaq === index && (
-                <div className="dz-faq-body">{faq.a}</div>
-              )}
+              <div className="dz-faq-body">{faq.a}</div>
             </div>
           ))}
         </div>
+
+        <RelatedLinks />
 
         <EnquiryForm kind="course" topic="Video Editing" heading="Enquire about this course" intro="Ask about the batch, fees, or a demo class. This enquiry goes to the Dezora Technologies team." />
 

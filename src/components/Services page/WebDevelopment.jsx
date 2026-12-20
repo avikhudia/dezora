@@ -1,34 +1,10 @@
 import React, { useState } from "react";
 import "./WebDevelopment.css";
 import EnquiryForm from "../EnquiryForm";
+import RelatedLinks from "../RelatedLinks";
+import { serviceFaqItems } from "../../pageFaqs";
 
-const faqData = [
-  {
-    question: "How much does a website cost?",
-    answer:
-      "Website cost depends on page count, design complexity, functionality, integrations and content requirements. The packages above are starting examples, not fixed quotes for every project.",
-  },
-  {
-    question: "How long does development take?",
-    answer:
-      "A smaller business website may take around 1–3 weeks, while larger or custom projects can take longer depending on scope, revisions and content readiness.",
-  },
-  {
-    question: "Will my website work on mobile?",
-    answer:
-      "Yes. Responsive behaviour is a core part of our website development approach, with layouts adapted for major screen sizes.",
-  },
-  {
-    question: "Do you provide domain and hosting?",
-    answer:
-      "Domain and hosting requirements can be discussed separately. The right hosting choice depends on website technology, traffic expectations and project needs.",
-  },
-  {
-    question: "Can you redesign my existing website?",
-    answer:
-      "Yes. Existing websites can be reviewed for design, structure, responsiveness, performance and conversion improvements before recommending a redesign approach.",
-  },
-];
+const faqData = serviceFaqItems("/services/web-development");
 
 function WebDevelopment() {
   const [activeFaq, setActiveFaq] = useState(0);
@@ -61,15 +37,11 @@ function WebDevelopment() {
               </div>
 
               <h1>
-                Websites that
-                <span>work harder.</span>
+                Website Development Company in Abohar
               </h1>
 
               <p className="wdx-hero-copy">
-                We design and develop responsive, fast and
-                conversion-focused websites for businesses,
-                startups and growing brands — from simple
-                corporate websites to advanced custom platforms.
+                Your website is your best salesperson. Dezora builds fast, secure and search-friendly websites that look good on every phone and turn visitors into enquiries. We build business and company websites, e-commerce stores with online payments, custom web applications and admin panels, with speed, security and SEO-ready code, plus maintenance and support after launch.
               </p>
 
               <div className="wdx-hero-actions">
@@ -760,6 +732,8 @@ function WebDevelopment() {
           </div>
         </div>
       </section>
+
+      <RelatedLinks />
 
       <EnquiryForm kind="service" topic="Web Development" heading="Enquire about web development" intro="Share the project you have in mind. This enquiry goes to the Dezora Technologies team." />
 

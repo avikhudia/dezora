@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { trackLead } from "../analytics";
 import "./Form.css";
 import "./EnquiryForm.css";
 
@@ -66,6 +67,7 @@ const Form = () => {
       });
       const data = await response.json().catch(() => ({}));
       if (!response.ok) throw new Error(data.error || "The message could not be sent.");
+      trackLead("contact");
       setIsSubmitted(true);
     } catch (requestError) {
       setError(requestError.message);

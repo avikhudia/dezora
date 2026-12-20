@@ -1,6 +1,7 @@
 import "dotenv/config";
 import crypto from "node:crypto";
 import { Buffer } from "node:buffer";
+import fs from "node:fs";
 import path from "node:path";
 import process from "node:process";
 import { fileURLToPath } from "node:url";
@@ -33,6 +34,60 @@ const pool = mysql.createPool({
 app.disable("x-powered-by");
 if (process.env.NODE_ENV === "production") app.set("trust proxy", 1);
 app.use(express.json({ limit: "6mb" }));
+
+const CANONICAL_HOST = "dezoratechnologies.com";
+const PATH_REDIRECTS = {
+  "/AboutUs": "/about-us",
+  "/aboutus": "/about-us",
+  "/Aboutus": "/about-us",
+  "/course": "/courses",
+  "/terms": "/terms-conditions",
+  "/WebDevelopment": "/services/web-development",
+  "/WebDesign": "/services/web-design",
+  "/UIUXDesigning": "/services/ui-ux",
+  "/DigitalMarketing": "/services/digital-marketing",
+  "/GraphicDesigen": "/services/graphic-design",
+  "/VideoEditing": "/services/video-editing",
+  "/AppDevelopment": "/services/app-development",
+  "/SEOServices": "/services/seo-services",
+  "/Software": "/services/software",
+};
+
+function requestHost(req) {
+  return String(req.get("x-forwarded-host") || req.get("host") || "").split(",")[0].trim();
+}
+
+function requestProto(req) {
+  const forwarded = String(req.get("x-forwarded-proto") || "").split(",")[0].trim().toLowerCase();
+  if (forwarded) return forwarded;
+  return req.secure ? "https" : req.protocol;
+}
+
+function isLocalHost(host) {
+  const hostname = host.replace(/:\d+$/, "").toLowerCase();
+  return hostname === "localhost" || hostname === "127.0.0.1" || hostname === "::1" || hostname === "[::1]";
+}
+
+app.use((req, res, next) => {
+  const host = requestHost(req);
+  if (!host || isLocalHost(host)) return next();
+
+  const hostname = host.replace(/:\d+$/, "").toLowerCase();
+  const proto = requestProto(req);
+  const forceHttps = process.env.NODE_ENV === "production" && proto !== "https";
+  const forceApex = hostname === `www.${CANONICAL_HOST}`;
+  if (!forceHttps && !forceApex) return next();
+
+  const targetHost = forceApex ? CANONICAL_HOST : hostname;
+  return res.redirect(301, `https://${targetHost}${req.originalUrl}`);
+});
+
+app.use((req, res, next) => {
+  const destination = PATH_REDIRECTS[req.path];
+  if (!destination) return next();
+  const suffix = req.originalUrl.slice(req.path.length);
+  return res.redirect(301, `${destination}${suffix}`);
+});
 app.use("/api", createPublicMailRouter());
 app.use(session({
   name: "dezora_admin_session",
@@ -435,9 +490,18 @@ app.delete("/api/admin/certificates/:certificateId", requireCsrf, requireAdmin, 
   }
 });
 
+function prerenderedHtmlPath(urlPath) {
+  const clean = decodeURIComponent(urlPath || "/").replace(/\/+$/, "") || "/";
+  if (clean === "/") return path.join(clientDist, "index.html");
+  const nested = path.join(clientDist, clean.replace(/^\//, ""), "index.html");
+  return fs.existsSync(nested) ? nested : path.join(clientDist, "index.html");
+}
+
 if (process.env.NODE_ENV === "production") {
-  app.use(express.static(clientDist));
-  app.get("/{*path}", (req, res) => res.sendFile(path.join(clientDist, "index.html")));
+  app.use(express.static(clientDist, { index: false, redirect: false }));
+  app.get("/{*path}", (req, res) => {
+    res.sendFile(prerenderedHtmlPath(req.path));
+  });
 }
 
 async function ensureStudentPhotoColumns() {

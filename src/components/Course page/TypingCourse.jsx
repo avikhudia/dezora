@@ -2,6 +2,8 @@ import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import "./TypingCourse.css";
 import EnquiryForm from "../EnquiryForm";
+import RelatedLinks from "../RelatedLinks";
+import { courseFaqItems } from "../../pageFaqs";
 const courseImg = "/images/typing-course.webp";
 
 function TypingCourse() {
@@ -11,24 +13,7 @@ function TypingCourse() {
     setActiveFaq(activeFaq === index ? null : index);
   };
 
-  const faqs = [
-    {
-      q: "Can I learn both English and Hindi typing in this course?",
-      a: "Yes! We teach English touch typing (QWERTY layout) as well as Hindi typing (Kruti Dev and Mangal Remington / Inscript fonts).",
-    },
-    {
-      q: "Is this typing course suitable for government exam preparations?",
-      a: "Absolutely! The curriculum is tailored specifically for competitive exams like SSC CGL/CHSL, High Court Clerks, Railway RRB, DSSSB, State Police, and judicial typing tests.",
-    },
-    {
-      q: "How much typing speed can I expect to achieve?",
-      a: "Most dedicated students achieve 40 to 60+ Words Per Minute (WPM) with 95%+ accuracy within 1 to 3 months of daily lab practice.",
-    },
-    {
-      q: "Will I get a verified speed certificate upon completion?",
-      a: "Yes, you will receive an authorized Speed & Accuracy Certificate from Dezora Technologies with your exact WPM and accuracy percentage recorded.",
-    },
-  ];
+  const faqs = courseFaqItems("/course/typing-course");
 
   const modules = [
     {
@@ -80,12 +65,11 @@ function TypingCourse() {
             </div>
 
             <h1 className="dz-course-title">
-              Professional <span>Typing Masterclass</span>
+              Typing Course in Abohar: English and Hindi
             </h1>
 
             <p className="dz-course-desc">
-              Achieve 40 to 60+ WPM typing speed with 95%+ accuracy in Hindi & English.
-              Perfect for government exam aspirants (SSC, High Court, Railway, DSSSB) and corporate data specialists.
+              Improve your typing speed and accuracy in Abohar. Topics include keyboard basics, speed and accuracy drills, English typing, Hindi typing and exam-style practice tests. Useful for government exam typing tests, office jobs and data entry. Duration is about 1–3 months. Contact us for current batch timings and fees.
             </p>
 
             <div className="dz-course-meta-tags">
@@ -123,7 +107,7 @@ function TypingCourse() {
                 <div className="dz-course-hero-url">dezoratechnologies.com / course / typing-lab</div>
               </div>
               <div className="dz-course-hero-img-wrap">
-                <img src={courseImg} alt="Typing Course" />
+                <img src={courseImg} loading="lazy" alt="Typing Course" />
               </div>
               <div className="dz-course-quick-info">
                 <div className="dz-quick-info-box">
@@ -249,12 +233,12 @@ function TypingCourse() {
                 <span>{faq.q}</span>
                 <i className="bi bi-chevron-down"></i>
               </button>
-              {activeFaq === index && (
-                <div className="dz-faq-body">{faq.a}</div>
-              )}
+              <div className="dz-faq-body">{faq.a}</div>
             </div>
           ))}
         </div>
+
+        <RelatedLinks />
 
         <EnquiryForm kind="course" topic="Typing Course" heading="Enquire about this course" intro="Ask about the batch, fees, or a demo class. This enquiry goes to the Dezora Technologies team." />
 

@@ -288,10 +288,10 @@ const Co = () => {
         <div className="founders-visual" aria-hidden="false">
           <div className="visual-panel"></div>
           <div className="founder-person founder-left">
-            <img src="/images/founder-avinash.svg" alt="Avinash Khudia, Founder and CEO of Dezora Technologies. Replace public/images/founder-avinash.svg with a portrait." />
+            <img src="/images/founder-avinash.svg" alt="Avinash Khudia, Founder and CEO of Dezora Technologies" loading="lazy" />
           </div>
           <div className="founder-person founder-right">
-            <img src="/images/founder-narinder.svg" alt="Narinder Yadav, Co-Founder of Dezora Technologies. Replace public/images/founder-narinder.svg with a portrait." />
+            <img src="/images/founder-narinder.svg" alt="Narinder Yadav, Co-Founder of Dezora Technologies" loading="lazy" />
           </div>
         </div>
 

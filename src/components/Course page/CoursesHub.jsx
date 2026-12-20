@@ -1,6 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 import EnquiryForm from "../EnquiryForm";
+import { coursesHubFaqs } from "../../pageFaqs";
 import "./CoursesHub.css";
 
 function CoursesHub() {
@@ -19,11 +20,10 @@ function CoursesHub() {
                 DEZORA TECHNOLOGIES • ABOHAR, PUNJAB
               </div>
               <h1 className="display-3 fw-bold text-white mb-4" style={{ letterSpacing: "-2px", lineHeight: 1.1 }}>
-                Master High-Income <br />
-                <span style={{ color: "#8b9398" }}>Tech & Digital Skills.</span>
+                Computer and IT Training Courses in Abohar
               </h1>
               <p className="fs-5 text-secondary mb-5" style={{ maxWidth: "650px", lineHeight: 1.7 }}>
-                Experience practical, project-based IT and digital media training designed to make you industry-ready. Learn directly from working developers, marketers, and creative designers.
+                Learn job-ready skills at Dezora Tech Institute. Every course is practical: you build real projects, get trainer guidance and finish with a portfolio. Choose a course below, then call or fill the form to book a demo class.
               </p>
               <div className="d-flex flex-wrap gap-3 align-items-center">
                 <Link to="/contact" className="dz-btn-pill-arrow" style={{ background: "#ffffff", color: "#0b0d10" }}>
@@ -110,7 +110,7 @@ function CoursesHub() {
                     <strong style={{ fontSize: "13.5px", color: "#0f172a" }}>Offline + Live Project</strong>
                   </div>
                   <Link to="/course/web-development" className="btn btn-dark rounded-pill px-3 py-1 btn-sm fw-bold">
-                    <span>Details</span> <i className="fas fa-chevron-right ms-1" style={{ fontSize: "10px" }}></i>
+                    <span>Enroll</span> <i className="fas fa-chevron-right ms-1" style={{ fontSize: "10px" }}></i>
                   </Link>
                 </div>
               </article>
@@ -143,7 +143,7 @@ function CoursesHub() {
                     <strong style={{ fontSize: "13.5px", color: "#0f172a" }}>Live Budget Training</strong>
                   </div>
                   <Link to="/course/digital-marketing" className="btn btn-dark rounded-pill px-3 py-1 btn-sm fw-bold">
-                    <span>Details</span> <i className="fas fa-chevron-right ms-1" style={{ fontSize: "10px" }}></i>
+                    <span>Enroll</span> <i className="fas fa-chevron-right ms-1" style={{ fontSize: "10px" }}></i>
                   </Link>
                 </div>
               </article>
@@ -176,7 +176,7 @@ function CoursesHub() {
                     <strong style={{ fontSize: "13.5px", color: "#0f172a" }}>High-Spec Studio Lab</strong>
                   </div>
                   <Link to="/course/video-editing" className="btn btn-dark rounded-pill px-3 py-1 btn-sm fw-bold">
-                    <span>Details</span> <i className="fas fa-chevron-right ms-1" style={{ fontSize: "10px" }}></i>
+                    <span>Enroll</span> <i className="fas fa-chevron-right ms-1" style={{ fontSize: "10px" }}></i>
                   </Link>
                 </div>
               </article>
@@ -209,7 +209,7 @@ function CoursesHub() {
                     <strong style={{ fontSize: "13.5px", color: "#0f172a" }}>Portfolio Focused</strong>
                   </div>
                   <Link to="/course/graphic-design" className="btn btn-dark rounded-pill px-3 py-1 btn-sm fw-bold">
-                    <span>Details</span> <i className="fas fa-chevron-right ms-1" style={{ fontSize: "10px" }}></i>
+                    <span>Enroll</span> <i className="fas fa-chevron-right ms-1" style={{ fontSize: "10px" }}></i>
                   </Link>
                 </div>
               </article>
@@ -242,7 +242,7 @@ function CoursesHub() {
                     <strong style={{ fontSize: "13.5px", color: "#0f172a" }}>Daily Practice Lab</strong>
                   </div>
                   <Link to="/course/basic-computer" className="btn btn-dark rounded-pill px-3 py-1 btn-sm fw-bold">
-                    <span>Details</span> <i className="fas fa-chevron-right ms-1" style={{ fontSize: "10px" }}></i>
+                    <span>Enroll</span> <i className="fas fa-chevron-right ms-1" style={{ fontSize: "10px" }}></i>
                   </Link>
                 </div>
               </article>
@@ -275,7 +275,7 @@ function CoursesHub() {
                     <strong style={{ fontSize: "13.5px", color: "#0f172a" }}>Daily Speed Software</strong>
                   </div>
                   <Link to="/course/typing-course" className="btn btn-dark rounded-pill px-3 py-1 btn-sm fw-bold">
-                    <span>Details</span> <i className="fas fa-chevron-right ms-1" style={{ fontSize: "10px" }}></i>
+                    <span>Enroll</span> <i className="fas fa-chevron-right ms-1" style={{ fontSize: "10px" }}></i>
                   </Link>
                 </div>
               </article>
@@ -308,7 +308,7 @@ function CoursesHub() {
                     <strong style={{ fontSize: "13.5px", color: "#0f172a" }}>Portfolio & Case Studies</strong>
                   </div>
                   <Link to="/course/ui-ux" className="btn btn-dark rounded-pill px-3 py-1 btn-sm fw-bold">
-                    <span>Details</span> <i className="fas fa-chevron-right ms-1" style={{ fontSize: "10px" }}></i>
+                    <span>Enroll</span> <i className="fas fa-chevron-right ms-1" style={{ fontSize: "10px" }}></i>
                   </Link>
                 </div>
               </article>
@@ -341,7 +341,7 @@ function CoursesHub() {
                     <strong style={{ fontSize: "13.5px", color: "#0f172a" }}>Live Mobile App Project</strong>
                   </div>
                   <Link to="/course/app-development" className="btn btn-dark rounded-pill px-3 py-1 btn-sm fw-bold">
-                    <span>Details</span> <i className="fas fa-chevron-right ms-1" style={{ fontSize: "10px" }}></i>
+                    <span>Enroll</span> <i className="fas fa-chevron-right ms-1" style={{ fontSize: "10px" }}></i>
                   </Link>
                 </div>
               </article>
@@ -441,6 +441,17 @@ function CoursesHub() {
               </Link>
             </div>
           </div>
+        </div>
+      </section>
+      <section style={{ padding: "70px 0", background: "#f8fafc" }}>
+        <div className="container">
+          <h2 className="mb-4">Frequently Asked Questions</h2>
+          {coursesHubFaqs.map((item) => (
+            <article key={item.question} className="mb-3 p-4 bg-white border rounded-4">
+              <h3 style={{ fontSize: "18px" }}>{item.question}</h3>
+              <p className="mb-0 text-secondary">{item.answer}</p>
+            </article>
+          ))}
         </div>
       </section>
       <EnquiryForm

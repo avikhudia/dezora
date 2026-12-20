@@ -11,10 +11,11 @@
     "dev:api": "node server/index.js",
     "start": "node server/index.js",
     "create-admin": "node server/create-admin.js",
-    "build": "vite build",
-    "postinstall": "vite build",
+    "build": "vite build && node scripts/prerender.mjs",
+    "postinstall": "vite build && node scripts/prerender.mjs",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test": "node --test server/siteMail.test.js"
   },
   "dependencies": {
     "@fortawesome/fontawesome-free": "^7.3.0",

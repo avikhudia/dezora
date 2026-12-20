@@ -2,6 +2,8 @@ import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import "./AppDevelopmentCourse.css";
 import EnquiryForm from "../EnquiryForm";
+import RelatedLinks from "../RelatedLinks";
+import { courseFaqItems } from "../../pageFaqs";
 import courseImg from "../../assets/smartmove.webp";
 
 function AppDevelopmentCourse() {
@@ -11,24 +13,7 @@ function AppDevelopmentCourse() {
     setActiveFaq(activeFaq === index ? null : index);
   };
 
-  const faqs = [
-    {
-      q: "Which frameworks will be taught in this App Development Course?",
-      a: "You will master Flutter (Dart) and React Native for cross-platform iOS & Android development, plus backend API integration with Firebase and Node.js.",
-    },
-    {
-      q: "Will I learn how to publish apps to Google Play Store and Apple App Store?",
-      a: "Yes! Complete release management, app signing, store asset preparation, and submission workflows for both App Store and Play Store are included.",
-    },
-    {
-      q: "What devices do I need for this course?",
-      a: "Our practical lab is fully equipped with development PCs, Android emulators, and iOS build pipelines. If practicing at home, a laptop with 8GB+ RAM is ideal.",
-    },
-    {
-      q: "Is prior programming experience needed?",
-      a: "Basic logic or object-oriented concepts are helpful, but we begin from foundational Dart and JavaScript before moving to advanced state management.",
-    },
-  ];
+  const faqs = courseFaqItems("/course/app-development");
 
   const modules = [
     {
@@ -80,12 +65,11 @@ function AppDevelopmentCourse() {
             </div>
 
             <h1 className="dz-course-title">
-              Complete <span>Mobile App Development</span>
+              App Development Course in Abohar
             </h1>
 
             <p className="dz-course-desc">
-              Master Flutter, React Native, Firebase, and REST APIs. Build high-performance
-              iOS & Android mobile apps, integrate payment gateways, and publish to App Store & Google Play.
+              Learn Android and cross-platform app development in Abohar with real projects and trainer support. Topics include programming basics, Flutter, React Native, app UI, APIs, databases and publishing. The main project is a working app ready for the Play Store. Duration is about 3–6 months. Contact us for current batch timings and fees.
             </p>
 
             <div className="dz-course-meta-tags">
@@ -123,7 +107,7 @@ function AppDevelopmentCourse() {
                 <div className="dz-course-hero-url">dezoratechnologies.com / course / mobile-apps</div>
               </div>
               <div className="dz-course-hero-img-wrap">
-                <img src={courseImg} alt="App Development Course" />
+                <img src={courseImg} loading="lazy" alt="App Development Course" />
               </div>
               <div className="dz-course-quick-info">
                 <div className="dz-quick-info-box">
@@ -249,12 +233,12 @@ function AppDevelopmentCourse() {
                 <span>{faq.q}</span>
                 <i className="bi bi-chevron-down"></i>
               </button>
-              {activeFaq === index && (
-                <div className="dz-faq-body">{faq.a}</div>
-              )}
+              <div className="dz-faq-body">{faq.a}</div>
             </div>
           ))}
         </div>
+
+        <RelatedLinks />
 
         <EnquiryForm kind="course" topic="App Development" heading="Enquire about this course" intro="Ask about the batch, fees, or a demo class. This enquiry goes to the Dezora Technologies team." />
 
