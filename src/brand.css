@@ -53,3 +53,36 @@ a:hover {
   background-color: #0b0d10;
   border-color: #0b0d10;
 }
+
+.accordion,
+.accordion-button {
+  --bs-accordion-btn-focus-border-color: #c5ccd1;
+  --bs-accordion-btn-focus-box-shadow: 0 0 0 0.2rem rgba(11, 13, 16, 0.16);
+  --bs-accordion-active-color: #0b0d10;
+  --bs-accordion-active-bg: #f5f6f3;
+  --bs-accordion-btn-active-icon: none;
+}
+
+.accordion-button:focus,
+.accordion-button:focus-visible {
+  border-color: #c5ccd1;
+  box-shadow: 0 0 0 0.2rem rgba(11, 13, 16, 0.16);
+}
+
+.accordion-button:not(.collapsed) {
+  color: #0b0d10;
+  box-shadow: none;
+}
+
+.nav-link,
+.page-link,
+.dropdown-item.active,
+.dropdown-item:active {
+  color: #171a1d;
+}
+
+.page-link:focus,
+.nav-link:focus-visible,
+.btn:focus-visible {
+  box-shadow: 0 0 0 0.2rem rgba(11, 13, 16, 0.16);
+}
