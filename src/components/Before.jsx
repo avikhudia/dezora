@@ -19,6 +19,7 @@ const Before = () => {
                 src={bgSmokeTexture}
                 alt="Dark aesthetic ambient texture background"
                 className="beforeSection__bgImage"
+                loading="lazy"
               />
             </div>
 
@@ -50,6 +51,7 @@ const Before = () => {
                   src={isAfter ? afterImg : beforeImg}
                   alt={isAfter ? "After Redesign Interface" : "Before Redesign Interface"}
                   className="beforeSection__mainImage"
+                  loading="lazy"
                 />
               </div>
             </div>

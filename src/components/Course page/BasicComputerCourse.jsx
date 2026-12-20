@@ -2,6 +2,8 @@ import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import "./BasicComputerCourse.css";
 import EnquiryForm from "../EnquiryForm";
+import RelatedLinks from "../RelatedLinks";
+import { courseFaqItems } from "../../pageFaqs";
 import courseImg from "../../assets/basic computer.webp";
 
 function BasicComputerCourse() {
@@ -11,24 +13,7 @@ function BasicComputerCourse() {
     setActiveFaq(activeFaq === index ? null : index);
   };
 
-  const faqs = [
-    {
-      q: "Who should take the Basic Computer Course?",
-      a: "Beginners, students, homemakers, senior citizens, and job aspirants seeking fundamental digital literacy and corporate office productivity skills.",
-    },
-    {
-      q: "What software will be covered?",
-      a: "Windows OS navigation, Microsoft Word, Microsoft Excel, Microsoft PowerPoint, Outlook/Gmail, Google Docs/Sheets, and internet tools.",
-    },
-    {
-      q: "Will this help me in government or private office jobs?",
-      a: "Yes! Office productivity tools (especially Excel, Word, and Email communication) are fundamental requirements in almost all official administrative and clerical jobs.",
-    },
-    {
-      q: "Is any prior computer knowledge required?",
-      a: "No prior experience required! We teach right from turning on a computer, mouse and keyboard handling, to advanced spreadsheets.",
-    },
-  ];
+  const faqs = courseFaqItems("/course/basic-computer");
 
   const modules = [
     {
@@ -80,12 +65,11 @@ function BasicComputerCourse() {
             </div>
 
             <h1 className="dz-course-title">
-              Complete <span>Basic Computer</span> & Office Skills
+              Basic Computer Course in Abohar
             </h1>
 
             <p className="dz-course-desc">
-              Build rock-solid computer literacy from scratch. Master Windows OS, Microsoft Office
-              (Word, Excel, PowerPoint), internet skills, email communication, and workplace productivity.
+              Learn computer basics in Abohar: Windows, MS Word, Excel, PowerPoint, internet and email. Simple classes for students and beginners. Topics also include online forms and payments. Who can join: school students, homemakers, job seekers and shop owners. Duration is about 2–3 months. Contact us for current batch timings and fees.
             </p>
 
             <div className="dz-course-meta-tags">
@@ -123,7 +107,7 @@ function BasicComputerCourse() {
                 <div className="dz-course-hero-url">dezoratechnologies.com / course / basic-computer</div>
               </div>
               <div className="dz-course-hero-img-wrap">
-                <img src={courseImg} alt="Basic Computer Course" />
+                <img src={courseImg} loading="lazy" alt="Basic Computer Course" />
               </div>
               <div className="dz-course-quick-info">
                 <div className="dz-quick-info-box">
@@ -249,12 +233,12 @@ function BasicComputerCourse() {
                 <span>{faq.q}</span>
                 <i className="bi bi-chevron-down"></i>
               </button>
-              {activeFaq === index && (
-                <div className="dz-faq-body">{faq.a}</div>
-              )}
+              <div className="dz-faq-body">{faq.a}</div>
             </div>
           ))}
         </div>
+
+        <RelatedLinks />
 
         <EnquiryForm kind="course" topic="Basic Computer" heading="Enquire about this course" intro="Ask about the batch, fees, or a demo class. This enquiry goes to the Dezora Technologies team." />
 

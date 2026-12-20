@@ -24,16 +24,16 @@ const Contactmeet = () => {
 
       <div className="col-lg-7">
         <h1>
-          Let&apos;s Build Your
-          <span> Next Digital Project.</span>
+          Contact Dezora Technologies in Abohar
         </h1>
       </div>
 
       <div className="col-lg-5">
         <p>
-          Looking for Website Development, Software Development,
-          SEO, Google Ads, Digital Marketing, Branding or IT
-          Training? Our experts are ready to help your business grow.
+          Have a website, marketing or course enquiry? Fill the form or call us and we will reply
+          within one working day. Address: South Avenue, Street No. 5, Abohar, Punjab 152116.
+          Phone and WhatsApp: +91 78378 78383. Email: info@dezoratechnologies.com.
+          Office hours: Monday – Saturday.
         </p>
       </div>
 

@@ -1,34 +1,10 @@
 import React, { useState } from "react";
 import "./SEOServices.css";
 import EnquiryForm from "../EnquiryForm";
+import RelatedLinks from "../RelatedLinks";
+import { serviceFaqItems } from "../../pageFaqs";
 
-const faqData = [
-  {
-    question: "How long does it take to see rankings on Google Page 1?",
-    answer:
-      "SEO is a compounding organic strategy. Initial indexing fixes and keyword movements are typically seen within 4 to 8 weeks, with substantial top-tier rankings and organic traffic surges achieved between months 3 to 6.",
-  },
-  {
-    question: "Do you use white-hat SEO techniques that protect against Google penalties?",
-    answer:
-      "Yes, 100%. We practice strictly white-hat, Google-compliant SEO. We build authentic contextual backlinks, optimize technical crawlability, and create authoritative content that endures algorithm updates.",
-  },
-  {
-    question: "What is the difference between On-Page and Technical SEO?",
-    answer:
-      "Technical SEO optimizes how search engines crawl, render, and index your website (Core Web Vitals, sitemaps, robots.txt, SSL, schema). On-Page SEO optimizes user-visible content, keywords, headings, and internal linking.",
-  },
-  {
-    question: "Do you provide monthly keyword ranking reports?",
-    answer:
-      "Yes. Every client receives live 24/7 dashboard access and comprehensive monthly reports detailing keyword position changes, organic traffic growth, new backlinks earned, and lead conversions.",
-  },
-  {
-    question: "Can SEO help our local brick-and-mortar business?",
-    answer:
-      "Absolutely. Our Local SEO package optimizes your Google Business Profile (Google Maps 3-Pack), gathers verified local reviews, and builds location citations to dominate local neighborhood searches.",
-  },
-];
+const faqData = serviceFaqItems("/services/seo-services");
 
 function SEOServices() {
   const [activeFaq, setActiveFaq] = useState(0);
@@ -61,14 +37,11 @@ function SEOServices() {
               </div>
 
               <h1>
-                Search rankings that
-                <span>deliver customers.</span>
+                SEO Services in Abohar: Get Found on Google
               </h1>
 
               <p className="wdx-hero-copy">
-                We engineer data-driven white-hat SEO strategies, in-depth
-                technical audits, high-intent keyword clustering, and authoritative
-                backlinks that drive compounding organic revenue.
+                When people search for what you sell, your business should be on the first page. We fix what holds your site back and build the content and links that help it rank. Work includes a website SEO audit, keyword research, on-page SEO, technical SEO, local SEO and Google Business Profile, plus a monthly ranking and traffic report.
               </p>
 
               <div className="wdx-hero-actions">
@@ -752,6 +725,8 @@ function SEOServices() {
           </div>
         </div>
       </section>
+
+      <RelatedLinks />
 
       <EnquiryForm kind="service" topic="SEO Services" heading="Enquire about SEO" intro="Share the project you have in mind. This enquiry goes to the Dezora Technologies team." />
 

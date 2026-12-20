@@ -61,6 +61,7 @@ const Footer = () => {
                 src={logo}
                 alt="Dezora Technologies"
                 className="dz-footer-logo-img"
+                loading="lazy"
               />
             </Link>
 
@@ -120,7 +121,7 @@ const Footer = () => {
                 </Link>
               </li>
               <li>
-                <Link to="/AboutUs">
+                <Link to="/about-us">
                   <FaChevronRight className="dz-chevron" /> About Us
                 </Link>
               </li>

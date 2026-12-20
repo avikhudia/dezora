@@ -2,6 +2,8 @@ import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import "./UIUXDesignCourse.css";
 import EnquiryForm from "../EnquiryForm";
+import RelatedLinks from "../RelatedLinks";
+import { courseFaqItems } from "../../pageFaqs";
 import courseImg from "../../assets/web design1.webp";
 
 function UIUXDesignCourse() {
@@ -11,24 +13,7 @@ function UIUXDesignCourse() {
     setActiveFaq(activeFaq === index ? null : index);
   };
 
-  const faqs = [
-    {
-      q: "Which design tools are taught in this UI/UX Course?",
-      a: "You will master Figma from fundamentals to advanced auto-layouts, interactive component libraries, and design systems, plus FigJam for user research and Adobe XD / Photoshop.",
-    },
-    {
-      q: "Do I need any programming or coding knowledge for UI/UX Design?",
-      a: "No coding is required! UI/UX is about user psychology, research, wireframing, visual hierarchy, prototyping, and user testing.",
-    },
-    {
-      q: "Will I build a complete design portfolio for job interviews?",
-      a: "Yes! You will graduate with 3+ polished case studies in your Behance and Dribbble portfolio covering Web Apps, Mobile Apps, and SaaS dashboards.",
-    },
-    {
-      q: "Is any certificate provided upon completion?",
-      a: "Yes, you receive an authorized UI/UX Specialist certificate from Dezora Technologies with online verification credentials.",
-    },
-  ];
+  const faqs = courseFaqItems("/course/ui-ux");
 
   const modules = [
     {
@@ -80,12 +65,11 @@ function UIUXDesignCourse() {
             </div>
 
             <h1 className="dz-course-title">
-              Complete <span>UI/UX Design</span> Masterclass
+              UI/UX Design Course in Abohar
             </h1>
 
             <p className="dz-course-desc">
-              Master user research, wireframing, Figma design systems, interactive prototyping,
-              and usability testing. Build high-converting digital products and graduate with a Behance portfolio.
+              Learn UI/UX design in Abohar: user research, wireframes, prototypes and Figma. Topics include design thinking, user research, wireframes, prototyping, design systems and portfolio case studies. Projects include a website redesign and mobile app screens. Duration is about 3–6 months. Contact us for current batch timings and fees.
             </p>
 
             <div className="dz-course-meta-tags">
@@ -123,7 +107,7 @@ function UIUXDesignCourse() {
                 <div className="dz-course-hero-url">dezoratechnologies.com / course / ui-ux</div>
               </div>
               <div className="dz-course-hero-img-wrap">
-                <img src={courseImg} alt="UI/UX Design Course" />
+                <img src={courseImg} loading="lazy" alt="UI/UX Design Course" />
               </div>
               <div className="dz-course-quick-info">
                 <div className="dz-quick-info-box">
@@ -249,12 +233,12 @@ function UIUXDesignCourse() {
                 <span>{faq.q}</span>
                 <i className="bi bi-chevron-down"></i>
               </button>
-              {activeFaq === index && (
-                <div className="dz-faq-body">{faq.a}</div>
-              )}
+              <div className="dz-faq-body">{faq.a}</div>
             </div>
           ))}
         </div>
+
+        <RelatedLinks />
 
         <EnquiryForm kind="course" topic="UI/UX Designing" heading="Enquire about this course" intro="Ask about the batch, fees, or a demo class. This enquiry goes to the Dezora Technologies team." />
 

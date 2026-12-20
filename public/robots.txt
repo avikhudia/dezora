@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
+Disallow: /verify
+Disallow: /support
 Disallow: /admin
 Disallow: /api/
 

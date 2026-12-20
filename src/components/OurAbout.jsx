@@ -1,26 +1,12 @@
 import React, { useState } from "react";
+import { Link } from "react-router-dom";
+import { aboutFaqs } from "../pageFaqs";
 import "./OurAbout.css";
 import "bootstrap-icons/font/bootstrap-icons.css";
 
 const OurAbout = () => {
   const [activeIndex, setActiveIndex] = useState(0);
-const accordionData = [
-  {
-    title: "What services does Dezora Technologies offer?",
-    content:
-      "We provide website development, SEO, digital marketing, branding, software, and eCommerce solutions.",
-  },
-  {
-    title: "Why choose Dezora Technologies?",
-    content:
-      "We deliver responsive websites, creative designs, and result-driven digital marketing for business growth.",
-  },
-  {
-    title: "Who do you work with?",
-    content:
-      "We help startups, businesses, and brands build a strong online presence with digital solutions.",
-  },
-];
+  const accordionData = aboutFaqs;
 
   const toggleAccordion = (index) => {
     setActiveIndex((prev) => (prev === index ? null : index));
@@ -39,7 +25,8 @@ const accordionData = [
               <div className="dzabout-main-image">
                 <img
                   src="/images/about-team.svg"
-                  alt="Dezora Technologies team. Replace public/images/about-team.svg with the studio photo."
+                  alt="Dezora Technologies team working on websites and training in Abohar"
+                  loading="lazy"
                 />
                 <div className="dzabout-image-overlay"></div>
                 <div className="dzabout-scan-beam"></div>
@@ -53,7 +40,8 @@ const accordionData = [
               <div className="dzabout-secondary-image">
                 <img
                   src="/images/about-collaboration.svg"
-                  alt="Dezora Technologies collaboration. Replace public/images/about-collaboration.svg with the final photo."
+                  alt="Dezora Technologies collaboration on a client project"
+                  loading="lazy"
                 />
 
                 <div className="dzabout-secondary-label">
@@ -119,13 +107,23 @@ const accordionData = [
               </div>
 
               <h2>
-  Your Trusted <span>Web Development & Digital Marketing Partner</span>
+  What <span>We Do</span>
 </h2>
 
 <p className="dzabout-lead">
-  Dezora Technologies delivers website development, SEO, digital marketing,
-  branding, and software solutions that help businesses build a stronger
-  online presence and achieve long-term growth.
+  Dezora Technologies is a web development, digital marketing and tech training company
+  based in Abohar, Punjab. We started with a simple goal: help local businesses get found
+  online and help students learn skills that lead to real work. We build websites and apps,
+  run SEO and Google Ads campaigns, design brands and create videos for businesses.
+  Alongside this, our institute trains students in web development, digital marketing,
+  graphic design, video editing, UI/UX, app development, basic computer and typing.
+</p>
+<p className="dzabout-lead">
+  Our approach is simple: plan first, build for results, measure and improve, and teach by doing.
+  Students work on real projects, not only slides.
+</p>
+<p>
+  <Link to="/contact" data-cta="Talk to our team">Talk to our team about your website or course.</Link>
 </p>
 
               <div className="dzabout-metrics">

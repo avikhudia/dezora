@@ -1,34 +1,10 @@
 import React, { useState } from "react";
 import "./UIUXDesigning.css";
 import EnquiryForm from "../EnquiryForm";
+import RelatedLinks from "../RelatedLinks";
+import { serviceFaqItems } from "../../pageFaqs";
 
-const faqData = [
-  {
-    question: "What is the difference between UI and UX design?",
-    answer:
-      "UX (User Experience) focuses on user psychology, information flow, usability, and solving user problems. UI (User Interface) is the visual styling—colors, typography, spacing, imagery, and interactive animations.",
-  },
-  {
-    question: "Do you perform real user testing during the project?",
-    answer:
-      "Yes! We build interactive clickable prototypes and test them against representative task flows to identify friction points, confusion, and drop-offs before coding begins.",
-  },
-  {
-    question: "How do you hand off design systems to our developers?",
-    answer:
-      "We provide organized Figma component libraries, auto-layout tokens (spacing, colors, typography), responsive specs, and exportable vector assets for seamless implementation.",
-  },
-  {
-    question: "Can you redesign our existing mobile app or web platform?",
-    answer:
-      "Absolutely. We start with a heuristic usability audit of your current product, benchmark competitors, and redesign the user flows to dramatically improve retention and adoption.",
-  },
-  {
-    question: "What design tools does your team use?",
-    answer:
-      "Our core workflow is centered in Figma and FigJam, supported by Miro for journey mapping, Protopie/Principle for advanced micro-interactions, and Maze for usability testing.",
-  },
-];
+const faqData = serviceFaqItems("/services/ui-ux");
 
 function UIUXDesigning() {
   const [activeFaq, setActiveFaq] = useState(0);
@@ -61,14 +37,11 @@ function UIUXDesigning() {
               </div>
 
               <h1>
-                Interfaces designed for
-                <span>human delight.</span>
+                UI/UX Design Services for Websites and Apps
               </h1>
 
               <p className="wdx-hero-copy">
-                We engineer frictionless user journeys, intuitive SaaS platforms,
-                and delightful consumer mobile interfaces rooted in behavioural
-                psychology, clean design systems, and rapid prototyping.
+                Good design is easy to use. We study how your customers behave, then design screens that feel simple and help them finish what they came to do. The work covers user research and flow mapping, wireframes and clickable prototypes, website and mobile app interface design, design systems, and usability testing.
               </p>
 
               <div className="wdx-hero-actions">
@@ -756,6 +729,8 @@ function UIUXDesigning() {
           </div>
         </div>
       </section>
+
+      <RelatedLinks />
 
       <EnquiryForm kind="service" topic="UI/UX Designing" heading="Enquire about UI/UX design" intro="Share the project you have in mind. This enquiry goes to the Dezora Technologies team." />
 

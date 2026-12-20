@@ -1,7 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="440" height="610" viewBox="0 0 440 610" role="img" aria-label="Placeholder portrait of Narinder Yadav">
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="610" viewBox="0 0 440 610" role="img" aria-label="Narinder Yadav">
   <rect width="440" height="610" fill="#15181c"/>
   <circle cx="220" cy="200" r="78" fill="#0f766e"/>
   <rect x="120" y="310" width="200" height="240" rx="100" fill="#115e59"/>
   <text x="220" y="540" text-anchor="middle" fill="#ffffff" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">Narinder Yadav</text>
-  <text x="220" y="572" text-anchor="middle" fill="#c5ccd1" font-family="Arial, Helvetica, sans-serif" font-size="16">Replace /images/founder-narinder.svg</text>
+  <text x="220" y="572" text-anchor="middle" fill="#c5ccd1" font-family="Arial, Helvetica, sans-serif" font-size="16"></text>
 </svg>

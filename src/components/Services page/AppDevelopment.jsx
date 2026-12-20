@@ -1,34 +1,10 @@
 import React, { useState } from "react";
 import "./AppDevelopment.css";
 import EnquiryForm from "../EnquiryForm";
+import RelatedLinks from "../RelatedLinks";
+import { serviceFaqItems } from "../../pageFaqs";
 
-const faqData = [
-  {
-    question: "Should I build a native app (Swift/Kotlin) or cross-platform (Flutter/React Native)?",
-    answer:
-      "For 90% of business and consumer apps, Flutter or React Native is the ideal choice—delivering 60FPS native performance on both iOS and Android with half the development cost. Native Swift/Kotlin is recommended for deep hardware integrations or heavy 3D gaming.",
-  },
-  {
-    question: "Do you assist with publishing on Apple App Store and Google Play Store?",
-    answer:
-      "Yes, 100%! We handle the entire release pipeline including developer account setup, testflight distribution, privacy compliance, app store screenshots, and guaranteed store approvals.",
-  },
-  {
-    question: "Who owns the mobile application source code upon completion?",
-    answer:
-      "You own 100% of the intellectual property and complete source code repository. We set up your GitHub repository and transfer all credentials upon final delivery.",
-  },
-  {
-    question: "How do you handle backend databases and user authentication?",
-    answer:
-      "We build robust, scalable backends using Node.js, Python, or Firebase with PostgreSQL databases, JWT/OAuth authentication, and encrypted data transfer protocols.",
-  },
-  {
-    question: "Do you provide post-launch maintenance and OS updates?",
-    answer:
-      "Yes. We offer maintenance packages covering annual iOS/Android OS updates, security patches, third-party API monitoring, and server maintenance.",
-  },
-];
+const faqData = serviceFaqItems("/services/app-development");
 
 function AppDevelopment() {
   const [activeFaq, setActiveFaq] = useState(0);
@@ -61,14 +37,11 @@ function AppDevelopment() {
               </div>
 
               <h1>
-                Mobile apps that
-                <span>scale seamlessly.</span>
+                Mobile App Development Company in Abohar
               </h1>
 
               <p className="wdx-hero-copy">
-                We engineer fluid, 60FPS native and cross-platform mobile
-                applications for iOS and Android using Flutter, React Native, Swift,
-                and Kotlin backed by scalable cloud microservices.
+                We turn your idea into a working Android or iOS app, from planning and design to testing and launch on the app stores. We build business, booking, delivery and learning apps, with admin panel and backend, app store publishing, updates and support.
               </p>
 
               <div className="wdx-hero-actions">
@@ -751,6 +724,8 @@ function AppDevelopment() {
           </div>
         </div>
       </section>
+
+      <RelatedLinks />
 
       <EnquiryForm kind="service" topic="App Development" heading="Enquire about app development" intro="Share the project you have in mind. This enquiry goes to the Dezora Technologies team." />
 

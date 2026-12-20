@@ -2,6 +2,8 @@ import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import "./GraphicDesignCourse.css";
 import EnquiryForm from "../EnquiryForm";
+import RelatedLinks from "../RelatedLinks";
+import { courseFaqItems } from "../../pageFaqs";
 import courseImg from "../../assets/graphic design.webp";
 
 function GraphicDesignCourse() {
@@ -11,24 +13,7 @@ function GraphicDesignCourse() {
     setActiveFaq(activeFaq === index ? null : index);
   };
 
-  const faqs = [
-    {
-      q: "What design software is included in the Graphic Design Course?",
-      a: "Adobe Photoshop, Adobe Illustrator, CorelDRAW, Canva Pro, and Figma for digital design and vector illustration.",
-    },
-    {
-      q: "Do I need drawing or sketching skills to learn graphic design?",
-      a: "No! Graphic design is about visual communication, typography, color theory, and software mastery. Anyone with creative curiosity can learn.",
-    },
-    {
-      q: "Will I learn both print and digital design?",
-      a: "Yes! You will design digital media (social media posts, banners, thumbnails) as well as print media (business cards, flyers, packaging, hoardings).",
-    },
-    {
-      q: "How will I showcase my work to employers or clients?",
-      a: "We guide you in creating an industry-standard Behance and Dribbble portfolio containing brand identity projects, logo designs, and campaign creatives.",
-    },
-  ];
+  const faqs = courseFaqItems("/course/graphic-design");
 
   const modules = [
     {
@@ -80,12 +65,11 @@ function GraphicDesignCourse() {
             </div>
 
             <h1 className="dz-course-title">
-              Professional <span>Graphic Design</span>
+              Graphic Design Course in Abohar
             </h1>
 
             <p className="dz-course-desc">
-              Master Photoshop, Illustrator, CorelDRAW, and Figma. Create commercial logos,
-              branding identities, social media creatives, print packaging, and a Behance portfolio.
+              Learn graphic design in Abohar with hands-on practice. Topics include design basics, colour and typography, Photoshop, Illustrator, Canva, logo design, social media creatives and print design. Projects include a logo, brand kit, poster and social post set. Duration is about 3–6 months. Contact us for current batch timings and fees.
             </p>
 
             <div className="dz-course-meta-tags">
@@ -123,7 +107,7 @@ function GraphicDesignCourse() {
                 <div className="dz-course-hero-url">dezoratechnologies.com / course / graphic-design</div>
               </div>
               <div className="dz-course-hero-img-wrap">
-                <img src={courseImg} alt="Graphic Design Course" />
+                <img src={courseImg} loading="lazy" alt="Graphic Design Course" />
               </div>
               <div className="dz-course-quick-info">
                 <div className="dz-quick-info-box">
@@ -249,12 +233,12 @@ function GraphicDesignCourse() {
                 <span>{faq.q}</span>
                 <i className="bi bi-chevron-down"></i>
               </button>
-              {activeFaq === index && (
-                <div className="dz-faq-body">{faq.a}</div>
-              )}
+              <div className="dz-faq-body">{faq.a}</div>
             </div>
           ))}
         </div>
+
+        <RelatedLinks />
 
         <EnquiryForm kind="course" topic="Graphic Design" heading="Enquire about this course" intro="Ask about the batch, fees, or a demo class. This enquiry goes to the Dezora Technologies team." />
 

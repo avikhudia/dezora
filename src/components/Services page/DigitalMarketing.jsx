@@ -1,34 +1,10 @@
 import React, { useState } from "react";
 import "./DigitalMarketing.css";
 import EnquiryForm from "../EnquiryForm";
+import RelatedLinks from "../RelatedLinks";
+import { serviceFaqItems } from "../../pageFaqs";
 
-const faqData = [
-  {
-    question: "How soon can we expect results from digital marketing campaigns?",
-    answer:
-      "Paid advertising campaigns (Google Ads and Meta Ads) begin generating clicks and leads within 24 to 48 hours of launch. Organic SEO typically requires 3 to 6 months for substantial compounding results.",
-  },
-  {
-    question: "Do you design the ad graphics and write the ad copy?",
-    answer:
-      "Yes! Our team produces all high-converting ad copy, visual graphics, motion video ads, and landing page messaging tailored for your target audience.",
-  },
-  {
-    question: "How do you track conversions and measure return on ad spend (ROAS)?",
-    answer:
-      "We configure Google Analytics 4 (GA4), Meta Pixel, Google Tag Manager, and server-side tracking to trace every single lead and purchase directly to the ad campaign that generated it.",
-  },
-  {
-    question: "Is the ad budget included in your monthly management fee?",
-    answer:
-      "No. Ad spend is paid directly to Google or Meta through your own ad account for complete transparency. Our packages cover end-to-end strategy, creative production, management, and daily optimization.",
-  },
-  {
-    question: "What platforms do you recommend for our specific business?",
-    answer:
-      "For urgent or high-intent searches (e.g. legal, healthcare, real estate, software), Google Ads delivers immediate intent. For visual products, consumer brands, and awareness, Meta (Instagram/Facebook) and LinkedIn are exceptionally powerful.",
-  },
-];
+const faqData = serviceFaqItems("/services/digital-marketing");
 
 function DigitalMarketing() {
   const [activeFaq, setActiveFaq] = useState(0);
@@ -61,14 +37,11 @@ function DigitalMarketing() {
               </div>
 
               <h1>
-                Campaigns that
-                <span>drive real revenue.</span>
+                Digital Marketing Services in Abohar
               </h1>
 
               <p className="wdx-hero-copy">
-                We engineer high-ROI performance marketing campaigns across
-                Google Ads, Meta (Facebook & Instagram), SEO, and automated
-                funnels that turn clicks into qualified, paying customers.
+                We help you reach customers who are searching and scrolling right now. Campaigns are planned around your goal, whether that is calls, store visits or online sales. Services include Google Ads and Meta ads, social media management, content marketing, email and WhatsApp marketing, and a monthly report with leads and cost per lead.
               </p>
 
               <div className="wdx-hero-actions">
@@ -760,6 +733,8 @@ function DigitalMarketing() {
           </div>
         </div>
       </section>
+
+      <RelatedLinks />
 
       <EnquiryForm kind="service" topic="Digital Marketing" heading="Enquire about digital marketing" intro="Share the project you have in mind. This enquiry goes to the Dezora Technologies team." />
 

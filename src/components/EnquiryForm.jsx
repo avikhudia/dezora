@@ -1,4 +1,5 @@
 import { useId, useState } from "react";
+import { trackLead } from "../analytics";
 import { BUSINESS_EMAIL } from "../siteContact";
 import "./EnquiryForm.css";
 
@@ -44,6 +45,7 @@ export default function EnquiryForm({
       });
       const data = await response.json().catch(() => ({}));
       if (!response.ok) throw new Error(data.error || "The message could not be sent.");
+      trackLead(kind === "course" ? "course_enquiry" : "enquiry", { topic: fields.topic || topic });
       setStatus("sent");
       setFields({ ...EMPTY, topic });
     } catch (requestError) {

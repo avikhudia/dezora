@@ -228,9 +228,11 @@ const PortfolioSlider = () => {
     <section className="ps-section" id="courses">
       <div className="ps-container">
         <div className="course-heading">
-          <h2 className="course-text">Our Courses</h2>
+          <h2 className="course-text">Learn Skills at Dezora Tech Institute</h2>
           <p className="course-ph">
-            Explore our latest courses designed to help you learn practical skills and grow faster.
+            Join hands-on courses in Abohar: Web Development, Digital Marketing, Graphic Design,
+            Video Editing, UI/UX, App Development, Basic Computer and Typing. Learn by building
+            real projects, with guidance from trainers who have more than 5 years of industry experience.
           </p>
         </div>
 
@@ -247,7 +249,7 @@ const PortfolioSlider = () => {
             {loopItems.map((item, index) => (
               <div className="ps-item" key={`${item.id}-${index}`}>
                 <div className="ps-card" onClick={handleCardClick}>
-                  <img src={item.image} alt={item.title} className="ps-image" />
+                  <img src={item.image} alt={`${item.title} course at Dezora Tech Institute`} className="ps-image" loading="lazy" />
 
                   <div className="ps-visible">
                     {item.showLogo ? (
