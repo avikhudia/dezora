@@ -288,10 +288,10 @@ const Co = () => {
         <div className="founders-visual" aria-hidden="false">
           <div className="visual-panel"></div>
           <div className="founder-person founder-left">
-            <img src="/images/founder-avinash.svg" alt="Avinash Khudia, Founder and CEO of Dezora Technologies" loading="lazy" />
+            <img src="/images/founder-avinash.svg" alt="Avinash Khudia, Founder and CEO of Dezora Technologies" width="280" height="360" loading="lazy" decoding="async" />
           </div>
           <div className="founder-person founder-right">
-            <img src="/images/founder-narinder.svg" alt="Narinder Yadav, Co-Founder of Dezora Technologies" loading="lazy" />
+            <img src="/images/founder-narinder.svg" alt="Narinder Yadav, Co-Founder of Dezora Technologies" width="280" height="360" loading="lazy" decoding="async" />
           </div>
         </div>
 
@@ -344,32 +344,6 @@ const Co = () => {
 
           </div>
 
-          <div className="founder-footer">
-
-            <a
-              href="https://www.linkedin.com/company/dezoratechnologies"
-              target="_blank"
-              rel="noreferrer"
-              className="profile-link"
-            >
-              <span>Company page</span>
-
-              <span className="profile-arrow">
-                <i className="bi bi-arrow-up-right"></i>
-              </span>
-            </a>
-
-            <a
-              href="https://www.linkedin.com/company/dezoratechnologies"
-              target="_blank"
-              rel="noreferrer"
-              className="linkedin-btn"
-              aria-label="Dezora Technologies on LinkedIn"
-            >
-              <i className="bi bi-linkedin"></i>
-            </a>
-
-          </div>
         </div>
       </article>
     </div>
@@ -413,32 +387,6 @@ const Co = () => {
 
           </div>
 
-          <div className="founder-footer">
-
-            <a
-              href="https://www.linkedin.com/company/dezoratechnologies"
-              target="_blank"
-              rel="noreferrer"
-              className="profile-link"
-            >
-              <span>Company page</span>
-
-              <span className="profile-arrow">
-                <i className="bi bi-arrow-up-right"></i>
-              </span>
-            </a>
-
-            <a
-              href="https://www.linkedin.com/company/dezoratechnologies"
-              target="_blank"
-              rel="noreferrer"
-              className="linkedin-btn"
-              aria-label="Dezora Technologies on LinkedIn"
-            >
-              <i className="bi bi-linkedin"></i>
-            </a>
-
-          </div>
         </div>
       </article>
     </div>

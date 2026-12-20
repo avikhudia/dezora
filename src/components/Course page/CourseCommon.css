@@ -64,13 +64,14 @@
   position: absolute;
   top: 0;
   bottom: 0;
-  left: -25%;
+  left: 0;
   z-index: -2;
   width: 260px;
-  transform: skewX(-18deg);
+  transform: translateX(-25%) skewX(-18deg);
   background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.9), transparent);
   filter: blur(25px);
   animation: courseBeam 10s ease-in-out infinite;
+  will-change: transform;
 }
 
 @keyframes courseGridMove {
@@ -79,8 +80,8 @@
 }
 
 @keyframes courseBeam {
-  0%, 100% { left: -25%; opacity: 0.3; }
-  50% { left: 125%; opacity: 0.8; }
+  0%, 100% { transform: translateX(-25%) skewX(-18deg); opacity: 0.3; }
+  50% { transform: translateX(125vw) skewX(-18deg); opacity: 0.8; }
 }
 
 .dz-course-hero-inner {
@@ -108,7 +109,7 @@
   gap: 8px;
   font-size: 12px;
   font-weight: 700;
-  color: #858d91;
+  color: #4f585d;
   margin-bottom: 20px;
   flex-wrap: wrap;
 }
@@ -599,7 +600,8 @@
   flex-shrink: 0;
 }
 
-.dz-highlight-item h5 {
+.dz-highlight-item h5,
+.dz-highlight-item .dz-highlight-title {
   font-size: 16px;
   font-weight: 750;
   color: #171a1d;
@@ -777,6 +779,16 @@
   max-width: 620px;
   margin: 0 auto 32px auto;
   line-height: 1.7;
+}
+
+.dz-enroll-cta .dz-btn-primary {
+  background: #ffffff;
+  color: #0b0d10 !important;
+}
+
+.dz-enroll-cta .dz-btn-primary .arrow-circle {
+  background: #0b0d10;
+  color: #ffffff;
 }
 
 .dz-enroll-stamp {

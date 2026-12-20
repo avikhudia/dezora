@@ -139,7 +139,7 @@
 
 .dz-chevron {
   font-size: 10px;
-  color: #6f777c;
+  color: #c5ced3;
   transition: transform 0.25s ease, color 0.25s ease;
 }
 
@@ -197,7 +197,7 @@
 }
 
 .dz-newsletter-input::placeholder {
-  color: #6f777c;
+  color: #c5ced3;
 }
 
 .dz-newsletter-btn {
@@ -282,7 +282,7 @@
   flex-wrap: wrap;
   gap: 16px;
   font-size: 13.5px;
-  color: #6f777c;
+  color: #c5ced3;
 }
 
 .dz-copyright {
@@ -302,7 +302,7 @@
 }
 
 .dz-legal-links a {
-  color: #6f777c;
+  color: #c5ced3;
   text-decoration: none;
   transition: color 0.2s ease;
   white-space: nowrap;

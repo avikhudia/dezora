@@ -3,6 +3,7 @@ import ReactDOM from "react-dom/client";
 import { BrowserRouter } from "react-router-dom";
 
 import App from "./App";
+import { preloadRoute } from "./routePages";
 import "./index.css";
 
 import "bootstrap/dist/css/bootstrap.min.css";
@@ -18,8 +19,13 @@ const app = (
   </React.StrictMode>
 );
 
-if (rootElement.hasChildNodes()) {
-  ReactDOM.hydrateRoot(rootElement, app);
-} else {
+async function start() {
+  if (rootElement.hasChildNodes()) {
+    await preloadRoute(window.location.pathname);
+    ReactDOM.hydrateRoot(rootElement, app);
+    return;
+  }
   ReactDOM.createRoot(rootElement).render(app);
 }
+
+start();

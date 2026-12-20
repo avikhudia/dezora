@@ -155,7 +155,7 @@ function Verify() {
             <label className="visually-hidden" htmlFor="certificate-id">Student ID or certificate number</label>
             <div className="verify-input-row">
               <i className="bi bi-search verify-search-icon" aria-hidden="true" />
-              <input ref={inputRef} id="certificate-id" value={certificateId} onChange={(event) => setCertificateId(event.target.value)} placeholder="Enter Student ID or Certificate Number" required maxLength={80} />
+              <input ref={inputRef} id="certificate-id" value={certificateId} onChange={(event) => setCertificateId(event.target.value)} placeholder="Student ID or certificate no." required maxLength={80} />
               <button disabled={loading}>{loading ? "Checking…" : "Verify"}</button>
             </div>
           </form>

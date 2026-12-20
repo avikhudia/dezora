@@ -32,7 +32,7 @@ const organization = {
     addressCountry: "IN",
   },
   areaServed: "Abohar, Punjab",
-  sameAs: [BUSINESS_SOCIAL.instagram, BUSINESS_SOCIAL.linkedin, BUSINESS_SOCIAL.facebook],
+  sameAs: [BUSINESS_SOCIAL.instagram, BUSINESS_SOCIAL.facebook],
 };
 
 const pages = {
@@ -176,6 +176,10 @@ const pages = {
 export const aliases = {
   "/AboutUs": "/about-us",
   "/aboutus": "/about-us",
+  "/Aboutus": "/about-us",
+  "/ContactUs": "/contact",
+  "/contactus": "/contact",
+  "/contact-us": "/contact",
   "/course": "/courses",
   "/terms": "/terms-conditions",
   "/WebDevelopment": "/services/web-development",
@@ -240,6 +244,67 @@ function absolute(path) {
   return path === "/" ? `${SITE_ORIGIN}/` : `${SITE_ORIGIN}${path}`;
 }
 
+const aliasLookup = Object.fromEntries(
+  Object.entries(aliases).map(([from, to]) => [from.toLowerCase(), to]),
+);
+
+const LOWERCASE_PATHS = new Set([
+  ...PRERENDER_ROUTES,
+  "/admin",
+  "/services",
+]);
+
+export function normalizePathname(pathname) {
+  let path = String(pathname || "/");
+  try {
+    path = decodeURIComponent(path);
+  } catch {
+    // Keep the raw path when decoding fails.
+  }
+  if (!path.startsWith("/")) path = `/${path}`;
+  if (path.length > 1) path = path.replace(/\/+$/, "") || "/";
+  return path;
+}
+
+export function isAdminPath(pathname) {
+  const path = normalizePathname(pathname).toLowerCase();
+  return path === "/admin" || path.startsWith("/admin/");
+}
+
+export function isPublicHtmlPath(pathname) {
+  const path = normalizePathname(pathname);
+  return PRERENDER_ROUTES.includes(path) || isAdminPath(path);
+}
+
+export function redirectDestination(pathname) {
+  const raw = String(pathname || "/");
+  if (raw.startsWith("/api") || /\.[a-zA-Z0-9]{1,8}$/.test(raw)) return null;
+
+  const stripped = normalizePathname(raw);
+  const lower = stripped.toLowerCase();
+  const aliasTarget = aliasLookup[lower];
+  if (aliasTarget && stripped !== aliasTarget) return aliasTarget;
+
+  if (isAdminPath(stripped)) {
+    const canonicalAdmin = `/admin${stripped.slice(6)}`;
+    if (stripped !== canonicalAdmin || raw !== stripped) return canonicalAdmin;
+    return null;
+  }
+
+  if (LOWERCASE_PATHS.has(lower) && (stripped !== lower || raw !== stripped)) {
+    return lower;
+  }
+
+  return null;
+}
+
+export function isNotFoundPath(pathname) {
+  if (isAdminPath(pathname)) return false;
+  const stripped = normalizePathname(pathname);
+  if (pages[stripped] || aliasLookup[stripped.toLowerCase()]) return false;
+  return true;
+}
+
 function faqSchema(pathname) {
   const faqs = faqsForPath(pathname);
   if (!faqs.length) return null;
@@ -254,7 +319,7 @@ function faqSchema(pathname) {
 }
 
 export function resolvePageMeta(pathname) {
-  if (pathname.startsWith("/admin")) {
+  if (isAdminPath(pathname)) {
     return {
       title: "Admin Portal | Dezora Technologies",
       description: "Private Dezora Technologies administrator portal.",
@@ -264,7 +329,19 @@ export function resolvePageMeta(pathname) {
     };
   }
 
-  const canonicalPath = aliases[pathname] || (pages[pathname] ? pathname : "/");
+  const stripped = normalizePathname(pathname);
+  if (isNotFoundPath(stripped)) {
+    return {
+      title: "Page Not Found | Dezora Technologies",
+      description: "The page you requested could not be found on Dezora Technologies.",
+      url: absolute(stripped),
+      robots: "noindex, nofollow",
+      image: SHARE_IMAGE,
+      jsonLd: { "@context": "https://schema.org", ...organization },
+    };
+  }
+
+  const canonicalPath = aliases[stripped] || aliasLookup[stripped.toLowerCase()] || (pages[stripped] ? stripped : "/");
   const page = pages[canonicalPath] || pages["/"];
   const url = absolute(canonicalPath);
   const graph = [

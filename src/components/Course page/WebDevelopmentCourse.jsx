@@ -107,7 +107,7 @@ function WebDevelopmentCourse() {
                 <div className="dz-course-hero-url">dezoratechnologies.com / course / web-dev</div>
               </div>
               <div className="dz-course-hero-img-wrap">
-                <img src={courseImg} loading="lazy" alt="Web Development Course" />
+                <img src={courseImg} width="1080" height="1080" loading="lazy" decoding="async" alt="Web Development Course" />
               </div>
               <div className="dz-course-quick-info">
                 <div className="dz-quick-info-box">
@@ -163,28 +163,28 @@ function WebDevelopmentCourse() {
           <div className="dz-highlight-item">
             <div className="icon"><i className="bi bi-person-video3"></i></div>
             <div>
-              <h5>Live Mentorship</h5>
+              <p className="dz-highlight-title">Live Mentorship</p>
               <p>1-on-1 practical doubt clearing from senior developers</p>
             </div>
           </div>
           <div className="dz-highlight-item">
             <div className="icon"><i className="bi bi-briefcase"></i></div>
             <div>
-              <h5>Hands-on Projects</h5>
+              <p className="dz-highlight-title">Hands-on Projects</p>
               <p>Build real industry projects for your tech portfolio</p>
             </div>
           </div>
           <div className="dz-highlight-item">
             <div className="icon"><i className="bi bi-patch-check"></i></div>
             <div>
-              <h5>Certification</h5>
+              <p className="dz-highlight-title">Certification</p>
               <p>Recognized Dezora Technologies credentials</p>
             </div>
           </div>
           <div className="dz-highlight-item">
             <div className="icon"><i className="bi bi-building"></i></div>
             <div>
-              <h5>Placement Support</h5>
+              <p className="dz-highlight-title">Placement Support</p>
               <p>Interview preparation and hiring partner network</p>
             </div>
           </div>

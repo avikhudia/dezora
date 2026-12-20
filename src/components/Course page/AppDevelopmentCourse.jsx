@@ -107,7 +107,7 @@ function AppDevelopmentCourse() {
                 <div className="dz-course-hero-url">dezoratechnologies.com / course / mobile-apps</div>
               </div>
               <div className="dz-course-hero-img-wrap">
-                <img src={courseImg} loading="lazy" alt="App Development Course" />
+                <img src={courseImg} width="1122" height="1402" loading="lazy" decoding="async" alt="App Development Course" />
               </div>
               <div className="dz-course-quick-info">
                 <div className="dz-quick-info-box">
@@ -163,28 +163,28 @@ function AppDevelopmentCourse() {
           <div className="dz-highlight-item">
             <div className="icon"><i className="bi bi-phone"></i></div>
             <div>
-              <h5>Cross-Platform Mastery</h5>
+              <p className="dz-highlight-title">Cross-Platform Mastery</p>
               <p>Build native 60FPS apps for iOS and Android with Flutter</p>
             </div>
           </div>
           <div className="dz-highlight-item">
             <div className="icon"><i className="bi bi-cloud-check"></i></div>
             <div>
-              <h5>Firebase & Cloud APIs</h5>
+              <p className="dz-highlight-title">Firebase & Cloud APIs</p>
               <p>Real-time databases, authentication, push notifications & payments</p>
             </div>
           </div>
           <div className="dz-highlight-item">
             <div className="icon"><i className="bi bi-google-play"></i></div>
             <div>
-              <h5>Store Publishing</h5>
+              <p className="dz-highlight-title">Store Publishing</p>
               <p>Hands-on Google Play Console and Apple App Store deployment</p>
             </div>
           </div>
           <div className="dz-highlight-item">
             <div className="icon"><i className="bi bi-briefcase"></i></div>
             <div>
-              <h5>Placement Support</h5>
+              <p className="dz-highlight-title">Placement Support</p>
               <p>Resume building, GitHub portfolio, and developer job referrals</p>
             </div>
           </div>

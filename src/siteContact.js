@@ -14,7 +14,6 @@ export const BUSINESS_MAPS_URL =
 export const BUSINESS_HOURS_DISPLAY = "Monday – Saturday";
 export const BUSINESS_SOCIAL = {
   instagram: "https://www.instagram.com/dezoratechnologies",
-  linkedin: "https://www.linkedin.com/company/dezoratechnologies",
   facebook: "https://www.facebook.com/dezoratechnologies",
 };
 

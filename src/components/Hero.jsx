@@ -122,6 +122,7 @@ const Hero = () => {
 
       <section className="portfolio-section">
         <div className="container">
+          <h2 className="visually-hidden">Featured client projects</h2>
           <div className="portfolio-grid">
             {projects.map((project) => (
               <div
@@ -138,17 +139,21 @@ const Hero = () => {
                   src={project.image}
                   alt={`${project.title} ${project.category} project by Dezora Technologies`}
                   className="project-image"
+                  width="1122"
+                  height="1402"
+                  loading="lazy"
+                  decoding="async"
                 />
 
                 <div className="project-name">
-                  <h4>{project.title}</h4>
+                  <h3>{project.title}</h3>
                 </div>
 
                 <div className="project-overlay">
                   <span className="category">{project.category}</span>
-                  <h3>{project.title}</h3>
+                  <p className="project-overlay-title">{project.title}</p>
                   <p>{project.description}</p>
-                  <Link to={project.link}>
+                  <Link to={project.link} aria-label={`View ${project.title} ${project.category} service`}>
                     View service <span>→</span>
                   </Link>
                 </div>

@@ -36,7 +36,7 @@
   align-items:center;
   gap:10px;
   margin-bottom:16px;
-  color:#747b80;
+  color:#3f474c;
   font-size:12px;
   font-weight:700;
   letter-spacing:1.5px;
@@ -67,7 +67,7 @@
 .dztest-heading-side p{
   max-width:480px;
   margin:0 0 18px auto;
-  color:#737b80;
+  color:#3f474c;
   font-size:16px;
   line-height:1.75;
 }
@@ -88,7 +88,7 @@
 }
 
 .dztest-trust-line > span{
-  color:#858c91;
+  color:#3f474c;
   font-size:12px;
   font-weight:700;
   letter-spacing:1px;
@@ -122,7 +122,7 @@
   display:flex;
   align-items:center;
   gap:10px;
-  color:#767d82;
+  color:#3f474c;
   font-size:12px;
   font-weight:700;
   letter-spacing:1px;
@@ -138,7 +138,7 @@
 }
 
 .dztest-stage-count{
-  color:#969da1;
+  color:#3f474c;
   font-size:12px;
   font-weight:700;
   letter-spacing:1px;
@@ -248,7 +248,7 @@
 .dztest-user span{
   display:block;
   margin-top:4px;
-  color:#858c91;
+  color:#3f474c;
   font-size:13px;
   line-height:1.4;
 }
@@ -311,7 +311,7 @@
 }
 
 .dztest-card-footer span{
-  color:#7c8388;
+  color:#3f474c;
   font-size:12px;
   font-weight:700;
   letter-spacing:1px;
@@ -472,7 +472,7 @@
 
 .dztest-trust-item small{
   display:block;
-  color:#858c91;
+  color:#3f474c;
   font-size:12px;
   font-weight:700;
   letter-spacing:1px;

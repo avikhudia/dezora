@@ -35,7 +35,7 @@
   align-items:center;
   gap:10px;
   margin-bottom:16px;
-  color:#6f777c;
+  color:#4f585d;
   font-size:12px;
   font-weight:700;
   letter-spacing:1.6px;
@@ -60,7 +60,7 @@
 .dzsvc-heading h2 span{
   display:block;
   margin-top:6px;
-  color:#7b858a;
+  color:#4f585d;
 }
 
 .dzsvc-heading-side p{
@@ -76,7 +76,7 @@
   align-items:center;
   justify-content:flex-end;
   gap:8px;
-  color:#7d858a;
+  color:#4f585d;
   font-size:12px;
   font-weight:700;
   letter-spacing:1px;
@@ -129,7 +129,7 @@
 }
 
 .dzsvc-number{
-  color:#7f878c;
+  color:#3f474c;
   font-size:12px;
   font-weight:800;
   letter-spacing:1.2px;
@@ -138,7 +138,7 @@
 .dzsvc-category{
   padding:7px 12px;
   border-radius:999px;
-  color:#6e767b;
+  color:#3f474c;
   background:rgba(15,18,22,.04);
   border:1px solid rgba(15,18,22,.06);
   font-size:12px;
@@ -176,7 +176,7 @@
 .dzsvc-card-content h3 span{
   display:block;
   margin-top:4px;
-  color:#7e878c;
+  color:#4f585d;
 }
 
 .dzsvc-card-content p{
@@ -197,7 +197,7 @@
 .dzsvc-tags span{
   padding:8px 12px;
   border-radius:999px;
-  color:#6e767b;
+  color:#3f474c;
   background:#f5f6f7;
   border:1px solid rgba(15,18,22,.07);
   font-size:13px;
@@ -259,7 +259,8 @@
 .dzsvc-featured-badge{
   position:absolute;
   top:18px;
-  right:18px;
+  left:18px;
+  right:auto;
   display:flex;
   align-items:center;
   gap:7px;
@@ -584,6 +585,12 @@
 }
 
 @media(max-width:480px){
+  .dzsvc-featured-badge{
+    position:static;
+    margin:0 0 14px;
+    width:fit-content;
+  }
+
   .dzsvc-kicker,
   .dzsvc-heading-status,
   .dzsvc-ticker-track span,

@@ -107,7 +107,7 @@ function UIUXDesignCourse() {
                 <div className="dz-course-hero-url">dezoratechnologies.com / course / ui-ux</div>
               </div>
               <div className="dz-course-hero-img-wrap">
-                <img src={courseImg} loading="lazy" alt="UI/UX Design Course" />
+                <img src={courseImg} width="2000" height="2000" loading="lazy" decoding="async" alt="UI/UX Design Course" />
               </div>
               <div className="dz-course-quick-info">
                 <div className="dz-quick-info-box">
@@ -163,28 +163,28 @@ function UIUXDesignCourse() {
           <div className="dz-highlight-item">
             <div className="icon"><i className="bi bi-bezier2"></i></div>
             <div>
-              <h5>Figma Mastery</h5>
+              <p className="dz-highlight-title">Figma Mastery</p>
               <p>Learn auto-layout, interactive variants, and design systems</p>
             </div>
           </div>
           <div className="dz-highlight-item">
             <div className="icon"><i className="bi bi-people"></i></div>
             <div>
-              <h5>UX Research</h5>
+              <p className="dz-highlight-title">UX Research</p>
               <p>User personas, journey mapping, empathy, and heuristic audits</p>
             </div>
           </div>
           <div className="dz-highlight-item">
             <div className="icon"><i className="bi bi-phone"></i></div>
             <div>
-              <h5>Interactive Prototypes</h5>
+              <p className="dz-highlight-title">Interactive Prototypes</p>
               <p>Build clickable micro-interactions that feel like real apps</p>
             </div>
           </div>
           <div className="dz-highlight-item">
             <div className="icon"><i className="bi bi-briefcase"></i></div>
             <div>
-              <h5>Portfolio Review</h5>
+              <p className="dz-highlight-title">Portfolio Review</p>
               <p>Publish case studies on Behance and Dribbble for interviews</p>
             </div>
           </div>

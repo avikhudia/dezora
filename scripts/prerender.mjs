@@ -72,21 +72,81 @@ async function prerender() {
     server: { middlewareMode: true },
     appType: "custom",
     logLevel: "error",
+    resolve: {
+      alias: [
+        { find: path.join(root, "src/routePages.js"), replacement: path.join(root, "src/routePages.eager.js") },
+        { find: "./routePages", replacement: path.join(root, "src/routePages.eager.js") },
+      ],
+    },
   });
 
   try {
     const { render } = await vite.ssrLoadModule("/src/entry-server.jsx");
     const { PRERENDER_ROUTES, resolvePageMeta } = await vite.ssrLoadModule("/src/siteMeta.js");
 
+    const manifest = JSON.parse(fs.readFileSync(path.join(distDir, ".vite", "manifest.json"), "utf8"));
+
+    function collectCss(entryKey, seen = new Set()) {
+      if (!entryKey || seen.has(entryKey) || !manifest[entryKey]) return [];
+      seen.add(entryKey);
+      const info = manifest[entryKey];
+      const files = [...(info.css || [])];
+      for (const imported of info.imports || []) files.push(...collectCss(imported, seen));
+      return files;
+    }
+
+    const routeSources = {
+      "/about-us": "src/pages/AboutUs.jsx",
+      "/contact": "src/pages/Contact.jsx",
+      "/verify": "src/pages/Verify.jsx",
+      "/privacy-policy": "src/pages/PrivacyPolicy.jsx",
+      "/terms-conditions": "src/pages/TermsConditions.jsx",
+      "/support": "src/pages/Support.jsx",
+      "/services/web-development": "src/components/Services page/WebDevelopment.jsx",
+      "/services/web-design": "src/components/Services page/WebDesign.jsx",
+      "/services/ui-ux": "src/components/Services page/UIUXDesigning.jsx",
+      "/services/digital-marketing": "src/components/Services page/DigitalMarketing.jsx",
+      "/services/graphic-design": "src/components/Services page/GraphicDesigen.jsx",
+      "/services/video-editing": "src/components/Services page/VideoEditing.jsx",
+      "/services/app-development": "src/components/Services page/AppDevelopment.jsx",
+      "/services/seo-services": "src/components/Services page/SEOServices.jsx",
+      "/services/software": "src/components/Services page/Software.jsx",
+      "/courses": "src/components/Course page/CoursesHub.jsx",
+      "/course/web-development": "src/components/Course page/WebDevelopmentCourse.jsx",
+      "/course/digital-marketing": "src/components/Course page/DigitalMarketingCourse.jsx",
+      "/course/video-editing": "src/components/Course page/VideoEditingCourse.jsx",
+      "/course/graphic-design": "src/components/Course page/GraphicDesignCourse.jsx",
+      "/course/basic-computer": "src/components/Course page/BasicComputerCourse.jsx",
+      "/course/typing-course": "src/components/Course page/TypingCourse.jsx",
+      "/course/ui-ux": "src/components/Course page/UIUXDesignCourse.jsx",
+      "/course/app-development": "src/components/Course page/AppDevelopmentCourse.jsx",
+    };
+
+    function injectRouteCss(html, route) {
+      const source = routeSources[route] || (route === "/__not-found__" ? "src/pages/NotFound.jsx" : "");
+      const cssFiles = [...new Set(collectCss(source))];
+      if (!cssFiles.length) return html;
+      const tags = cssFiles.map((file) => `<link rel="stylesheet" href="/${file}">`).join("\n    ");
+      return html.replace("</head>", `    ${tags}\n  </head>`);
+    }
+
     for (const route of PRERENDER_ROUTES) {
       const meta = resolvePageMeta(route);
       const appHtml = render(route);
-      const html = rewriteAssetUrls(applyMeta(template, appHtml, meta), assetMap);
+      const html = injectRouteCss(rewriteAssetUrls(applyMeta(template, appHtml, meta), assetMap), route);
       const file = outputPath(route);
       fs.mkdirSync(path.dirname(file), { recursive: true });
       fs.writeFileSync(file, html);
       console.log(`prerendered ${route}`);
     }
+
+    const notFoundMeta = resolvePageMeta("/__not-found__");
+    const notFoundHtml = injectRouteCss(
+      rewriteAssetUrls(applyMeta(template, render("/__not-found__"), notFoundMeta), assetMap),
+      "/__not-found__",
+    );
+    fs.writeFileSync(path.join(distDir, "404.html"), notFoundHtml);
+    console.log("prerendered 404.html");
   } finally {
     await vite.close();
   }

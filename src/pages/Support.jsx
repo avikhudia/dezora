@@ -229,7 +229,7 @@ const Support = () => {
 
               {/* Right CTA Box */}
               <div className="dz-support-contact-cta">
-                <h4>Ready to Reach Out?</h4>
+                <h3>Ready to Reach Out?</h3>
                 <p>
                   Use our interactive contact form or send a direct email with your project brief.
                 </p>

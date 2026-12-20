@@ -63,7 +63,7 @@ const Contactmeet = () => {
           CALL US
         </span>
 
-        <h3>Talk to Our Experts</h3>
+        <h2>Talk to Our Experts</h2>
 
         <p>
           Get expert guidance for website development,
@@ -110,7 +110,7 @@ const Contactmeet = () => {
           OFFICE LOCATION
         </span>
 
-        <h3>Abohar, Punjab</h3>
+        <h2>Abohar, Punjab</h2>
 
         <p>
           South Avenue, Street No. 5, Abohar, Punjab - 152116.
@@ -158,7 +158,7 @@ const Contactmeet = () => {
           EMAIL SUPPORT
         </span>
 
-        <h3>Send Us an Email</h3>
+        <h2>Send Us an Email</h2>
 
         <p>
           Send your project requirements, business enquiry,

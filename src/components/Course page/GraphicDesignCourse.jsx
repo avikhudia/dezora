@@ -107,7 +107,7 @@ function GraphicDesignCourse() {
                 <div className="dz-course-hero-url">dezoratechnologies.com / course / graphic-design</div>
               </div>
               <div className="dz-course-hero-img-wrap">
-                <img src={courseImg} loading="lazy" alt="Graphic Design Course" />
+                <img src={courseImg} width="1080" height="1080" loading="lazy" decoding="async" alt="Graphic Design Course" />
               </div>
               <div className="dz-course-quick-info">
                 <div className="dz-quick-info-box">
@@ -163,28 +163,28 @@ function GraphicDesignCourse() {
           <div className="dz-highlight-item">
             <div className="icon"><i className="bi bi-palette"></i></div>
             <div>
-              <h5>Industry Software</h5>
+              <p className="dz-highlight-title">Industry Software</p>
               <p>Adobe Photoshop, Illustrator, CorelDRAW & Figma</p>
             </div>
           </div>
           <div className="dz-highlight-item">
             <div className="icon"><i className="bi bi-vector-pen"></i></div>
             <div>
-              <h5>Logo & Brand Identity</h5>
+              <p className="dz-highlight-title">Logo & Brand Identity</p>
               <p>Master vector precision, color theory, and typography</p>
             </div>
           </div>
           <div className="dz-highlight-item">
             <div className="icon"><i className="bi bi-box-seam"></i></div>
             <div>
-              <h5>Print & Packaging</h5>
+              <p className="dz-highlight-title">Print & Packaging</p>
               <p>Learn real commercial CMYK print prep and packaging</p>
             </div>
           </div>
           <div className="dz-highlight-item">
             <div className="icon"><i className="bi bi-briefcase"></i></div>
             <div>
-              <h5>Client Acquisition</h5>
+              <p className="dz-highlight-title">Client Acquisition</p>
               <p>Learn how to get high-paying freelance design clients</p>
             </div>
           </div>

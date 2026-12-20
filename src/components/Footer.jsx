@@ -2,7 +2,6 @@ import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import {
   FaInstagram,
-  FaLinkedinIn,
   FaFacebookF,
   FaWhatsapp,
   FaEnvelope,
@@ -11,7 +10,7 @@ import {
   FaChevronRight,
   FaShieldAlt,
 } from "react-icons/fa";
-import logo from "../assets/dezora logo.jpeg";
+import logo from "../assets/dezora-logo.webp";
 import { BUSINESS_EMAIL, whatsAppLink } from "../siteContact";
 import "./Footer.css";
 import "./EnquiryForm.css";
@@ -61,7 +60,10 @@ const Footer = () => {
                 src={logo}
                 alt="Dezora Technologies"
                 className="dz-footer-logo-img"
+                width="640"
+                height="166"
                 loading="lazy"
+                decoding="async"
               />
             </Link>
 
@@ -78,15 +80,6 @@ const Footer = () => {
                 aria-label="Instagram"
               >
                 <FaInstagram />
-              </a>
-              <a
-                href="https://www.linkedin.com/company/dezoratechnologies"
-                target="_blank"
-                rel="noreferrer"
-                className="dz-social-btn"
-                aria-label="LinkedIn"
-              >
-                <FaLinkedinIn />
               </a>
               <a
                 href="https://www.facebook.com/dezoratechnologies"

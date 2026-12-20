@@ -19,7 +19,10 @@ const Before = () => {
                 src={bgSmokeTexture}
                 alt="Dark aesthetic ambient texture background"
                 className="beforeSection__bgImage"
+                width="1200"
+                height="800"
                 loading="lazy"
+                decoding="async"
               />
             </div>
 
@@ -51,7 +54,10 @@ const Before = () => {
                   src={isAfter ? afterImg : beforeImg}
                   alt={isAfter ? "After Redesign Interface" : "Before Redesign Interface"}
                   className="beforeSection__mainImage"
+                  width="1920"
+                  height="1080"
                   loading="lazy"
+                  decoding="async"
                 />
               </div>
             </div>
@@ -59,7 +65,7 @@ const Before = () => {
             <div className="beforeSection__statsRow">
               <div className="beforeSection__statCard">
                 <div className="beforeSection__statValue">
-                  <h3>72</h3>
+                  <p className="beforeSection__statNumber">72</p>
                   <span>%</span>
                 </div>
                 <p>Increase in conversion rate</p>
@@ -67,7 +73,7 @@ const Before = () => {
 
               <div className="beforeSection__statCard">
                 <div className="beforeSection__statValue">
-                  <h3>32</h3>
+                  <p className="beforeSection__statNumber">32</p>
                   <span>%</span>
                 </div>
                 <p>Lower bounce after redesign</p>
@@ -75,7 +81,7 @@ const Before = () => {
 
               <div className="beforeSection__statCard">
                 <div className="beforeSection__statValue">
-                  <h3>26.8</h3>
+                  <p className="beforeSection__statNumber">26.8</p>
                   <span>%</span>
                 </div>
                 <p>Higher average order value</p>

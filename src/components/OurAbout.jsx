@@ -26,7 +26,10 @@ const OurAbout = () => {
                 <img
                   src="/images/about-team.svg"
                   alt="Dezora Technologies team working on websites and training in Abohar"
+                  width="800"
+                  height="600"
                   loading="lazy"
+                  decoding="async"
                 />
                 <div className="dzabout-image-overlay"></div>
                 <div className="dzabout-scan-beam"></div>
@@ -41,7 +44,10 @@ const OurAbout = () => {
                 <img
                   src="/images/about-collaboration.svg"
                   alt="Dezora Technologies collaboration on a client project"
+                  width="640"
+                  height="480"
                   loading="lazy"
+                  decoding="async"
                 />
 
                 <div className="dzabout-secondary-label">

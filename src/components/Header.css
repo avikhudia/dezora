@@ -229,7 +229,7 @@
   flex-direction: column;
   gap: 6px;
   cursor: pointer;
-  z-index: 1000;
+    z-index: 100002;
   background: transparent;
   border: none;
   padding: 0;
@@ -301,6 +301,7 @@
     transition: 0.4s cubic-bezier(0.1, 1, 0.1, 1);
     box-shadow: -10px 0 40px rgba(0, 0, 0, 0.05);
     overflow-y: auto;
+    z-index: 100001;
   }
 
   .dezora-menu-cluster.dz-cluster-visible {

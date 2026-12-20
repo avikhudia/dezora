@@ -262,7 +262,7 @@ body {
   transition: var(--transition);
 }
 
-.project-name h4 {
+.project-name h3 {
   margin: 0;
   color: var(--white);
   font-size: 30px;
@@ -293,11 +293,13 @@ body {
   margin-bottom: 14px;
 }
 
-.project-overlay h3 {
+.project-overlay h3,
+.project-overlay-title {
   font-size: 30px;
   font-weight: 700;
   margin-bottom: 10px;
   line-height: 1.2;
+  color: inherit;
 }
 
 .project-overlay p {
@@ -447,8 +449,9 @@ body {
     min-height: 380px;
   }
 
-  .project-name h4,
-  .project-overlay h3 {
+  .project-name h3,
+  .project-overlay h3,
+  .project-overlay-title {
     font-size: 26px;
   }
 
@@ -500,8 +503,9 @@ body {
     min-height: 340px;
   }
 
-  .project-name h4,
-  .project-overlay h3 {
+  .project-name h3,
+  .project-overlay h3,
+  .project-overlay-title {
     font-size: 22px;
   }
 
