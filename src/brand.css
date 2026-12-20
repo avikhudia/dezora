@@ -1,0 +1,55 @@
+/* Loaded after Bootstrap so brand tokens win over default blue. */
+:root,
+[data-bs-theme="light"] {
+  --bs-blue: #0b0d10;
+  --bs-primary: #0b0d10;
+  --bs-primary-rgb: 11, 13, 16;
+  --bs-primary-text-emphasis: #0b0d10;
+  --bs-primary-bg-subtle: #f5f6f3;
+  --bs-primary-border-subtle: #c5ccd1;
+  --bs-link-color: #171a1d;
+  --bs-link-hover-color: #0b0d10;
+  --bs-link-color-rgb: 23, 26, 29;
+  --bs-link-hover-color-rgb: 11, 13, 16;
+  --bs-focus-ring-color: rgba(11, 13, 16, 0.22);
+  --bs-focus-ring-width: 0.2rem;
+  --bs-info: #3f474c;
+  --bs-info-rgb: 63, 71, 76;
+}
+
+a {
+  color: inherit;
+  text-decoration-thickness: 1px;
+}
+
+a:hover {
+  color: inherit;
+}
+
+.btn-primary,
+.btn-outline-primary,
+.btn-info,
+.btn-outline-info {
+  --bs-btn-color: #ffffff;
+  --bs-btn-bg: #0b0d10;
+  --bs-btn-border-color: #0b0d10;
+  --bs-btn-hover-color: #ffffff;
+  --bs-btn-hover-bg: #171a1d;
+  --bs-btn-hover-border-color: #171a1d;
+  --bs-btn-active-bg: #0b0d10;
+  --bs-btn-active-border-color: #0b0d10;
+  --bs-btn-disabled-bg: #3f474c;
+  --bs-btn-disabled-border-color: #3f474c;
+}
+
+.form-control:focus,
+.form-select:focus,
+.form-check-input:focus {
+  border-color: #0b0d10;
+  box-shadow: 0 0 0 0.2rem rgba(11, 13, 16, 0.16);
+}
+
+.form-check-input:checked {
+  background-color: #0b0d10;
+  border-color: #0b0d10;
+}

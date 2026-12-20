@@ -68,7 +68,7 @@ const Support = () => {
           <h1>
             Support <span>Center</span>
           </h1>
-          <h2 style={{ fontSize: "24px", fontWeight: 700, color: "#1e293b", margin: "0 0 14px" }}>
+          <h2 style={{ fontSize: "24px", fontWeight: 700, color: "#171a1d", margin: "0 0 14px" }}>
             How Can We Help You?
           </h2>
           <p className="dz-support-subtitle">
@@ -179,12 +179,12 @@ const Support = () => {
                   <div className="dz-support-detail-item">
                     <i className="bi bi-globe2" />
                     <div>
-                      <span style={{ color: "#64748b" }}>Website: </span>
+                      <span style={{ color: "#5c656a" }}>Website: </span>
                       <a
                         href="https://dezoratechnologies.com/"
                         target="_blank"
                         rel="noopener noreferrer"
-                        style={{ color: "#2563eb", fontWeight: 600, textDecoration: "none" }}
+                        style={{ color: "#0b0d10", fontWeight: 600, textDecoration: "none" }}
                       >
                         https://dezoratechnologies.com/
                       </a>
@@ -194,10 +194,10 @@ const Support = () => {
                   <div className="dz-support-detail-item">
                     <i className="bi bi-envelope-fill" />
                     <div>
-                      <span style={{ color: "#64748b" }}>Email: </span>
+                      <span style={{ color: "#5c656a" }}>Email: </span>
                       <a
                         href="mailto:info@dezoratechnologies.com"
-                        style={{ color: "#2563eb", fontWeight: 600, textDecoration: "none" }}
+                        style={{ color: "#0b0d10", fontWeight: 600, textDecoration: "none" }}
                       >
                         info@dezoratechnologies.com
                       </a>
@@ -207,10 +207,10 @@ const Support = () => {
                   <div className="dz-support-detail-item">
                     <i className="bi bi-telephone-fill" />
                     <div>
-                      <span style={{ color: "#64748b" }}>Phone: </span>
+                      <span style={{ color: "#5c656a" }}>Phone: </span>
                       <a
                         href="tel:+917837878383"
-                        style={{ color: "#2563eb", fontWeight: 600, textDecoration: "none" }}
+                        style={{ color: "#0b0d10", fontWeight: 600, textDecoration: "none" }}
                       >
                         +91 78378 78383
                       </a>
@@ -220,8 +220,8 @@ const Support = () => {
                   <div className="dz-support-detail-item">
                     <i className="bi bi-geo-alt-fill" />
                     <div>
-                      <span style={{ color: "#64748b" }}>Location: </span>
-                      <strong style={{ color: "#1e293b" }}>South Avenue, Street No. 5, Abohar, Punjab - 152116</strong>
+                      <span style={{ color: "#5c656a" }}>Location: </span>
+                      <strong style={{ color: "#171a1d" }}>South Avenue, Street No. 5, Abohar, Punjab - 152116</strong>
                     </div>
                   </div>
                 </div>
@@ -259,7 +259,7 @@ const Support = () => {
       {/* Tagline Footer */}
       <div className="dz-support-container">
         <div className="dz-support-tagline">
-          <i className="bi bi-check-circle-fill" style={{ color: "#2563eb", marginRight: "8px", fontSize: "17px" }} />
+          <i className="bi bi-check-circle-fill" style={{ color: "#0b0d10", marginRight: "8px", fontSize: "17px" }} />
           Dezora Technologies — Reliable Support for Your Digital Needs.
         </div>
       </div>

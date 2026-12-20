@@ -113,10 +113,10 @@ const AboutHero = () => {
           display: block;
           margin: 0;
           font-family: Inter, Arial, sans-serif;
-          font-size: clamp(130px, 13vw, 205px);
+          font-size: clamp(64px, 9vw, 112px);
           font-weight: 900;
-          line-height: .74;
-          letter-spacing: -12px;
+          line-height: .84;
+          letter-spacing: -0.04em;
           color: var(--wa-black);
         }
 
@@ -336,7 +336,7 @@ const AboutHero = () => {
 
           .we-text .line1,
         .we-text .line2 {
-            font-size: clamp(120px, 16vw, 180px);
+            font-size: clamp(56px, 10vw, 96px);
           }
 
           .left-card {
@@ -355,8 +355,8 @@ const AboutHero = () => {
 
           .we-text .line1,
         .we-text .line2 {
-            font-size: clamp(110px, 19vw, 165px);
-            letter-spacing: -8px;
+            font-size: clamp(48px, 12vw, 84px);
+            letter-spacing: -0.04em;
           }
 
           .we-creative-badge {
@@ -462,7 +462,7 @@ const AboutHero = () => {
 
           .we-text .line1,
         .we-text .line2 {
-            font-size: clamp(92px, 29vw, 145px);
+            font-size: clamp(42px, 14vw, 72px);
             line-height: .76;
             letter-spacing: -7px;
           }
@@ -539,7 +539,7 @@ const AboutHero = () => {
 
           .we-text .line1,
         .we-text .line2 {
-            font-size: clamp(82px, 30vw, 125px);
+            font-size: clamp(38px, 13vw, 64px);
             line-height: .77;
             letter-spacing: -6px;
           }

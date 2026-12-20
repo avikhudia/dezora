@@ -9,7 +9,7 @@
   --dzl-text: #171a1d;
   --dzl-muted: #667075;
   --dzl-soft: #8b9398;
-  --dzl-accent: #2563eb;
+  --dzl-accent: #0b0d10;
   --dzl-line: rgba(15, 18, 22, 0.08);
 
   min-height: 100vh;
@@ -57,7 +57,7 @@
 .dz-legal-glow-1 {
   top: -100px;
   right: -50px;
-  background: radial-gradient(circle, rgba(37, 99, 235, 0.08), transparent 70%);
+  background: radial-gradient(circle, rgba(11, 13, 16, 0.08), transparent 70%);
 }
 
 .dz-legal-glow-2 {
@@ -101,14 +101,14 @@
 .dz-legal-kicker-dot {
   width: 8px;
   height: 8px;
-  background: #2563eb;
+  background: #0b0d10;
   border-radius: 50%;
-  box-shadow: 0 0 10px rgba(37, 99, 235, 0.6);
+  box-shadow: 0 0 10px rgba(11, 13, 16, 0.28);
   flex-shrink: 0;
 }
 
 .dz-legal-hero h1 {
-  font-size: clamp(32px, 5vw, 56px);
+  font-size: clamp(1.85rem, 3vw, 2.75rem);
   font-weight: 800;
   color: var(--dzl-dark);
   letter-spacing: -1.2px;
@@ -118,7 +118,7 @@
 }
 
 .dz-legal-hero h1 span {
-  color: #2563eb;
+  color: #0b0d10;
 }
 
 .dz-legal-subtitle {
@@ -170,15 +170,15 @@
 .dz-legal-highlight-pill:hover {
   transform: translateY(-2px);
   box-shadow: 0 8px 22px rgba(0, 0, 0, 0.06);
-  border-color: rgba(37, 99, 235, 0.3);
+  border-color: rgba(11, 13, 16, 0.3);
 }
 
 .dz-legal-highlight-pill-icon {
   width: 42px;
   height: 42px;
   border-radius: 12px;
-  background: #eff6ff;
-  color: #2563eb;
+  background: #f5f6f3;
+  color: #0b0d10;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -197,7 +197,7 @@
 .dz-legal-highlight-pill-text span {
   display: block;
   font-size: 12px;
-  color: #64748b;
+  color: #5c656a;
   margin-top: 3px;
 }
 
@@ -240,8 +240,8 @@
   width: 38px;
   height: 38px;
   border-radius: 12px;
-  background: #eff6ff;
-  color: #2563eb;
+  background: #f5f6f3;
+  color: #0b0d10;
   font-weight: 800;
   font-size: 14px;
   display: flex;
@@ -259,7 +259,7 @@
 }
 
 .dz-legal-card p {
-  color: #4b5563;
+  color: #3f474c;
   font-size: 15.5px;
   line-height: 1.8;
   margin-bottom: 14px;
@@ -283,12 +283,12 @@
   align-items: flex-start;
   gap: 12px;
   font-size: 15px;
-  color: #374151;
+  color: #3f474c;
   line-height: 1.65;
 }
 
 .dz-legal-list li i {
-  color: #2563eb;
+  color: #0b0d10;
   margin-top: 3px;
   font-size: 15px;
   flex-shrink: 0;
@@ -315,7 +315,7 @@
   font-size: 11.5px;
   font-weight: 750;
   letter-spacing: 1.2px;
-  color: #93c5fd;
+  color: #c5ccd1;
   margin-bottom: 8px;
 }
 
@@ -328,7 +328,7 @@
 
 .dz-legal-bottom-banner-text p {
   font-size: 15px;
-  color: #94a3b8;
+  color: #c5ccd1;
   margin: 0;
   max-width: 520px;
   line-height: 1.6;
@@ -363,7 +363,7 @@
 }
 
 .dz-legal-btn-primary:hover {
-  background: #f1f5f9;
+  background: #f5f6f3;
   transform: translateY(-2px);
   color: #0b0d10;
 }

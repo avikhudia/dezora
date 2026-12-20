@@ -116,7 +116,7 @@ function About() {
         .inst-sub-paragraph {
           font-size: clamp(15px, 1.6vw, 17px);
           line-height: 1.8;
-          color: #55677d;
+          color: #4f585d;
           max-width: 540px;
           margin-bottom: 36px;
         }
@@ -146,7 +146,7 @@ function About() {
         .inst-btn-outline {
           background: #ffffff;
           color: #18324b;
-          border: 2px solid #e2ecf8;
+          border: 2px solid #e8ece9;
           box-shadow: 0 8px 20px rgba(24, 50, 75, 0.04);
         }
 
@@ -192,7 +192,7 @@ function About() {
           aspect-ratio: 4 / 4.6;
           overflow: hidden;
           border-radius: 10px;
-          background: #d9e7f8;
+          background: #e8ece9;
           box-shadow: 0 20px 45px rgba(14, 35, 58, 0.14);
         }
 

@@ -79,7 +79,7 @@
   margin: 0 auto;
   font-size: 15px;
   line-height: 1.75;
-  color: #67707e;
+  color: #5c656a;
 }
 
 .counter-grid {
@@ -222,7 +222,7 @@
   margin: 0;
   font-size: 14px;
   line-height: 1.6;
-  color: #69717f;
+  color: #5c656a;
 }
 
 @keyframes fadeUpCard {
