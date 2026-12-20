@@ -45,7 +45,7 @@ function BrandLogo() {
 function CaseCard({ item }) {
   return (
     <article className={`case-card case-card--${item.theme}`}>
-      <img src={item.image} alt={item.title} className="case-card__image" loading="lazy" />
+      <img src={item.image} alt={item.title} className="case-card__image" width="2000" height="2000" loading="lazy" decoding="async" />
 
       <div className="case-card__overlay case-card__overlay--theme"></div>
       <div className="case-card__overlay case-card__overlay--shade"></div>
@@ -69,7 +69,7 @@ function CaseCard({ item }) {
           <div className="case-card__stats">
             {item.stats.map((stat, index) => (
               <div className="case-stat" key={index}>
-                <h4 className="case-stat__value">{stat.value}</h4>
+                <p className="case-stat__value">{stat.value}</p>
                 <p className="case-stat__label">{stat.label}</p>
               </div>
             ))}

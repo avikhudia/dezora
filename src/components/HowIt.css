@@ -145,7 +145,8 @@
     color:var(--dz-accent);
 }
 
-.dz-engine-header h3{
+.dz-engine-header h3,
+.dz-engine-title{
     margin:0;
     font-size:22px;
     font-weight:600;
@@ -437,7 +438,8 @@
     padding-top:5px;
 }
 
-.dz-process-content h4{
+.dz-process-content h4,
+.dz-process-content h3{
     margin:0 0 7px;
     font-size:19px;
     font-weight:600;
@@ -674,7 +676,8 @@
         gap:10px;
     }
 
-    .dz-process-content h4{
+    .dz-process-content h4,
+    .dz-process-content h3{
         font-size:17px;
     }
 
@@ -689,7 +692,8 @@
 }
 
 @media(max-width:420px){
-    .dz-engine-header h3{
+    .dz-engine-header h3,
+    .dz-engine-title{
         font-size:18px;
     }
 

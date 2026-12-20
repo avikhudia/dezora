@@ -53,7 +53,7 @@ function LogoSlider() {
           <div className="logo-track">
             {[...logos, ...logos].map((logo, index) => (
               <div className="logo-item" key={index}>
-                <img src={logo} alt="Client brand logo" loading="lazy" />
+                <img src={logo} alt="" width="2700" height="700" loading="lazy" decoding="async" />
               </div>
             ))}
           </div>

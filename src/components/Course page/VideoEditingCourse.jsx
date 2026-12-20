@@ -107,7 +107,7 @@ function VideoEditingCourse() {
                 <div className="dz-course-hero-url">dezoratechnologies.com / course / video-editing</div>
               </div>
               <div className="dz-course-hero-img-wrap">
-                <img src={courseImg} loading="lazy" alt="Video Editing Course" />
+                <img src={courseImg} width="1080" height="1080" loading="lazy" decoding="async" alt="Video Editing Course" />
               </div>
               <div className="dz-course-quick-info">
                 <div className="dz-quick-info-box">
@@ -163,28 +163,28 @@ function VideoEditingCourse() {
           <div className="dz-highlight-item">
             <div className="icon"><i className="bi bi-film"></i></div>
             <div>
-              <h5>Industry Software</h5>
+              <p className="dz-highlight-title">Industry Software</p>
               <p>Adobe Premiere Pro, After Effects, DaVinci Resolve</p>
             </div>
           </div>
           <div className="dz-highlight-item">
             <div className="icon"><i className="bi bi-soundwave"></i></div>
             <div>
-              <h5>Sound Design</h5>
+              <p className="dz-highlight-title">Sound Design</p>
               <p>Multi-layer sound effects, Foley, and audio mixing</p>
             </div>
           </div>
           <div className="dz-highlight-item">
             <div className="icon"><i className="bi bi-camera-reels"></i></div>
             <div>
-              <h5>Viral Reels Mastery</h5>
+              <p className="dz-highlight-title">Viral Reels Mastery</p>
               <p>Dynamic captions, zooms, pattern interrupts, and pacing</p>
             </div>
           </div>
           <div className="dz-highlight-item">
             <div className="icon"><i className="bi bi-briefcase"></i></div>
             <div>
-              <h5>Portfolio & Showreel</h5>
+              <p className="dz-highlight-title">Portfolio & Showreel</p>
               <p>Build a video showreel that lands freelance gigs and jobs</p>
             </div>
           </div>

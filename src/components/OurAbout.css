@@ -618,7 +618,36 @@
 }
 
 @media(max-width:480px){
-  .dzabout-visual{min-height:500px;}
+  .dzabout-visual{
+    min-height:0;
+    display:flex;
+    flex-direction:column;
+    gap:14px;
+  }
+
+  .dzabout-main-image,
+  .dzabout-secondary-image,
+  .dzabout-experience-card,
+  .dzabout-digital-card{
+    position:relative;
+    inset:auto;
+    width:100%;
+    height:auto;
+    min-width:0;
+    right:auto;
+    left:auto;
+    top:auto;
+    bottom:auto;
+  }
+
+  .dzabout-main-image,
+  .dzabout-secondary-image{
+    height:220px;
+  }
+
+  .dzabout-digital-card strong{
+    white-space:normal;
+  }
 
   .dzabout-main-image{
     width:90%;

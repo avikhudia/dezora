@@ -107,7 +107,7 @@ function BasicComputerCourse() {
                 <div className="dz-course-hero-url">dezoratechnologies.com / course / basic-computer</div>
               </div>
               <div className="dz-course-hero-img-wrap">
-                <img src={courseImg} loading="lazy" alt="Basic Computer Course" />
+                <img src={courseImg} width="2000" height="2000" loading="lazy" decoding="async" alt="Basic Computer Course" />
               </div>
               <div className="dz-course-quick-info">
                 <div className="dz-quick-info-box">
@@ -163,28 +163,28 @@ function BasicComputerCourse() {
           <div className="dz-highlight-item">
             <div className="icon"><i className="bi bi-pc-display"></i></div>
             <div>
-              <h5>Dedicated PC Lab</h5>
+              <p className="dz-highlight-title">Dedicated PC Lab</p>
               <p>Individual computer system for every single student</p>
             </div>
           </div>
           <div className="dz-highlight-item">
             <div className="icon"><i className="bi bi-file-earmark-spreadsheet"></i></div>
             <div>
-              <h5>Microsoft Excel Pro</h5>
+              <p className="dz-highlight-title">Microsoft Excel Pro</p>
               <p>Master formulas, functions, data filters, and charts</p>
             </div>
           </div>
           <div className="dz-highlight-item">
             <div className="icon"><i className="bi bi-shield-check"></i></div>
             <div>
-              <h5>Authorized Certificate</h5>
+              <p className="dz-highlight-title">Authorized Certificate</p>
               <p>Recognized credential valid for government and private jobs</p>
             </div>
           </div>
           <div className="dz-highlight-item">
             <div className="icon"><i className="bi bi-person-check"></i></div>
             <div>
-              <h5>Patient Instructors</h5>
+              <p className="dz-highlight-title">Patient Instructors</p>
               <p>Step-by-step guidance designed for total beginners</p>
             </div>
           </div>

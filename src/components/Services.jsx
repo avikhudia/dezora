@@ -113,7 +113,7 @@ const Services = () => {
       <span>GMB</span>
     </div>
 
-    <Link to="/services/digital-marketing" className="dzsvc-link">
+    <Link to="/services/digital-marketing" className="dzsvc-link" aria-label="Explore Digital Marketing service">
 
       <span>Explore Service</span>
 
@@ -176,7 +176,7 @@ const Services = () => {
       <span>SEO</span>
     </div>
 
-    <Link to="/services/web-development" className="dzsvc-link">
+    <Link to="/services/web-development" className="dzsvc-link" aria-label="Explore Web Development service">
 
       <span>Explore Service</span>
 
@@ -240,7 +240,7 @@ const Services = () => {
       <span>Automation</span>
     </div>
 
-    <Link to="/services/software" className="dzsvc-link">
+    <Link to="/services/software" className="dzsvc-link" aria-label="Explore Software Development service">
 
       <span>Explore Service</span>
 
@@ -304,7 +304,7 @@ const Services = () => {
       <span>Prototype</span>
     </div>
 
-    <Link to="/services/ui-ux" className="dzsvc-link">
+    <Link to="/services/ui-ux" className="dzsvc-link" aria-label="Explore UI/UX Design service">
 
       <span>Explore Service</span>
 

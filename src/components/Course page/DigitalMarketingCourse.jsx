@@ -107,7 +107,7 @@ function DigitalMarketingCourse() {
                 <div className="dz-course-hero-url">dezoratechnologies.com / course / digital-marketing</div>
               </div>
               <div className="dz-course-hero-img-wrap">
-                <img src={courseImg} loading="lazy" alt="Digital Marketing Course" />
+                <img src={courseImg} width="1080" height="1080" loading="lazy" decoding="async" alt="Digital Marketing Course" />
               </div>
               <div className="dz-course-quick-info">
                 <div className="dz-quick-info-box">
@@ -163,28 +163,28 @@ function DigitalMarketingCourse() {
           <div className="dz-highlight-item">
             <div className="icon"><i className="bi bi-graph-up-arrow"></i></div>
             <div>
-              <h5>Live Ad Budgets</h5>
+              <p className="dz-highlight-title">Live Ad Budgets</p>
               <p>Execute real campaigns on Meta & Google Ads Manager</p>
             </div>
           </div>
           <div className="dz-highlight-item">
             <div className="icon"><i className="bi bi-search"></i></div>
             <div>
-              <h5>Advanced SEO</h5>
+              <p className="dz-highlight-title">Advanced SEO</p>
               <p>Learn keyword research, technical audits, and link building</p>
             </div>
           </div>
           <div className="dz-highlight-item">
             <div className="icon"><i className="bi bi-patch-check"></i></div>
             <div>
-              <h5>Certifications</h5>
+              <p className="dz-highlight-title">Certifications</p>
               <p>Google Ads, Meta Certified Digital Associate & Dezora</p>
             </div>
           </div>
           <div className="dz-highlight-item">
             <div className="icon"><i className="bi bi-briefcase"></i></div>
             <div>
-              <h5>Job & Client Support</h5>
+              <p className="dz-highlight-title">Job & Client Support</p>
               <p>Learn how to acquire high-paying freelance clients and jobs</p>
             </div>
           </div>

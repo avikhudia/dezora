@@ -249,23 +249,23 @@ const PortfolioSlider = () => {
             {loopItems.map((item, index) => (
               <div className="ps-item" key={`${item.id}-${index}`}>
                 <div className="ps-card" onClick={handleCardClick}>
-                  <img src={item.image} alt={`${item.title} course at Dezora Tech Institute`} className="ps-image" loading="lazy" />
+                  <img src={item.image} alt={`${item.title} course at Dezora Tech Institute`} className="ps-image" width="1080" height="1080" loading="lazy" decoding="async" />
 
                   <div className="ps-visible">
                     {item.showLogo ? (
                       <div className="ps-logo-box">
-                        <img src={dezoraLogo} alt="Dezora logo" />
+                        <img src={dezoraLogo} alt="Dezora logo" width="86" height="96" loading="lazy" decoding="async" />
                       </div>
                     ) : (
-                      <h4>{item.title}</h4>
+                      <h3>{item.title}</h3>
                     )}
                   </div>
 
                   <div className="ps-overlay">
                     <span className="ps-badge">{item.category}</span>
-                    <h3>{item.title}</h3>
+                    <p className="ps-overlay-title">{item.title}</p>
                     <p>{item.description}</p>
-                    <Link to={item.link} onClick={handleCardClick}>
+                    <Link to={item.link} onClick={handleCardClick} aria-label={`View ${item.title} course`}>
                       View Course →
                     </Link>
                   </div>

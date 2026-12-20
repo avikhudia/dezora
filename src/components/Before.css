@@ -82,19 +82,19 @@
   text-align: center;
   font-size: 13px;
   font-weight: 600;
-  color: rgba(0, 0, 0, 0.6);
+  color: #f4f7f8;
   cursor: pointer;
   transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .beforeSection__toggleBtn:hover {
-  color: #8d1212;
+  color: #ffffff;
 }
 
 .beforeSection__toggleBtn--active {
-  background: #8B9397; /* High energy orange highlight */
-  color: #ffffff;
-  box-shadow: 0 4px 12px rgba(255, 92, 0, 0.35);
+  background: #ffffff;
+  color: #0b0d10;
+  box-shadow: 0 4px 12px rgba(15, 18, 22, 0.18);
 }
 
 /* Central Inner Mockup Screen Frame */
@@ -166,7 +166,8 @@
   color: #ffffff;
 }
 
-.beforeSection__statValue h3 {
+.beforeSection__statValue h3,
+.beforeSection__statNumber {
   margin: 0;
   font-size: clamp(34px, 3.8vw, 48px);
   font-weight: 700;

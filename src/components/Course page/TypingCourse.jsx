@@ -107,7 +107,7 @@ function TypingCourse() {
                 <div className="dz-course-hero-url">dezoratechnologies.com / course / typing-lab</div>
               </div>
               <div className="dz-course-hero-img-wrap">
-                <img src={courseImg} loading="lazy" alt="Typing Course" />
+                <img src={courseImg} width="1080" height="1080" loading="lazy" decoding="async" alt="Typing Course" />
               </div>
               <div className="dz-course-quick-info">
                 <div className="dz-quick-info-box">
@@ -163,28 +163,28 @@ function TypingCourse() {
           <div className="dz-highlight-item">
             <div className="icon"><i className="bi bi-keyboard-fill"></i></div>
             <div>
-              <h5>Touch Typing Mastery</h5>
+              <p className="dz-highlight-title">Touch Typing Mastery</p>
               <p>Type effortlessly without looking at keyboard keys</p>
             </div>
           </div>
           <div className="dz-highlight-item">
             <div className="icon"><i className="bi bi-clock-history"></i></div>
             <div>
-              <h5>Exam Simulations</h5>
+              <p className="dz-highlight-title">Exam Simulations</p>
               <p>Practice real SSC and Court typing examination software</p>
             </div>
           </div>
           <div className="dz-highlight-item">
             <div className="icon"><i className="bi bi-patch-check"></i></div>
             <div>
-              <h5>Speed Certificate</h5>
+              <p className="dz-highlight-title">Speed Certificate</p>
               <p>Official verified typing credential showing your WPM</p>
             </div>
           </div>
           <div className="dz-highlight-item">
             <div className="icon"><i className="bi bi-translate"></i></div>
             <div>
-              <h5>Hindi Fonts (Kruti/Mangal)</h5>
+              <p className="dz-highlight-title">Hindi Fonts (Kruti/Mangal)</p>
               <p>Inscript and Remington font layout training for clerk exams</p>
             </div>
           </div>

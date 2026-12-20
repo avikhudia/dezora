@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, useNavigate, useLocation } from "react-router-dom";
 import "./Header.css";
-import logo from "../assets/dezora logo.jpeg";
+import logo from "../assets/dezora-logo.webp";
 
 const menuData = [
   {
@@ -65,6 +65,11 @@ function Header() {
     setIsMenuOpen((prev) => !prev);
   };
 
+  useEffect(() => {
+    document.body.classList.toggle("dz-menu-open", isMenuOpen);
+    return () => document.body.classList.remove("dz-menu-open");
+  }, [isMenuOpen]);
+
   const handleDropdown = (index) => {
     if (window.innerWidth < 992) {
       setOpenDropdown((prev) => (prev === index ? null : index));
@@ -110,7 +115,7 @@ function Header() {
       <div className="dezora-container">
         {/* Logo ko Link banaya */}
         <Link to="/" className="dezora-brand-identity">
-          <img src={logo} alt="Dezora Technologies" className="dezora-logo" />
+          <img src={logo} alt="Dezora Technologies" className="dezora-logo" width="640" height="166" decoding="async" fetchPriority="high" />
         </Link>
 
         <ul className={`dezora-menu-cluster ${isMenuOpen ? "dz-cluster-visible" : ""}`}>

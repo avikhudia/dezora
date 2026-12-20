@@ -493,7 +493,7 @@ function About() {
                 </div>
 
                 <div className="inst-badge-popup inst-popup-bottom-left">
-                  <h4>Student Trusted</h4>
+                  <h3>Student Trusted</h3>
                 </div>
               </div>
             </div>

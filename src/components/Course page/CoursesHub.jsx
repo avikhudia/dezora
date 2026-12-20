@@ -109,7 +109,7 @@ function CoursesHub() {
                     <small className="text-secondary d-block" style={{ fontSize: "11px" }}>MODE & LAB</small>
                     <strong style={{ fontSize: "13.5px", color: "#0f172a" }}>Offline + Live Project</strong>
                   </div>
-                  <Link to="/course/web-development" className="btn btn-dark rounded-pill px-3 py-1 btn-sm fw-bold">
+                  <Link to="/course/web-development" className="btn btn-dark rounded-pill px-3 py-1 btn-sm fw-bold" aria-label="Enroll in Web Development course">
                     <span>Enroll</span> <i className="fas fa-chevron-right ms-1" style={{ fontSize: "10px" }}></i>
                   </Link>
                 </div>
@@ -142,7 +142,7 @@ function CoursesHub() {
                     <small className="text-secondary d-block" style={{ fontSize: "11px" }}>MODE & LAB</small>
                     <strong style={{ fontSize: "13.5px", color: "#0f172a" }}>Live Budget Training</strong>
                   </div>
-                  <Link to="/course/digital-marketing" className="btn btn-dark rounded-pill px-3 py-1 btn-sm fw-bold">
+                  <Link to="/course/digital-marketing" className="btn btn-dark rounded-pill px-3 py-1 btn-sm fw-bold" aria-label="Enroll in Digital Marketing course">
                     <span>Enroll</span> <i className="fas fa-chevron-right ms-1" style={{ fontSize: "10px" }}></i>
                   </Link>
                 </div>
@@ -175,7 +175,7 @@ function CoursesHub() {
                     <small className="text-secondary d-block" style={{ fontSize: "11px" }}>MODE & LAB</small>
                     <strong style={{ fontSize: "13.5px", color: "#0f172a" }}>High-Spec Studio Lab</strong>
                   </div>
-                  <Link to="/course/video-editing" className="btn btn-dark rounded-pill px-3 py-1 btn-sm fw-bold">
+                  <Link to="/course/video-editing" className="btn btn-dark rounded-pill px-3 py-1 btn-sm fw-bold" aria-label="Enroll in Video Editing course">
                     <span>Enroll</span> <i className="fas fa-chevron-right ms-1" style={{ fontSize: "10px" }}></i>
                   </Link>
                 </div>
@@ -208,7 +208,7 @@ function CoursesHub() {
                     <small className="text-secondary d-block" style={{ fontSize: "11px" }}>MODE & LAB</small>
                     <strong style={{ fontSize: "13.5px", color: "#0f172a" }}>Portfolio Focused</strong>
                   </div>
-                  <Link to="/course/graphic-design" className="btn btn-dark rounded-pill px-3 py-1 btn-sm fw-bold">
+                  <Link to="/course/graphic-design" className="btn btn-dark rounded-pill px-3 py-1 btn-sm fw-bold" aria-label="Enroll in Graphic Design course">
                     <span>Enroll</span> <i className="fas fa-chevron-right ms-1" style={{ fontSize: "10px" }}></i>
                   </Link>
                 </div>
@@ -241,7 +241,7 @@ function CoursesHub() {
                     <small className="text-secondary d-block" style={{ fontSize: "11px" }}>MODE & LAB</small>
                     <strong style={{ fontSize: "13.5px", color: "#0f172a" }}>Daily Practice Lab</strong>
                   </div>
-                  <Link to="/course/basic-computer" className="btn btn-dark rounded-pill px-3 py-1 btn-sm fw-bold">
+                  <Link to="/course/basic-computer" className="btn btn-dark rounded-pill px-3 py-1 btn-sm fw-bold" aria-label="Enroll in Basic Computer course">
                     <span>Enroll</span> <i className="fas fa-chevron-right ms-1" style={{ fontSize: "10px" }}></i>
                   </Link>
                 </div>
@@ -274,7 +274,7 @@ function CoursesHub() {
                     <small className="text-secondary d-block" style={{ fontSize: "11px" }}>MODE & LAB</small>
                     <strong style={{ fontSize: "13.5px", color: "#0f172a" }}>Daily Speed Software</strong>
                   </div>
-                  <Link to="/course/typing-course" className="btn btn-dark rounded-pill px-3 py-1 btn-sm fw-bold">
+                  <Link to="/course/typing-course" className="btn btn-dark rounded-pill px-3 py-1 btn-sm fw-bold" aria-label="Enroll in Typing course">
                     <span>Enroll</span> <i className="fas fa-chevron-right ms-1" style={{ fontSize: "10px" }}></i>
                   </Link>
                 </div>
@@ -307,7 +307,7 @@ function CoursesHub() {
                     <small className="text-secondary d-block" style={{ fontSize: "11px" }}>MODE & LAB</small>
                     <strong style={{ fontSize: "13.5px", color: "#0f172a" }}>Portfolio & Case Studies</strong>
                   </div>
-                  <Link to="/course/ui-ux" className="btn btn-dark rounded-pill px-3 py-1 btn-sm fw-bold">
+                  <Link to="/course/ui-ux" className="btn btn-dark rounded-pill px-3 py-1 btn-sm fw-bold" aria-label="Enroll in UI/UX Design course">
                     <span>Enroll</span> <i className="fas fa-chevron-right ms-1" style={{ fontSize: "10px" }}></i>
                   </Link>
                 </div>
@@ -340,7 +340,7 @@ function CoursesHub() {
                     <small className="text-secondary d-block" style={{ fontSize: "11px" }}>MODE & LAB</small>
                     <strong style={{ fontSize: "13.5px", color: "#0f172a" }}>Live Mobile App Project</strong>
                   </div>
-                  <Link to="/course/app-development" className="btn btn-dark rounded-pill px-3 py-1 btn-sm fw-bold">
+                  <Link to="/course/app-development" className="btn btn-dark rounded-pill px-3 py-1 btn-sm fw-bold" aria-label="Enroll in App Development course">
                     <span>Enroll</span> <i className="fas fa-chevron-right ms-1" style={{ fontSize: "10px" }}></i>
                   </Link>
                 </div>
@@ -370,7 +370,7 @@ function CoursesHub() {
                 <div style={{ width: "50px", height: "50px", borderRadius: "12px", background: "#0b0d10", color: "#fff", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "20px", marginBottom: "20px" }}>
                   <i className="fas fa-chalkboard-teacher"></i>
                 </div>
-                <h4 style={{ fontSize: "18px", fontWeight: 700, marginBottom: "10px" }}>Industry Mentors</h4>
+                <h3 style={{ fontSize: "18px", fontWeight: 700, marginBottom: "10px" }}>Industry Mentors</h3>
                 <p style={{ color: "#64748b", fontSize: "14px", lineHeight: 1.6, margin: 0 }}>
                   Learn directly from active developers and agency specialists with years of real client experience.
                 </p>
@@ -382,7 +382,7 @@ function CoursesHub() {
                 <div style={{ width: "50px", height: "50px", borderRadius: "12px", background: "#2563eb", color: "#fff", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "20px", marginBottom: "20px" }}>
                   <i className="fas fa-microchip"></i>
                 </div>
-                <h4 style={{ fontSize: "18px", fontWeight: 700, marginBottom: "10px" }}>High-Tech Lab</h4>
+                <h3 style={{ fontSize: "18px", fontWeight: 700, marginBottom: "10px" }}>High-Tech Lab</h3>
                 <p style={{ color: "#64748b", fontSize: "14px", lineHeight: 1.6, margin: 0 }}>
                   Equipped with high-speed internet, modern workstations, and licensed creative development software.
                 </p>
@@ -394,7 +394,7 @@ function CoursesHub() {
                 <div style={{ width: "50px", height: "50px", borderRadius: "12px", background: "#0b0d10", color: "#fff", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "20px", marginBottom: "20px" }}>
                   <i className="fas fa-briefcase"></i>
                 </div>
-                <h4 style={{ fontSize: "18px", fontWeight: 700, marginBottom: "10px" }}>Real Client Work</h4>
+                <h3 style={{ fontSize: "18px", fontWeight: 700, marginBottom: "10px" }}>Real Client Work</h3>
                 <p style={{ color: "#64748b", fontSize: "14px", lineHeight: 1.6, margin: 0 }}>
                   Build a rich, verified portfolio with actual agency briefs and projects to impress hiring recruiters.
                 </p>
@@ -406,7 +406,7 @@ function CoursesHub() {
                 <div style={{ width: "50px", height: "50px", borderRadius: "12px", background: "#10b981", color: "#fff", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "20px", marginBottom: "20px" }}>
                   <i className="fas fa-certificate"></i>
                 </div>
-                <h4 style={{ fontSize: "18px", fontWeight: 700, marginBottom: "10px" }}>ISO Certification</h4>
+                <h3 style={{ fontSize: "18px", fontWeight: 700, marginBottom: "10px" }}>ISO Certification</h3>
                 <p style={{ color: "#64748b", fontSize: "14px", lineHeight: 1.6, margin: 0 }}>
                   Receive recognized certification validating your technical competence and practical skills.
                 </p>

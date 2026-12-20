@@ -79,6 +79,7 @@
 }
 
 .wdx-title span {
+    display: block;
     color: #8b9397;
 }
 

@@ -10,6 +10,12 @@ import session from "express-session";
 import bcrypt from "bcryptjs";
 import mysql from "mysql2/promise";
 import { createPublicMailRouter } from "./siteMail.js";
+import {
+  isAdminPath,
+  isPublicHtmlPath,
+  normalizePathname,
+  redirectDestination,
+} from "../src/siteMeta.js";
 
 const app = express();
 const port = Number(process.env.PORT || process.env.API_PORT || 3001);
@@ -33,25 +39,21 @@ const pool = mysql.createPool({
 
 app.disable("x-powered-by");
 if (process.env.NODE_ENV === "production") app.set("trust proxy", 1);
+app.use((req, res, next) => {
+  res.set({
+    "X-Frame-Options": "SAMEORIGIN",
+    "X-Content-Type-Options": "nosniff",
+    "Referrer-Policy": "strict-origin-when-cross-origin",
+    "Cross-Origin-Opener-Policy": "same-origin-allow-popups",
+  });
+  if (process.env.NODE_ENV === "production") {
+    res.set("Strict-Transport-Security", "max-age=31536000; includeSubDomains");
+  }
+  next();
+});
 app.use(express.json({ limit: "6mb" }));
 
 const CANONICAL_HOST = "dezoratechnologies.com";
-const PATH_REDIRECTS = {
-  "/AboutUs": "/about-us",
-  "/aboutus": "/about-us",
-  "/Aboutus": "/about-us",
-  "/course": "/courses",
-  "/terms": "/terms-conditions",
-  "/WebDevelopment": "/services/web-development",
-  "/WebDesign": "/services/web-design",
-  "/UIUXDesigning": "/services/ui-ux",
-  "/DigitalMarketing": "/services/digital-marketing",
-  "/GraphicDesigen": "/services/graphic-design",
-  "/VideoEditing": "/services/video-editing",
-  "/AppDevelopment": "/services/app-development",
-  "/SEOServices": "/services/seo-services",
-  "/Software": "/services/software",
-};
 
 function requestHost(req) {
   return String(req.get("x-forwarded-host") || req.get("host") || "").split(",")[0].trim();
@@ -83,10 +85,20 @@ app.use((req, res, next) => {
 });
 
 app.use((req, res, next) => {
-  const destination = PATH_REDIRECTS[req.path];
+  const destination = redirectDestination(req.path);
   if (!destination) return next();
   const suffix = req.originalUrl.slice(req.path.length);
   return res.redirect(301, `${destination}${suffix}`);
+});
+app.get("/api/health", (_req, res) => {
+  res.set("Cache-Control", "no-store").json({ ok: true, status: "ok" });
+});
+app.get("/llms.txt", (_req, res) => {
+  const distFile = path.join(clientDist, "llms.txt");
+  const publicFile = path.join(projectRoot, "public", "llms.txt");
+  const file = fs.existsSync(distFile) ? distFile : publicFile;
+  res.set("Content-Type", "text/plain; charset=utf-8");
+  res.sendFile(file);
 });
 app.use("/api", createPublicMailRouter());
 app.use(session({
@@ -491,16 +503,31 @@ app.delete("/api/admin/certificates/:certificateId", requireCsrf, requireAdmin, 
 });
 
 function prerenderedHtmlPath(urlPath) {
-  const clean = decodeURIComponent(urlPath || "/").replace(/\/+$/, "") || "/";
+  const clean = normalizePathname(urlPath);
   if (clean === "/") return path.join(clientDist, "index.html");
+  if (isAdminPath(clean)) return path.join(clientDist, "index.html");
   const nested = path.join(clientDist, clean.replace(/^\//, ""), "index.html");
   return fs.existsSync(nested) ? nested : path.join(clientDist, "index.html");
 }
 
+function sendNotFound(res) {
+  const notFoundFile = path.join(clientDist, "404.html");
+  res.status(404);
+  if (fs.existsSync(notFoundFile)) return res.sendFile(notFoundFile);
+  return res.type("html").send("<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><meta name=\"robots\" content=\"noindex, nofollow\"><title>Page Not Found | Dezora Technologies</title></head><body><h1>Page not found</h1><p><a href=\"/\">Home</a> · <a href=\"/#services\">Services</a> · <a href=\"/courses\">Courses</a> · <a href=\"/contact\">Contact</a></p></body></html>");
+}
+
+app.use("/api", (_req, res) => {
+  sendError(res, 404, "Not found.");
+});
+
 if (process.env.NODE_ENV === "production") {
   app.use(express.static(clientDist, { index: false, redirect: false }));
   app.get("/{*path}", (req, res) => {
-    res.sendFile(prerenderedHtmlPath(req.path));
+    if (isPublicHtmlPath(req.path) || isAdminPath(req.path)) {
+      return res.sendFile(prerenderedHtmlPath(req.path));
+    }
+    return sendNotFound(res);
   });
 }
 

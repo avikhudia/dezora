@@ -30,7 +30,7 @@ const HowIt = () => {
             <div className="dz-engine-header">
               <div>
                 <span className="dz-mini-label">DEZORA TECHNOLOGIES</span>
-                <h3>Web & Digital Services</h3>
+                <p className="dz-engine-title">Web & Digital Services</p>
               </div>
 
               <div className="dz-window-dots">
@@ -163,7 +163,7 @@ const HowIt = () => {
               <div className="dz-process-number">01</div>
 
               <div className="dz-process-content">
-                <h4>Understand Your Business</h4>
+                <h3>Understand Your Business</h3>
                 <p>
                   We understand your goals and create the right digital strategy.
                 </p>
@@ -181,7 +181,7 @@ const HowIt = () => {
               <div className="dz-process-number">02</div>
 
               <div className="dz-process-content">
-                <h4>Design & Develop</h4>
+                <h3>Design & Develop</h3>
                 <p>
                   We build responsive websites, branding, and software solutions.
                 </p>
@@ -199,7 +199,7 @@ const HowIt = () => {
               <div className="dz-process-number">03</div>
 
               <div className="dz-process-content">
-                <h4>Launch & Grow</h4>
+                <h3>Launch & Grow</h3>
                 <p>
                   We optimize SEO, marketing, and performance for long-term growth.
                 </p>
