@@ -9,6 +9,8 @@ import "./index.css";
 import "bootstrap/dist/css/bootstrap.min.css";
 import "bootstrap-icons/font/bootstrap-icons.css";
 import "@fortawesome/fontawesome-free/css/all.min.css";
+import "./brand.css";
+import "./performance.css";
 
 const rootElement = document.getElementById("root");
 const app = (

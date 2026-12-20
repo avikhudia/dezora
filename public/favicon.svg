@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
   <!-- Clean background for high-contrast visibility in dark/light browser tabs -->
-  <rect width="200" height="200" rx="42" fill="#ffffff" stroke="#e2e8f0" stroke-width="4"/>
+  <rect width="200" height="200" rx="42" fill="#ffffff" stroke="#e4e7e4" stroke-width="4"/>
   
   <g transform="translate(14, 18) scale(0.85)">
     <!-- Digital Particle Blocks Trailing to Top-Left -->

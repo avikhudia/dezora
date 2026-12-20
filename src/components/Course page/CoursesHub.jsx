@@ -37,7 +37,7 @@ function CoursesHub() {
             </div>
             <div className="col-lg-4 text-center d-none d-lg-block">
               <div style={{ background: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "28px", padding: "35px", backdropFilter: "blur(10px)" }}>
-                <div style={{ fontSize: "48px", fontWeight: 900, color: "#2f6df6", lineHeight: 1, marginBottom: "8px" }}>100%</div>
+                <div style={{ fontSize: "48px", fontWeight: 900, color: "#0b0d10", lineHeight: 1, marginBottom: "8px" }}>100%</div>
                 <div style={{ fontSize: "18px", fontWeight: 700, color: "#ffffff", marginBottom: "20px" }}>Practical Lab Training</div>
                 <hr style={{ borderColor: "rgba(255,255,255,0.1)", margin: "20px 0" }} />
                 <div className="row g-3 text-start">
@@ -88,10 +88,10 @@ function CoursesHub() {
               <article className="bg-white border rounded-4 shadow-sm h-100 d-flex flex-column justify-content-between dz-card-hover" style={{ overflow: "hidden" }}>
                 <div className="p-4">
                   <div className="d-flex justify-content-between align-items-center mb-3">
-                    <div style={{ width: "56px", height: "56px", borderRadius: "14px", background: "#eff6ff", color: "#2563eb", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "24px" }}>
+                    <div style={{ width: "56px", height: "56px", borderRadius: "14px", background: "#f5f6f3", color: "#0b0d10", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "24px" }}>
                       <i className="fas fa-laptop-code"></i>
                     </div>
-                    <span className="badge bg-primary bg-opacity-10 text-primary rounded-pill px-3 py-2">6 Months • Full Stack</span>
+                    <span className="badge rounded-pill px-3 py-2" style={{ background: "#f5f6f3", color: "#0b0d10" }}>6 Months • Full Stack</span>
                   </div>
                   <h3 className="fw-bold text-dark mb-2" style={{ fontSize: "22px" }}>Web Development</h3>
                   <p className="text-muted small mb-3" style={{ lineHeight: 1.65 }}>
@@ -107,7 +107,7 @@ function CoursesHub() {
                 <div className="p-3 bg-light border-top d-flex justify-content-between align-items-center">
                   <div>
                     <small className="text-secondary d-block" style={{ fontSize: "11px" }}>MODE & LAB</small>
-                    <strong style={{ fontSize: "13.5px", color: "#0f172a" }}>Offline + Live Project</strong>
+                    <strong style={{ fontSize: "13.5px", color: "#0b0d10" }}>Offline + Live Project</strong>
                   </div>
                   <Link to="/course/web-development" className="btn btn-dark rounded-pill px-3 py-1 btn-sm fw-bold" aria-label="Enroll in Web Development course">
                     <span>Enroll</span> <i className="fas fa-chevron-right ms-1" style={{ fontSize: "10px" }}></i>
@@ -121,10 +121,10 @@ function CoursesHub() {
               <article className="bg-white border rounded-4 shadow-sm h-100 d-flex flex-column justify-content-between dz-card-hover" style={{ overflow: "hidden" }}>
                 <div className="p-4">
                   <div className="d-flex justify-content-between align-items-center mb-3">
-                    <div style={{ width: "56px", height: "56px", borderRadius: "14px", background: "#eff6ff", color: "#2563eb", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "24px" }}>
+                    <div style={{ width: "56px", height: "56px", borderRadius: "14px", background: "#f5f6f3", color: "#0b0d10", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "24px" }}>
                       <i className="fas fa-bullhorn"></i>
                     </div>
-                    <span className="badge bg-primary bg-opacity-10 text-primary rounded-pill px-3 py-2">4 Months • Performance</span>
+                    <span className="badge rounded-pill px-3 py-2" style={{ background: "#f5f6f3", color: "#0b0d10" }}>4 Months • Performance</span>
                   </div>
                   <h3 className="fw-bold text-dark mb-2" style={{ fontSize: "22px" }}>Digital Marketing</h3>
                   <p className="text-muted small mb-3" style={{ lineHeight: 1.65 }}>
@@ -140,7 +140,7 @@ function CoursesHub() {
                 <div className="p-3 bg-light border-top d-flex justify-content-between align-items-center">
                   <div>
                     <small className="text-secondary d-block" style={{ fontSize: "11px" }}>MODE & LAB</small>
-                    <strong style={{ fontSize: "13.5px", color: "#0f172a" }}>Live Budget Training</strong>
+                    <strong style={{ fontSize: "13.5px", color: "#0b0d10" }}>Live Budget Training</strong>
                   </div>
                   <Link to="/course/digital-marketing" className="btn btn-dark rounded-pill px-3 py-1 btn-sm fw-bold" aria-label="Enroll in Digital Marketing course">
                     <span>Enroll</span> <i className="fas fa-chevron-right ms-1" style={{ fontSize: "10px" }}></i>
@@ -154,10 +154,10 @@ function CoursesHub() {
               <article className="bg-white border rounded-4 shadow-sm h-100 d-flex flex-column justify-content-between dz-card-hover" style={{ overflow: "hidden" }}>
                 <div className="p-4">
                   <div className="d-flex justify-content-between align-items-center mb-3">
-                    <div style={{ width: "56px", height: "56px", borderRadius: "14px", background: "#eff6ff", color: "#2563eb", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "24px" }}>
+                    <div style={{ width: "56px", height: "56px", borderRadius: "14px", background: "#f5f6f3", color: "#0b0d10", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "24px" }}>
                       <i className="fas fa-film"></i>
                     </div>
-                    <span className="badge bg-primary bg-opacity-10 text-primary rounded-pill px-3 py-2">3 Months • Creative</span>
+                    <span className="badge rounded-pill px-3 py-2" style={{ background: "#f5f6f3", color: "#0b0d10" }}>3 Months • Creative</span>
                   </div>
                   <h3 className="fw-bold text-dark mb-2" style={{ fontSize: "22px" }}>Video Editing</h3>
                   <p className="text-muted small mb-3" style={{ lineHeight: 1.65 }}>
@@ -173,7 +173,7 @@ function CoursesHub() {
                 <div className="p-3 bg-light border-top d-flex justify-content-between align-items-center">
                   <div>
                     <small className="text-secondary d-block" style={{ fontSize: "11px" }}>MODE & LAB</small>
-                    <strong style={{ fontSize: "13.5px", color: "#0f172a" }}>High-Spec Studio Lab</strong>
+                    <strong style={{ fontSize: "13.5px", color: "#0b0d10" }}>High-Spec Studio Lab</strong>
                   </div>
                   <Link to="/course/video-editing" className="btn btn-dark rounded-pill px-3 py-1 btn-sm fw-bold" aria-label="Enroll in Video Editing course">
                     <span>Enroll</span> <i className="fas fa-chevron-right ms-1" style={{ fontSize: "10px" }}></i>
@@ -187,10 +187,10 @@ function CoursesHub() {
               <article className="bg-white border rounded-4 shadow-sm h-100 d-flex flex-column justify-content-between dz-card-hover" style={{ overflow: "hidden" }}>
                 <div className="p-4">
                   <div className="d-flex justify-content-between align-items-center mb-3">
-                    <div style={{ width: "56px", height: "56px", borderRadius: "14px", background: "#eff6ff", color: "#2563eb", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "24px" }}>
+                    <div style={{ width: "56px", height: "56px", borderRadius: "14px", background: "#f5f6f3", color: "#0b0d10", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "24px" }}>
                       <i className="fas fa-bezier-curve"></i>
                     </div>
-                    <span className="badge bg-primary bg-opacity-10 text-primary rounded-pill px-3 py-2">3 Months • Visual Design</span>
+                    <span className="badge rounded-pill px-3 py-2" style={{ background: "#f5f6f3", color: "#0b0d10" }}>3 Months • Visual Design</span>
                   </div>
                   <h3 className="fw-bold text-dark mb-2" style={{ fontSize: "22px" }}>Graphic Design</h3>
                   <p className="text-muted small mb-3" style={{ lineHeight: 1.65 }}>
@@ -206,7 +206,7 @@ function CoursesHub() {
                 <div className="p-3 bg-light border-top d-flex justify-content-between align-items-center">
                   <div>
                     <small className="text-secondary d-block" style={{ fontSize: "11px" }}>MODE & LAB</small>
-                    <strong style={{ fontSize: "13.5px", color: "#0f172a" }}>Portfolio Focused</strong>
+                    <strong style={{ fontSize: "13.5px", color: "#0b0d10" }}>Portfolio Focused</strong>
                   </div>
                   <Link to="/course/graphic-design" className="btn btn-dark rounded-pill px-3 py-1 btn-sm fw-bold" aria-label="Enroll in Graphic Design course">
                     <span>Enroll</span> <i className="fas fa-chevron-right ms-1" style={{ fontSize: "10px" }}></i>
@@ -220,10 +220,10 @@ function CoursesHub() {
               <article className="bg-white border rounded-4 shadow-sm h-100 d-flex flex-column justify-content-between dz-card-hover" style={{ overflow: "hidden" }}>
                 <div className="p-4">
                   <div className="d-flex justify-content-between align-items-center mb-3">
-                    <div style={{ width: "56px", height: "56px", borderRadius: "14px", background: "#eff6ff", color: "#2563eb", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "24px" }}>
+                    <div style={{ width: "56px", height: "56px", borderRadius: "14px", background: "#f5f6f3", color: "#0b0d10", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "24px" }}>
                       <i className="fas fa-desktop"></i>
                     </div>
-                    <span className="badge bg-primary bg-opacity-10 text-primary rounded-pill px-3 py-2">2 Months • Foundation</span>
+                    <span className="badge rounded-pill px-3 py-2" style={{ background: "#f5f6f3", color: "#0b0d10" }}>2 Months • Foundation</span>
                   </div>
                   <h3 className="fw-bold text-dark mb-2" style={{ fontSize: "22px" }}>Basic Computer</h3>
                   <p className="text-muted small mb-3" style={{ lineHeight: 1.65 }}>
@@ -239,7 +239,7 @@ function CoursesHub() {
                 <div className="p-3 bg-light border-top d-flex justify-content-between align-items-center">
                   <div>
                     <small className="text-secondary d-block" style={{ fontSize: "11px" }}>MODE & LAB</small>
-                    <strong style={{ fontSize: "13.5px", color: "#0f172a" }}>Daily Practice Lab</strong>
+                    <strong style={{ fontSize: "13.5px", color: "#0b0d10" }}>Daily Practice Lab</strong>
                   </div>
                   <Link to="/course/basic-computer" className="btn btn-dark rounded-pill px-3 py-1 btn-sm fw-bold" aria-label="Enroll in Basic Computer course">
                     <span>Enroll</span> <i className="fas fa-chevron-right ms-1" style={{ fontSize: "10px" }}></i>
@@ -253,10 +253,10 @@ function CoursesHub() {
               <article className="bg-white border rounded-4 shadow-sm h-100 d-flex flex-column justify-content-between dz-card-hover" style={{ overflow: "hidden" }}>
                 <div className="p-4">
                   <div className="d-flex justify-content-between align-items-center mb-3">
-                    <div style={{ width: "56px", height: "56px", borderRadius: "14px", background: "#eff6ff", color: "#2563eb", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "24px" }}>
+                    <div style={{ width: "56px", height: "56px", borderRadius: "14px", background: "#f5f6f3", color: "#0b0d10", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "24px" }}>
                       <i className="fas fa-keyboard"></i>
                     </div>
-                    <span className="badge bg-primary bg-opacity-10 text-primary rounded-pill px-3 py-2">2 Months • Speed Mastery</span>
+                    <span className="badge rounded-pill px-3 py-2" style={{ background: "#f5f6f3", color: "#0b0d10" }}>2 Months • Speed Mastery</span>
                   </div>
                   <h3 className="fw-bold text-dark mb-2" style={{ fontSize: "22px" }}>Typing Course</h3>
                   <p className="text-muted small mb-3" style={{ lineHeight: 1.65 }}>
@@ -272,7 +272,7 @@ function CoursesHub() {
                 <div className="p-3 bg-light border-top d-flex justify-content-between align-items-center">
                   <div>
                     <small className="text-secondary d-block" style={{ fontSize: "11px" }}>MODE & LAB</small>
-                    <strong style={{ fontSize: "13.5px", color: "#0f172a" }}>Daily Speed Software</strong>
+                    <strong style={{ fontSize: "13.5px", color: "#0b0d10" }}>Daily Speed Software</strong>
                   </div>
                   <Link to="/course/typing-course" className="btn btn-dark rounded-pill px-3 py-1 btn-sm fw-bold" aria-label="Enroll in Typing course">
                     <span>Enroll</span> <i className="fas fa-chevron-right ms-1" style={{ fontSize: "10px" }}></i>
@@ -286,10 +286,10 @@ function CoursesHub() {
               <article className="bg-white border rounded-4 shadow-sm h-100 d-flex flex-column justify-content-between dz-card-hover" style={{ overflow: "hidden" }}>
                 <div className="p-4">
                   <div className="d-flex justify-content-between align-items-center mb-3">
-                    <div style={{ width: "56px", height: "56px", borderRadius: "14px", background: "#eff6ff", color: "#2563eb", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "24px" }}>
+                    <div style={{ width: "56px", height: "56px", borderRadius: "14px", background: "#f5f6f3", color: "#0b0d10", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "24px" }}>
                       <i className="fas fa-pencil-ruler"></i>
                     </div>
-                    <span className="badge bg-primary bg-opacity-10 text-primary rounded-pill px-3 py-2">3 Months • Product UX</span>
+                    <span className="badge rounded-pill px-3 py-2" style={{ background: "#f5f6f3", color: "#0b0d10" }}>3 Months • Product UX</span>
                   </div>
                   <h3 className="fw-bold text-dark mb-2" style={{ fontSize: "22px" }}>UI/UX Designing</h3>
                   <p className="text-muted small mb-3" style={{ lineHeight: 1.65 }}>
@@ -305,7 +305,7 @@ function CoursesHub() {
                 <div className="p-3 bg-light border-top d-flex justify-content-between align-items-center">
                   <div>
                     <small className="text-secondary d-block" style={{ fontSize: "11px" }}>MODE & LAB</small>
-                    <strong style={{ fontSize: "13.5px", color: "#0f172a" }}>Portfolio & Case Studies</strong>
+                    <strong style={{ fontSize: "13.5px", color: "#0b0d10" }}>Portfolio & Case Studies</strong>
                   </div>
                   <Link to="/course/ui-ux" className="btn btn-dark rounded-pill px-3 py-1 btn-sm fw-bold" aria-label="Enroll in UI/UX Design course">
                     <span>Enroll</span> <i className="fas fa-chevron-right ms-1" style={{ fontSize: "10px" }}></i>
@@ -319,10 +319,10 @@ function CoursesHub() {
               <article className="bg-white border rounded-4 shadow-sm h-100 d-flex flex-column justify-content-between dz-card-hover" style={{ overflow: "hidden" }}>
                 <div className="p-4">
                   <div className="d-flex justify-content-between align-items-center mb-3">
-                    <div style={{ width: "56px", height: "56px", borderRadius: "14px", background: "#eff6ff", color: "#2563eb", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "24px" }}>
+                    <div style={{ width: "56px", height: "56px", borderRadius: "14px", background: "#f5f6f3", color: "#0b0d10", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "24px" }}>
                       <i className="fas fa-mobile-alt"></i>
                     </div>
-                    <span className="badge bg-primary bg-opacity-10 text-primary rounded-pill px-3 py-2">4 Months • Mobile Apps</span>
+                    <span className="badge rounded-pill px-3 py-2" style={{ background: "#f5f6f3", color: "#0b0d10" }}>4 Months • Mobile Apps</span>
                   </div>
                   <h3 className="fw-bold text-dark mb-2" style={{ fontSize: "22px" }}>App Development</h3>
                   <p className="text-muted small mb-3" style={{ lineHeight: 1.65 }}>
@@ -338,7 +338,7 @@ function CoursesHub() {
                 <div className="p-3 bg-light border-top d-flex justify-content-between align-items-center">
                   <div>
                     <small className="text-secondary d-block" style={{ fontSize: "11px" }}>MODE & LAB</small>
-                    <strong style={{ fontSize: "13.5px", color: "#0f172a" }}>Live Mobile App Project</strong>
+                    <strong style={{ fontSize: "13.5px", color: "#0b0d10" }}>Live Mobile App Project</strong>
                   </div>
                   <Link to="/course/app-development" className="btn btn-dark rounded-pill px-3 py-1 btn-sm fw-bold" aria-label="Enroll in App Development course">
                     <span>Enroll</span> <i className="fas fa-chevron-right ms-1" style={{ fontSize: "10px" }}></i>
@@ -371,7 +371,7 @@ function CoursesHub() {
                   <i className="fas fa-chalkboard-teacher"></i>
                 </div>
                 <h3 style={{ fontSize: "18px", fontWeight: 700, marginBottom: "10px" }}>Industry Mentors</h3>
-                <p style={{ color: "#64748b", fontSize: "14px", lineHeight: 1.6, margin: 0 }}>
+                <p style={{ color: "#5c656a", fontSize: "14px", lineHeight: 1.6, margin: 0 }}>
                   Learn directly from active developers and agency specialists with years of real client experience.
                 </p>
               </div>
@@ -379,11 +379,11 @@ function CoursesHub() {
 
             <div className="col-lg-3 col-md-6">
               <div className="p-4 rounded-4 bg-light border dz-card-hover h-100">
-                <div style={{ width: "50px", height: "50px", borderRadius: "12px", background: "#2563eb", color: "#fff", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "20px", marginBottom: "20px" }}>
+                <div style={{ width: "50px", height: "50px", borderRadius: "12px", background: "#0b0d10", color: "#fff", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "20px", marginBottom: "20px" }}>
                   <i className="fas fa-microchip"></i>
                 </div>
                 <h3 style={{ fontSize: "18px", fontWeight: 700, marginBottom: "10px" }}>High-Tech Lab</h3>
-                <p style={{ color: "#64748b", fontSize: "14px", lineHeight: 1.6, margin: 0 }}>
+                <p style={{ color: "#5c656a", fontSize: "14px", lineHeight: 1.6, margin: 0 }}>
                   Equipped with high-speed internet, modern workstations, and licensed creative development software.
                 </p>
               </div>
@@ -395,7 +395,7 @@ function CoursesHub() {
                   <i className="fas fa-briefcase"></i>
                 </div>
                 <h3 style={{ fontSize: "18px", fontWeight: 700, marginBottom: "10px" }}>Real Client Work</h3>
-                <p style={{ color: "#64748b", fontSize: "14px", lineHeight: 1.6, margin: 0 }}>
+                <p style={{ color: "#5c656a", fontSize: "14px", lineHeight: 1.6, margin: 0 }}>
                   Build a rich, verified portfolio with actual agency briefs and projects to impress hiring recruiters.
                 </p>
               </div>
@@ -407,7 +407,7 @@ function CoursesHub() {
                   <i className="fas fa-certificate"></i>
                 </div>
                 <h3 style={{ fontSize: "18px", fontWeight: 700, marginBottom: "10px" }}>ISO Certification</h3>
-                <p style={{ color: "#64748b", fontSize: "14px", lineHeight: 1.6, margin: 0 }}>
+                <p style={{ color: "#5c656a", fontSize: "14px", lineHeight: 1.6, margin: 0 }}>
                   Receive recognized certification validating your technical competence and practical skills.
                 </p>
               </div>
@@ -443,7 +443,7 @@ function CoursesHub() {
           </div>
         </div>
       </section>
-      <section style={{ padding: "70px 0", background: "#f8fafc" }}>
+      <section style={{ padding: "70px 0", background: "#f5f6f3" }}>
         <div className="container">
           <h2 className="mb-4">Frequently Asked Questions</h2>
           {coursesHubFaqs.map((item) => (

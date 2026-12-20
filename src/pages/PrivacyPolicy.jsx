@@ -90,7 +90,7 @@ const PrivacyPolicy = () => {
               </div>
               <p>
                 This Privacy Policy explains how we collect, use, store, disclose, and protect your information when you visit our website,{" "}
-                <a href="https://dezoratechnologies.com/" target="_blank" rel="noopener noreferrer" style={{ color: "#2563eb", fontWeight: 600, textDecoration: "none" }}>
+                <a href="https://dezoratechnologies.com/" target="_blank" rel="noopener noreferrer" style={{ color: "#0b0d10", fontWeight: 600, textDecoration: "none" }}>
                   https://dezoratechnologies.com/
                 </a>
                 , contact us, request our services, or interact with us online.
@@ -125,7 +125,7 @@ const PrivacyPolicy = () => {
                 <li><i className="bi bi-check2-circle" /> Course registration details, if applicable</li>
                 <li><i className="bi bi-check2-circle" /> Any other information you voluntarily include in your communication</li>
               </ul>
-              <p style={{ marginTop: "14px", fontStyle: "italic", color: "#6b7280" }}>
+              <p style={{ marginTop: "14px", fontStyle: "italic", color: "#5c656a" }}>
                 Please do not submit sensitive personal information unless it is specifically required for a service and we have explained why it is needed.
               </p>
 
@@ -228,7 +228,7 @@ const PrivacyPolicy = () => {
                 <div className="dz-legal-num">05</div>
                 <h2>Sharing and Disclosure of Information</h2>
               </div>
-              <p style={{ fontWeight: 700, color: "#111827" }}>
+              <p style={{ fontWeight: 700, color: "#0b0d10" }}>
                 We do not sell your personal information to third parties.
               </p>
               <p>
@@ -303,7 +303,7 @@ const PrivacyPolicy = () => {
               <p>
                 These measures may include access controls, security updates, secure hosting practices, and appropriate handling of business records.
               </p>
-              <p style={{ color: "#64748b" }}>
+              <p style={{ color: "#5c656a" }}>
                 However, no website, electronic transmission, or storage system can be guaranteed to be completely secure. We cannot guarantee absolute security of information transmitted over the internet.
               </p>
             </article>
@@ -391,7 +391,7 @@ const PrivacyPolicy = () => {
               <p>
                 If you have questions about this Privacy Policy, wish to exercise your privacy rights, or want to raise a concern regarding the handling of your personal information, please contact:
               </p>
-              <div style={{ background: "#f8fafc", border: "1px solid rgba(15,18,22,.08)", borderRadius: "16px", padding: "24px", marginTop: "16px" }}>
+              <div style={{ background: "#f5f6f3", border: "1px solid rgba(15,18,22,.08)", borderRadius: "16px", padding: "24px", marginTop: "16px" }}>
                 <h3 style={{ fontSize: "19px", fontWeight: 800, margin: "0 0 14px", color: "#0b0d10" }}>
                   Dezora Technologies
                 </h3>
@@ -399,14 +399,14 @@ const PrivacyPolicy = () => {
                   <li>
                     <i className="bi bi-globe" />
                     <strong>Website:</strong>{" "}
-                    <a href="https://dezoratechnologies.com/" target="_blank" rel="noopener noreferrer" style={{ color: "#2563eb", textDecoration: "none", fontWeight: 600 }}>
+                    <a href="https://dezoratechnologies.com/" target="_blank" rel="noopener noreferrer" style={{ color: "#0b0d10", textDecoration: "none", fontWeight: 600 }}>
                       https://dezoratechnologies.com/
                     </a>
                   </li>
                   <li>
                     <i className="bi bi-envelope-fill" />
                     <strong>Email:</strong>{" "}
-                    <a href="mailto:info@dezoratechnologies.com" style={{ color: "#2563eb", textDecoration: "none", fontWeight: 600 }}>
+                    <a href="mailto:info@dezoratechnologies.com" style={{ color: "#0b0d10", textDecoration: "none", fontWeight: 600 }}>
                       info@dezoratechnologies.com
                     </a>
                   </li>
@@ -415,7 +415,7 @@ const PrivacyPolicy = () => {
                     <strong>Location:</strong> South Avenue, Street No. 5, Abohar, Punjab - 152116
                   </li>
                 </ul>
-                <p style={{ marginTop: "14px", fontSize: "14px", color: "#64748b", lineHeight: 1.6 }}>
+                <p style={{ marginTop: "14px", fontSize: "14px", color: "#5c656a", lineHeight: 1.6 }}>
                   Please include <strong>&ldquo;Privacy Policy Enquiry&rdquo;</strong> in the subject line of your email so that we can identify and respond to your request appropriately.
                 </p>
               </div>
@@ -453,11 +453,11 @@ const PrivacyPolicy = () => {
               border: "1px solid rgba(15,18,22,.08)",
               borderRadius: "16px",
               marginTop: "20px",
-              color: "#1e293b",
+              color: "#171a1d",
               fontWeight: 700,
               fontSize: "15px"
             }}>
-              <i className="bi bi-shield-check" style={{ color: "#2563eb", marginRight: "8px", fontSize: "17px" }} />
+              <i className="bi bi-shield-check" style={{ color: "#0b0d10", marginRight: "8px", fontSize: "17px" }} />
               Dezora Technologies — Privacy, Transparency, and Responsible Data Handling.
             </div>
           </div>

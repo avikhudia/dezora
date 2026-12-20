@@ -17,8 +17,6 @@
   z-index: 999;
   padding: 12px 0;
   background: #ffffff;
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
   border-bottom: 1px solid rgba(15, 18, 22, 0.08);
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
   transition: padding 0.25s ease, box-shadow 0.25s ease, background 0.25s ease;
@@ -26,8 +24,6 @@
 
 .dezora-header-shell.dz-scrolled-state {
   background: #ffffff;
-  backdrop-filter: blur(20px);
-  -webkit-backdrop-filter: blur(20px);
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.07);
   padding: 10px 0;
   border-bottom: 1px solid rgba(15, 18, 22, 0.12);

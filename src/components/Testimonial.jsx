@@ -115,9 +115,18 @@ const Testimonial = () => {
     updateMeasurements();
     window.addEventListener("resize", updateMeasurements);
 
+    let visible = true;
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        visible = entry.isIntersecting;
+      },
+      { rootMargin: "80px" },
+    );
+    observer.observe(track);
+
     const animate = () => {
       const setWidth = singleSetWidthRef.current;
-      if (!isDraggingRef.current && !isHoveredRef.current && setWidth > 0) {
+      if (visible && !document.hidden && !isDraggingRef.current && !isHoveredRef.current && setWidth > 0) {
         positionRef.current += speedRef.current;
         if (positionRef.current >= setWidth) {
           positionRef.current -= setWidth;
@@ -134,7 +143,6 @@ const Testimonial = () => {
 
     animationRef.current = requestAnimationFrame(animate);
 
-    // Global mouse event handlers for dragging across window
     const handleWindowMouseMove = (e) => {
       if (!isDraggingRef.current) return;
       const deltaX = e.clientX - startXRef.current;
@@ -164,10 +172,11 @@ const Testimonial = () => {
       }
     };
 
-    window.addEventListener("mousemove", handleWindowMouseMove);
+    window.addEventListener("mousemove", handleWindowMouseMove, { passive: true });
     window.addEventListener("mouseup", handleWindowMouseUp);
 
     return () => {
+      observer.disconnect();
       window.removeEventListener("resize", updateMeasurements);
       window.removeEventListener("mousemove", handleWindowMouseMove);
       window.removeEventListener("mouseup", handleWindowMouseUp);
