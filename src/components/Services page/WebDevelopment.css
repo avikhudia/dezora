@@ -626,6 +626,7 @@
 }
 
 .wdx-overview-panel h3 span {
+    display: block;
     color: #a2aaad;
 }
 
@@ -1105,6 +1106,10 @@
     padding: 40px 20px;
     border-radius: 32px;
     border: 1px solid rgba(255, 255, 255, .09);
+}
+
+.wdx-final-shell h2 span {
+    display: block;
 }
 
 @media (min-width: 768px) { .wdx-final-shell { padding: 65px 55px; } }
