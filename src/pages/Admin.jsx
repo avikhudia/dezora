@@ -466,8 +466,8 @@ function AdminDashboard({ admin, csrfToken, onLogout, onProfileUpdate }) {
               <form className="dz-admin-form" id="admin-certificate-form" onSubmit={handleSave}>
                 <div className="dz-admin-form-grid">
                  <label>Student Reg. ID No.<input required maxLength={80} value={form.student_id} onChange={(event) => setForm({ ...form, student_id: event.target.value })} onBlur={() => setForm((current) => ({ ...current, student_id: formatReference(current.student_id, "DT") }))} placeholder="DT2026127" /></label>
-<label>Certificate No.<input required maxLength={80} value={form.certificate_id} onChange={(event) => setForm({ ...form, certificate_id: event.target.value })} onBlur={() => setForm((current) => ({ ...current, certificate_id: formatReference(current.certificate_id, "DTB") }))} placeholder="DTB1027" /></label>
                   <label>Student name<input required maxLength={160} value={form.student_name} onChange={(event) => setForm({ ...form, student_name: event.target.value })} /></label>
+<label>Certificate No.<input required maxLength={80} value={form.certificate_id} onChange={(event) => setForm({ ...form, certificate_id: event.target.value })} onBlur={() => setForm((current) => ({ ...current, certificate_id: formatReference(current.certificate_id, "DTB") }))} placeholder="DTB1027" /></label>
                   <div className="dz-admin-photo-field dz-admin-form-full">
                     <label htmlFor="student-photo">Student photo <span>Optional · JPG, PNG or WebP · up to 4 MB</span></label>
                     <div className="dz-admin-photo-control">
