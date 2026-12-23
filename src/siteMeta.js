@@ -52,7 +52,7 @@ const pages = {
       "Call or visit Dezora Technologies in Abohar for website quotes, SEO and marketing help, or course admission. Share your requirement and get a quick reply.",
   },
   "/verify": {
-    title: "Student Certificate Verification | Dezora Technologies",
+    title: "Student Verification | Dezora Technologies",
     description:
       "Verify a Dezora Technologies student registration ID or certificate number against the official training records.",
     robots: "noindex, follow",

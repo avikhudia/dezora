@@ -149,7 +149,7 @@ function Verify() {
         <div className="verify-hero-grid" aria-hidden="true" />
         <div className="verify-card">
           <span className="verify-kicker"><i className="bi bi-shield-fill-check" /> Official Dezora Verification System</span>
-          <h1>Student &amp; Certificate Verification</h1>
+          <h1>Student Verification</h1>
           <p>Enter your Student ID or Certificate Number to instantly verify student enrollment, training credentials, and course completion.</p>
           <form className="verify-form" onSubmit={handleSubmit}>
             <label className="visually-hidden" htmlFor="certificate-id">Student ID or certificate number</label>

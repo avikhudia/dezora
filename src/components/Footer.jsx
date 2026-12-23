@@ -145,7 +145,7 @@ const Footer = () => {
               </li>
               <li>
                 <Link to="/verify" className="dz-verify-link">
-                  <FaShieldAlt className="dz-shield-icon" /> Verify Student
+                  <FaShieldAlt className="dz-shield-icon" /> Student Verification
                 </Link>
               </li>
               <li>
