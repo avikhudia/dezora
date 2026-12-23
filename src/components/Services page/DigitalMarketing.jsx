@@ -417,7 +417,7 @@ function DigitalMarketing() {
             </div>
 
             <div className="wdx-tool">
-              <i className="bi bi-hubspot"></i>
+              <i className="bi bi-kanban"></i>
               <strong>HubSpot CRM</strong>
               <span>Lead Pipeline Tracking</span>
             </div>

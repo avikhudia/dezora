@@ -1,0 +1,20 @@
+/* FontAwesome solid subset: only icons used in CoursesHub (generated with fontTools).
+   Loaded with the courses chunk only, not on the homepage. */
+@font-face{font-family:"Font Awesome 7 Free";font-style:normal;font-weight:900;font-display:swap;src:url(data:font/woff2;base64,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) format("woff2")}
+.fas{-moz-osx-font-smoothing:grayscale;-webkit-font-smoothing:antialiased;display:var(--fa-display,inline-block);font-style:normal;font-variant:normal;line-height:1;text-rendering:auto;font-family:"Font Awesome 7 Free";font-weight:900}
+.fas::before{content:var(--fa)}
+.fa-arrow-right{--fa:"\f061"}
+.fa-bezier-curve{--fa:"\f55b"}
+.fa-briefcase{--fa:"\f0b1"}
+.fa-bullhorn{--fa:"\f0a1"}
+.fa-certificate{--fa:"\f0a3"}
+.fa-chalkboard-teacher{--fa:"\f51c"}
+.fa-chevron-right{--fa:"\f054"}
+.fa-desktop{--fa:"\f390"}
+.fa-film{--fa:"\f008"}
+.fa-keyboard{--fa:"\f11c"}
+.fa-laptop-code{--fa:"\f5fc"}
+.fa-microchip{--fa:"\f2db"}
+.fa-mobile-alt{--fa:"\f3cd"}
+.fa-pencil-ruler{--fa:"\f5ae"}
+.fa-phone{--fa:"\f095"}

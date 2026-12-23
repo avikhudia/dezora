@@ -2,6 +2,7 @@ import React from "react";
 import { Link } from "react-router-dom";
 import EnquiryForm from "../EnquiryForm";
 import { coursesHubFaqs } from "../../pageFaqs";
+import "../../icons/fontawesome-subset.css";
 import "./CoursesHub.css";
 
 function CoursesHub() {

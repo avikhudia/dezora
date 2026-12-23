@@ -330,7 +330,7 @@ const Testimonial = () => {
                     <div className="dztest-user">
                       <div className="dztest-avatar">
                         {item.photo ? (
-                          <img src={item.photo} alt={item.name} loading="lazy" decoding="async" />
+                          <img src={item.photo} alt={item.name} width="52" height="52" loading="lazy" decoding="async" />
                         ) : (
                           item.avatar ||
                           item.name

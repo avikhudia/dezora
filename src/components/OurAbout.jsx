@@ -2,7 +2,6 @@ import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import { aboutFaqs } from "../pageFaqs";
 import "./OurAbout.css";
-import "bootstrap-icons/font/bootstrap-icons.css";
 
 const OurAbout = () => {
   const [activeIndex, setActiveIndex] = useState(0);
