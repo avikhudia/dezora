@@ -26,6 +26,16 @@ a:hover {
   color: inherit;
 }
 
+/* Buttons keep their own text colour on hover (a:hover above would
+   otherwise inherit the dark page text onto dark button backgrounds). */
+a.portfolio-more-btn:hover,
+a.dz-indtech-btn:hover {
+  color: #ffffff;
+}
+a.dz-indtech-btn.dz-indtech-btn-light:hover {
+  color: #0b0d10;
+}
+
 .btn-primary,
 .btn-outline-primary,
 .btn-info,

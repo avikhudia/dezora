@@ -138,7 +138,7 @@ const AboutHero = () => {
 
         .we-creative-badge {
           position: absolute;
-          top: 49%;
+          top: 57%;
           left: 50%;
           transform: translate(-50%, -50%);
           width: 175px;
@@ -148,7 +148,7 @@ const AboutHero = () => {
           display: flex;
           align-items: center;
           justify-content: center;
-          background: #0b0d10;
+          background: linear-gradient(135deg, #ff5a00, #d90429);
           border: 4px solid #ffffff;
           box-shadow:
             0 16px 45px rgba(0, 0, 0, 0.20),
@@ -360,7 +360,7 @@ const AboutHero = () => {
           }
 
           .we-creative-badge {
-            top: 48%;
+            top: 56%;
             left: 50%;
             width: 150px;
             height: 150px;
@@ -468,7 +468,7 @@ const AboutHero = () => {
           }
 
           .we-creative-badge {
-            top: 48%;
+            top: 56%;
             left: 59%;
             width: 124px;
             height: 124px;
@@ -545,7 +545,7 @@ const AboutHero = () => {
           }
 
           .we-creative-badge {
-            top: 47.5%;
+            top: 55.5%;
             left: 59%;
             width: 110px;
             height: 110px;
@@ -713,7 +713,7 @@ const AboutHero = () => {
                       textLength="214"
                       lengthAdjust="spacing"
                     >
-                      • DEZORA TECHNOLOGIES • DEZORA TECHNOLOGIES 
+                      • DEZORA TECHNOLOGIES • WEBSITES • MARKETING 
                     </textPath>
                   </text>
                 </g>

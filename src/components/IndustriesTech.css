@@ -32,40 +32,10 @@
   line-height: 1.8;
 }
 
-.dz-indtech-chips,
-.dz-indtech-tech {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 10px;
-  margin: 0 0 16px;
-  padding: 0;
-  list-style: none;
-}
-
-.dz-indtech-chips li {
-  padding: 10px 18px;
-  border-radius: 999px;
-  background: #0b0d10;
-  color: #ffffff;
-  font-weight: 600;
-  font-size: 0.95rem;
-}
-
-.dz-indtech-tech li {
-  padding: 8px 16px;
-  border-radius: 999px;
-  border: 1px solid rgba(11, 13, 16, 0.14);
-  color: #242a2f;
-  font-weight: 600;
-  font-size: 0.9rem;
-}
-
 .dz-indtech-process {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 18px;
-  margin-top: 40px;
 }
 
 .dz-indtech-step {
@@ -115,6 +85,7 @@
 
 .dz-indtech-btn:hover {
   background: #1d2329;
+  color: #ffffff;
   transform: translateY(-2px);
 }
 
@@ -126,6 +97,7 @@
 
 .dz-indtech-btn-light:hover {
   background: #f0f2f2;
+  color: #0b0d10;
 }
 
 @media (max-width: 991px) {

@@ -2,32 +2,6 @@ import React from "react";
 import { Link } from "react-router-dom";
 import "./IndustriesTech.css";
 
-const industries = [
-  "Restaurants & Cafes",
-  "Clinics & Healthcare",
-  "Education & Coaching",
-  "Real Estate",
-  "E-commerce & Retail",
-  "Travel & Immigration",
-  "Insurance & Finance",
-  "Salons & Local Services",
-];
-
-const technologies = [
-  "React",
-  "JavaScript",
-  "Node.js",
-  "WordPress",
-  "Shopify",
-  "Flutter",
-  "Figma",
-  "Google Ads",
-  "Meta Ads",
-  "SEO",
-  "Google Analytics",
-  "WhatsApp Business",
-];
-
 const process = [
   {
     step: "01",
@@ -53,29 +27,16 @@ const process = [
 
 export default function IndustriesTech() {
   return (
-    <section className="dz-indtech" aria-labelledby="dz-indtech-title">
+    <section className="dz-indtech" aria-labelledby="dz-process-title">
       <div className="container">
         <div className="dz-indtech-head">
-          <p className="dz-indtech-kicker">Industries & Technology</p>
-          <h2 id="dz-indtech-title">Built for your industry, with tools that last</h2>
+          <p className="dz-indtech-kicker">How We Work</p>
+          <h2 id="dz-process-title">A clear process, from first call to launch</h2>
           <p>
-            From a local clinic in Punjab to a growing business in the USA, UK,
-            Canada or Australia, we build fast, mobile-first websites and
-            marketing systems around how your customers actually buy.
+            No surprises: you know the scope, price and timeline in writing
+            before work starts, and you see a live preview as it is built.
           </p>
         </div>
-
-        <ul className="dz-indtech-chips" aria-label="Industries we serve">
-          {industries.map((item) => (
-            <li key={item}>{item}</li>
-          ))}
-        </ul>
-
-        <ul className="dz-indtech-tech" aria-label="Technologies we work with">
-          {technologies.map((item) => (
-            <li key={item}>{item}</li>
-          ))}
-        </ul>
 
         <div className="dz-indtech-process">
           {process.map((item) => (
