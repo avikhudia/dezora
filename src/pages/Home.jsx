@@ -9,6 +9,7 @@ import Expertise from "../components/Expertise";
 import LogoSlider from "../components/LogoSlider";
 import HowIt from "../components/HowIt";
 import Testimonial from "../components/Testimonial";
+import ProjectsGrid from "../components/ProjectsGrid";
 import FandQ from "../components/Fandq";
 import {
   BUSINESS_ADDRESS_DISPLAY,
@@ -33,10 +34,15 @@ function Home() {
               <li>Local team in Abohar, easy to meet and easy to reach</li>
               <li>Clear pricing and regular progress updates</li>
               <li>Real projects, not just theory</li>
-              <li>250+ projects delivered, with practical training for students in Abohar</li>
+              <li>Practical project-based training for students in Abohar</li>
+              <li>Remote delivery for clients in the USA, UK, Canada, Australia and beyond</li>
             </ul>
             <p>
-              <Link to="/courses" className="dz-home-text-link">View all courses</Link>
+              <Link to="/courses" className="dz-home-text-link">View all courses in Abohar</Link>
+              {" · "}
+              <Link to="/international" className="dz-home-text-link">Web development for international clients</Link>
+              {" · "}
+              <Link to="/blog" className="dz-home-text-link">Read website and SEO guides</Link>
             </p>
           </div>
         </div>
@@ -44,6 +50,7 @@ function Home() {
       <Counter />
       <HowIt />
       <Before />
+      <ProjectsGrid />
       <Course />
       <Expertise />
       <FandQ />

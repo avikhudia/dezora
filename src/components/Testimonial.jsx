@@ -1,61 +1,12 @@
-import React, { useEffect, useRef, useState } from 'react';
+import React, { useEffect, useRef, useState, useSyncExternalStore } from 'react';
+
+const subscribeNoop = () => () => {};
+const getClientMounted = () => true;
+const getServerMounted = () => false;
 import { Link } from 'react-router-dom';
 import "./Testimonial.css";
+import { testimonialsData } from "../data/testimonials";
 
-const testimonialsData = [
-  {
-    id: 1,
-    code: "01",
-    avatar: "RK",
-    name: "Rahul Kumar",
-    role: "Business Owner",
-    rating: "5.0",
-    quote:
-      "Dezora Technologies helped us turn a basic digital presence into something professional, structured and genuinely useful for our business.",
-    category: "DIGITAL MARKETING",
-    link: "/services/digital-marketing",
-    featured: false,
-  },
-  {
-    id: 2,
-    code: "02",
-    avatar: "AS",
-    name: "Aman Sharma",
-    role: "Startup Founder",
-    rating: "5.0",
-    quote:
-      "The team understood our idea quickly and delivered a modern website that feels premium, performs smoothly and represents our brand well.",
-    category: "WEB DEVELOPMENT",
-    link: "/services/web-development",
-    featured: true,
-  },
-  {
-    id: 3,
-    code: "03",
-    avatar: "NP",
-    name: "Neha Patel",
-    role: "Marketing Professional",
-    rating: "4.9",
-    quote:
-      "What stood out was the clarity. Every step was explained properly, communication stayed smooth and the final execution felt thoughtfully done.",
-    category: "IT SERVICES",
-    link: "/services/software",
-    featured: false,
-  },
-  {
-    id: 4,
-    code: "04",
-    avatar: "VS",
-    name: "Vishal Singh",
-    role: "Dezora Technologies Learner",
-    rating: "5.0",
-    quote:
-      "The training is practical and easy to follow. I worked with real tools and projects instead of only learning theory from slides.",
-    category: "TECH EDUCATION",
-    link: "/courses",
-    featured: false,
-  },
-];
 
 const Testimonial = () => {
   const trackRef = useRef(null);
@@ -75,13 +26,12 @@ const Testimonial = () => {
   const startPosRef = useRef(0);
   const hasMovedRef = useRef(false);
   const [isDragging, setIsDragging] = useState(false);
+  const mounted = useSyncExternalStore(subscribeNoop, getClientMounted, getServerMounted);
 
-  // 3 sets for infinite continuous looping
-  const loopItems = [
-    ...testimonialsData,
-    ...testimonialsData,
-    ...testimonialsData,
-  ];
+  // Prerender only one set for crawlers; add loop copies after mount for the slider.
+  const loopItems = mounted
+    ? [...testimonialsData, ...testimonialsData, ...testimonialsData]
+    : testimonialsData;
 
   const updateUI = () => {
     const setWidth = singleSetWidthRef.current;
@@ -90,8 +40,8 @@ const Testimonial = () => {
       const ratio = rawPos / setWidth; // 0 to 1
 
       if (countRef.current) {
-        const storyNum = Math.min(4, Math.floor(ratio * 4) + 1);
-        countRef.current.textContent = `0${storyNum} — 04`;
+        const storyNum = Math.min(testimonialsData.length, Math.floor(ratio * testimonialsData.length) + 1);
+        countRef.current.textContent = `${String(storyNum).padStart(2, "0")} — ${String(testimonialsData.length).padStart(2, "0")}`;
       }
 
       if (progressLineRef.current) {
@@ -102,8 +52,9 @@ const Testimonial = () => {
   };
 
   useEffect(() => {
+    if (!mounted) return undefined;
     const track = trackRef.current;
-    if (!track) return;
+    if (!track) return undefined;
 
     const updateMeasurements = () => {
       singleSetWidthRef.current = track.scrollWidth / 3;
@@ -182,7 +133,8 @@ const Testimonial = () => {
       window.removeEventListener("mouseup", handleWindowMouseUp);
       cancelAnimationFrame(animationRef.current);
     };
-  }, []);
+    // updateUI reads refs only and is safe to omit from dependencies.
+  }, [mounted]);
 
   // Mouse drag handlers
   const handleMouseDown = (e) => {
@@ -341,7 +293,7 @@ const Testimonial = () => {
             </div>
 
             <div className="dztest-stage-count" ref={countRef}>
-              01 — 04
+              {`01 — ${String(testimonialsData.length).padStart(2, "0")}`}
             </div>
           </div>
 
@@ -365,6 +317,7 @@ const Testimonial = () => {
                   }`}
                   key={`${item.id}-${index}`}
                   onClick={handleCardClick}
+                  aria-hidden={index >= testimonialsData.length}
                 >
                   {item.featured && (
                     <div className="dztest-featured-tag">
@@ -375,7 +328,18 @@ const Testimonial = () => {
 
                   <div className="dztest-card-head">
                     <div className="dztest-user">
-                      <div className="dztest-avatar">{item.avatar}</div>
+                      <div className="dztest-avatar">
+                        {item.photo ? (
+                          <img src={item.photo} alt={item.name} loading="lazy" decoding="async" />
+                        ) : (
+                          item.avatar ||
+                          item.name
+                            .split(" ")
+                            .map((part) => part[0])
+                            .slice(0, 2)
+                            .join("")
+                        )}
+                      </div>
 
                       <div>
                         <strong>{item.name}</strong>
@@ -405,6 +369,7 @@ const Testimonial = () => {
                     className="dztest-card-footer"
                     onClick={handleCardClick}
                     style={{ textDecoration: "none" }}
+                    tabIndex={index >= testimonialsData.length ? -1 : undefined}
                   >
                     <span>{item.category}</span>
                     <i className="bi bi-arrow-up-right"></i>
@@ -448,10 +413,10 @@ const Testimonial = () => {
         ================================================== */}
         <div className="dztest-trust-bar">
           <div className="dztest-trust-item">
-            <strong>4.9</strong>
+            <strong>4</strong>
             <div>
-              <small>AVERAGE EXPERIENCE</small>
-              <span>Across client feedback</span>
+              <small>CLIENT & LEARNER STORIES</small>
+              <span>Shared with permission</span>
             </div>
           </div>
 

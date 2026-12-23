@@ -8,6 +8,7 @@ import OurSolution from "../components/About Us/OurSolution";
 // import Performence from "../components/About Us/Performence";
 
 import LogoSlider from "../components/LogoSlider";
+import TeamSlider from "../components/TeamSlider";
 
 
 function About() {
@@ -16,6 +17,7 @@ function About() {
       <AboutHero />
       <OurAbout />
       <Co />
+      <TeamSlider />
       <LogoSlider />
        <OurSolution />
       {/* <Performence /> */}

@@ -1,49 +1,11 @@
 import React from "react";
-import { Link, useNavigate } from "react-router-dom";
+import { Link } from "react-router-dom";
 import "./Hero.css";
 import { FaArrowUpRightFromSquare } from "react-icons/fa6";
 
-import img1 from "../assets/stemoid.webp";
-import img2 from "../assets/zavora.webp";
-import img3 from "../assets/smartmove.webp";
-import img4 from "../assets/asess.webp";
+import { projects } from "../data/projects";
 
 const Hero = () => {
-  const navigate = useNavigate();
-  const projects = [
-    {
-      id: 1,
-      image: img1,
-      category: "Restaurant Website",
-      title: "Stemoid",
-      description: "Complete UI/UX Design, Branding & Development.",
-      link: "/services/web-development",
-    },
-    {
-      id: 2,
-      image: img2,
-      category: "Insurance",
-      title: "Zavora",
-      description: "Enterprise Web Experience.",
-      link: "/services/web-development",
-    },
-    {
-      id: 3,
-      image: img3,
-      category: "Mobile App",
-      title: "Winker",
-      description: "Modern Product Design.",
-      link: "/services/app-development",
-    },
-    {
-      id: 4,
-      image: img4,
-      category: "Travel",
-      title: "Smart Move Overseas",
-      description: "Travel Community Platform.",
-      link: "/services/web-development",
-    },
-  ];
 
   return (
     <>
@@ -52,17 +14,18 @@ const Hero = () => {
 
         <div className="container">
           <div className="hero-content">
-            <span className="hero-tag">Abohar, Punjab</span>
+            <span className="hero-tag">Based in Abohar, Punjab · Working worldwide</span>
 
             <h1 className="hero-title">
-              Website Development, SEO & Digital Marketing Company in Abohar
+              Websites, Software & Marketing for Businesses Worldwide
             </h1>
 
             <p className="hero-desc">
-              Dezora Technologies helps businesses in Abohar and across Punjab grow online with fast
-              websites, SEO, Google Ads and custom software. We also run a tech training institute
-              where students learn web development, digital marketing, graphic design and more
-              through practical, project-based courses.
+              Dezora Technologies helps businesses in Abohar, across India and around the world
+              grow online with fast websites, SEO, Google Ads and custom software. Clear pricing,
+              written scope and direct communication with the team doing the work. We also run a
+              tech training institute where students learn web development, digital marketing,
+              graphic design and more through practical, project-based courses.
             </p>
 
             <div className="hero-btn-box">
@@ -128,12 +91,6 @@ const Hero = () => {
               <div
                 className="project-card"
                 key={project.id}
-                role="link"
-                tabIndex={0}
-                onClick={() => navigate(project.link)}
-                onKeyDown={(event) => {
-                  if (event.key === "Enter") navigate(project.link);
-                }}
               >
                 <img
                   src={project.image}
