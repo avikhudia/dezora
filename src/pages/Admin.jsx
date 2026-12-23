@@ -465,9 +465,9 @@ function AdminDashboard({ admin, csrfToken, onLogout, onProfileUpdate }) {
               <div className="dz-admin-panel-heading"><div><h2 id="form-heading">{editingId ? "Edit Certificate" : "Add Student Certificate"}</h2><p>Enter the student's certificate details</p></div>{editingId && <button className="dz-admin-cancel" type="button" onClick={resetForm}>Cancel edit</button>}</div>
               <form className="dz-admin-form" id="admin-certificate-form" onSubmit={handleSave}>
                 <div className="dz-admin-form-grid">
+<label>Certificate No.<input required maxLength={80} value={form.certificate_id} onChange={(event) => setForm({ ...form, certificate_id: event.target.value })} onBlur={() => setForm((current) => ({ ...current, certificate_id: formatReference(current.certificate_id, "DTB") }))} placeholder="DTB1027" /></label>
                  <label>Student Reg. ID No.<input required maxLength={80} value={form.student_id} onChange={(event) => setForm({ ...form, student_id: event.target.value })} onBlur={() => setForm((current) => ({ ...current, student_id: formatReference(current.student_id, "DT") }))} placeholder="DT2026127" /></label>
                   <label>Student name<input required maxLength={160} value={form.student_name} onChange={(event) => setForm({ ...form, student_name: event.target.value })} /></label>
-<label>Certificate No.<input required maxLength={80} value={form.certificate_id} onChange={(event) => setForm({ ...form, certificate_id: event.target.value })} onBlur={() => setForm((current) => ({ ...current, certificate_id: formatReference(current.certificate_id, "DTB") }))} placeholder="DTB1027" /></label>
                   <div className="dz-admin-photo-field dz-admin-form-full">
                     <label htmlFor="student-photo">Student photo <span>Optional · JPG, PNG or WebP · up to 4 MB</span></label>
                     <div className="dz-admin-photo-control">
