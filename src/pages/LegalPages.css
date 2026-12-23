@@ -1,0 +1,448 @@
+/* ==========================================================
+   DEZORA TECHNOLOGIES — LEGAL & POLICY PAGES (THEME STYLES)
+========================================================== */
+
+.dz-legal-page {
+  --dzl-bg: #f5f6f3;
+  --dzl-white: #ffffff;
+  --dzl-dark: #0b0d10;
+  --dzl-text: #171a1d;
+  --dzl-muted: #667075;
+  --dzl-soft: #8b9398;
+  --dzl-accent: #0b0d10;
+  --dzl-line: rgba(15, 18, 22, 0.08);
+
+  min-height: 100vh;
+  background: var(--dzl-bg);
+  color: var(--dzl-text);
+  position: relative;
+  overflow: hidden;
+  animation: dzLegalFadeIn 0.45s ease-in-out;
+}
+
+@keyframes dzLegalFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Background Grids & Glows */
+.dz-legal-bg-grid {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(15, 18, 22, 0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(15, 18, 22, 0.035) 1px, transparent 1px);
+  background-size: 48px 48px;
+  mask-image: linear-gradient(to bottom, #000 60%, transparent 100%);
+  z-index: 0;
+}
+
+.dz-legal-glow {
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  border-radius: 50%;
+  filter: blur(100px);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.dz-legal-glow-1 {
+  top: -100px;
+  right: -50px;
+  background: radial-gradient(circle, rgba(11, 13, 16, 0.08), transparent 70%);
+}
+
+.dz-legal-glow-2 {
+  top: 35%;
+  left: -150px;
+  background: radial-gradient(circle, rgba(16, 185, 129, 0.06), transparent 70%);
+}
+
+/* Hero Section */
+.dz-legal-hero {
+  position: relative;
+  z-index: 1;
+  padding: 120px 0 50px;
+  background: linear-gradient(180deg, #ffffff 0%, rgba(245, 246, 243, 0.7) 100%);
+  border-bottom: 1px solid var(--dzl-line);
+  text-align: center;
+}
+
+.dz-legal-container {
+  width: min(1020px, calc(100% - 32px));
+  margin: 0 auto;
+}
+
+.dz-legal-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  background: #ffffff;
+  border: 1px solid var(--dzl-line);
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.2px;
+  color: var(--dzl-muted);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+  margin-bottom: 16px;
+  max-width: 100%;
+}
+
+.dz-legal-kicker-dot {
+  width: 8px;
+  height: 8px;
+  background: #0b0d10;
+  border-radius: 50%;
+  box-shadow: 0 0 10px rgba(11, 13, 16, 0.28);
+  flex-shrink: 0;
+}
+
+.dz-legal-hero h1 {
+  font-size: clamp(1.85rem, 3vw, 2.75rem);
+  font-weight: 800;
+  color: var(--dzl-dark);
+  letter-spacing: -1.2px;
+  line-height: 1.15;
+  margin: 0 0 16px;
+  word-break: break-word;
+}
+
+.dz-legal-hero h1 span {
+  color: #0b0d10;
+}
+
+.dz-legal-subtitle {
+  max-width: 680px;
+  margin: 0 auto 20px;
+  font-size: 16px;
+  line-height: 1.7;
+  color: var(--dzl-muted);
+  word-break: break-word;
+}
+
+.dz-legal-meta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+  font-size: 13px;
+  color: #717d84;
+  max-width: 100%;
+}
+
+.dz-legal-meta-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Horizontal Highlights Bar (Right Under Hero) */
+.dz-legal-highlights-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.dz-legal-highlight-pill {
+  background: #ffffff;
+  border: 1px solid var(--dzl-line);
+  border-radius: 16px;
+  padding: 16px 18px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.02);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.dz-legal-highlight-pill:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.06);
+  border-color: rgba(11, 13, 16, 0.3);
+}
+
+.dz-legal-highlight-pill-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: #f5f6f3;
+  color: #0b0d10;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.dz-legal-highlight-pill-text strong {
+  display: block;
+  font-size: 14px;
+  font-weight: 750;
+  color: var(--dzl-dark);
+  line-height: 1.25;
+}
+
+.dz-legal-highlight-pill-text span {
+  display: block;
+  font-size: 12px;
+  color: #5c656a;
+  margin-top: 3px;
+}
+
+/* Main Content Body (Clean Full-Width Centered) */
+.dz-legal-body {
+  position: relative;
+  z-index: 1;
+  padding: 40px 0 90px;
+}
+
+.dz-legal-content {
+  width: 100%;
+}
+
+.dz-legal-card {
+  background: #ffffff;
+  border: 1px solid var(--dzl-line);
+  border-radius: 20px;
+  padding: 34px 38px;
+  margin-bottom: 24px;
+  box-shadow: 0 3px 16px rgba(0, 0, 0, 0.025);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.dz-legal-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.05);
+}
+
+.dz-legal-card-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 18px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid var(--dzl-line);
+}
+
+.dz-legal-num {
+  width: 38px;
+  height: 38px;
+  border-radius: 12px;
+  background: #f5f6f3;
+  color: #0b0d10;
+  font-weight: 800;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.dz-legal-card-header h2 {
+  font-size: 22px;
+  font-weight: 750;
+  color: var(--dzl-dark);
+  margin: 0;
+  letter-spacing: -0.4px;
+}
+
+.dz-legal-card p {
+  color: #3f474c;
+  font-size: 15.5px;
+  line-height: 1.8;
+  margin-bottom: 14px;
+}
+
+.dz-legal-card p:last-child {
+  margin-bottom: 0;
+}
+
+.dz-legal-list {
+  list-style: none;
+  padding: 0;
+  margin: 14px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.dz-legal-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 15px;
+  color: #3f474c;
+  line-height: 1.65;
+}
+
+.dz-legal-list li i {
+  color: #0b0d10;
+  margin-top: 3px;
+  font-size: 15px;
+  flex-shrink: 0;
+}
+
+/* Full-Width Bottom Contact Banner */
+.dz-legal-bottom-banner {
+  background: linear-gradient(145deg, #0b0d10, #1c2128);
+  border-radius: 24px;
+  padding: 40px 44px;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.16);
+  margin-top: 36px;
+}
+
+.dz-legal-bottom-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11.5px;
+  font-weight: 750;
+  letter-spacing: 1.2px;
+  color: #c5ccd1;
+  margin-bottom: 8px;
+}
+
+.dz-legal-bottom-banner-text h3 {
+  font-size: 26px;
+  font-weight: 800;
+  color: #ffffff;
+  margin: 0 0 10px;
+}
+
+.dz-legal-bottom-banner-text p {
+  font-size: 15px;
+  color: #c5ccd1;
+  margin: 0;
+  max-width: 520px;
+  line-height: 1.6;
+}
+
+.dz-legal-bottom-banner-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-shrink: 0;
+}
+
+.dz-legal-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 13px 22px;
+  border-radius: 999px;
+  font-weight: 750;
+  font-size: 14px;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  cursor: pointer;
+  border: none;
+  white-space: nowrap;
+}
+
+.dz-legal-btn-primary {
+  background: #ffffff;
+  color: #0b0d10;
+}
+
+.dz-legal-btn-primary:hover {
+  background: #f5f6f3;
+  transform: translateY(-2px);
+  color: #0b0d10;
+}
+
+.dz-legal-btn-outline {
+  background: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.dz-legal-btn-outline:hover {
+  background: rgba(255, 255, 255, 0.15);
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* Responsive */
+@media (max-width: 991px) {
+  .dz-legal-highlights-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .dz-legal-bottom-banner {
+    flex-direction: column;
+    text-align: center;
+    padding: 32px 24px;
+  }
+
+  .dz-legal-bottom-banner-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .dz-legal-btn {
+    width: 100%;
+  }
+
+  .dz-legal-hero {
+    padding: 100px 0 40px;
+  }
+
+  .dz-legal-card {
+    padding: 26px 22px;
+  }
+}
+
+@media (max-width: 575px) {
+  .dz-legal-container {
+    width: min(100% - 24px, 1020px);
+  }
+
+  .dz-legal-highlights-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .dz-legal-hero h1 {
+    font-size: 28px;
+  }
+
+  .dz-legal-card {
+    padding: 20px 14px;
+    border-radius: 16px;
+    word-break: break-word;
+    overflow-wrap: break-word;
+  }
+
+  .dz-legal-card-header h2 {
+    font-size: 18px;
+  }
+
+  .dz-legal-bottom-banner {
+    padding: 28px 18px;
+    border-radius: 18px;
+  }
+
+  .dz-legal-btn {
+    white-space: normal;
+    text-align: center;
+    padding: 12px 16px;
+  }
+}

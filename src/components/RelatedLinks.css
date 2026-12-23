@@ -1,0 +1,39 @@
+.dz-related {
+  padding: 56px 0;
+  background: #f5f6f3;
+  border-top: 1px solid rgba(15, 18, 22, 0.08);
+}
+
+.dz-related h2 {
+  font-size: 28px;
+  margin-bottom: 8px;
+  color: #0b0d10;
+}
+
+.dz-related p {
+  color: #3f474c;
+  margin-bottom: 20px;
+}
+
+.dz-related-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.dz-related-links a {
+  display: inline-flex;
+  align-items: center;
+  padding: 10px 16px;
+  border-radius: 999px;
+  background: #0b0d10;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.dz-related-links a:hover {
+  background: #171a1d;
+  color: #fff;
+}

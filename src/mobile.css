@@ -1,0 +1,136 @@
+img,
+video,
+iframe,
+svg {
+  max-width: 100%;
+}
+
+.dz-notfound img,
+.wdx-component-wrapper img,
+.dz-course-page-wrapper img {
+  height: auto;
+}
+
+.app-layout,
+.app-main-content,
+.container,
+.dz-footer-container,
+.dezora-container {
+  max-width: 100%;
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+li {
+  overflow-wrap: anywhere;
+}
+
+@media (max-width: 430px) {
+  .dezora-header-shell {
+    padding: 8px 0;
+  }
+
+  .dezora-logo {
+    height: 34px;
+    max-width: 132px;
+  }
+
+  .hero-section {
+    padding: 78px 0 24px !important;
+  }
+
+  .hero-title {
+    font-size: clamp(1.7rem, 7.2vw, 2.15rem);
+    letter-spacing: -0.03em;
+  }
+
+  .hero-btn,
+  .hero-arrow,
+  .dz-btn-pill-arrow,
+  .dzsvc-main-cta,
+  .dzsvc-bottom-btn,
+  .dz-newsletter-btn {
+    max-width: 100%;
+  }
+
+  .dz-course-hero,
+  .dz-service-hero,
+  .wdx-hero,
+  .dzcontact-section,
+  .dzsvc-section,
+  .beforeSection,
+  .logo-section,
+  .case-studies,
+  .dzfaq-section,
+  .dztest-section {
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  .dz-course-title,
+  .dz-service-hero h1,
+  .wdx-hero h1,
+  .dzcontact-heading h1 {
+    font-size: clamp(1.7rem, 7vw, 2.2rem) !important;
+    letter-spacing: -0.02em !important;
+  }
+
+  .dz-course-hero {
+    padding: 92px 12px 48px;
+  }
+
+  .dz-newsletter-box {
+    flex-wrap: wrap;
+    border-radius: 16px;
+  }
+
+  .dz-newsletter-input {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .dz-newsletter-btn {
+    width: 100%;
+  }
+
+  .dzform-availability {
+    width: min(100%, 280px);
+    height: auto;
+    aspect-ratio: 1;
+  }
+
+  .dz-float-wa,
+  .dz-float-top {
+    right: 12px;
+  }
+
+  .beforeSection {
+    padding: 8px 12px;
+  }
+
+  .beforeSection__toggle {
+    top: 16px;
+    left: 16px;
+  }
+
+  .founders-visual {
+    height: 240px !important;
+    min-height: 240px !important;
+    margin-bottom: 36px !important;
+  }
+}
+
+@media (max-width: 360px) {
+  .hero-buttons {
+    gap: 8px;
+    padding-inline: 0;
+  }
+
+  .hero-btn {
+    font-size: 13px;
+    padding-inline: 10px;
+  }
+}

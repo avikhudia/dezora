@@ -1,0 +1,260 @@
+/* =========================================================
+   DEZORA FLOATING ACTIONS (Scroll to Top & WhatsApp with Animation)
+========================================================= */
+
+/* Base Button Properties */
+.dz-float-btn {
+  position: fixed;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  cursor: pointer;
+  border-radius: 50%;
+  border: none;
+  outline: none;
+  user-select: none;
+  -webkit-user-select: none;
+  -webkit-tap-highlight-color: transparent;
+  transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1),
+              box-shadow 0.28s ease,
+              background 0.25s ease,
+              border-color 0.25s ease;
+}
+
+/* =========================================================
+   1. WHATSAPP BUTTON (Upper Position)
+========================================================= */
+.dz-float-wa {
+  right: 22px;
+  bottom: 82px;
+  width: 50px;
+  height: 50px;
+  z-index: 99999;
+  background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+  color: #ffffff;
+  box-shadow: 0 8px 24px rgba(37, 211, 102, 0.42);
+  animation: dzWaPulse 2.6s ease-in-out infinite;
+}
+
+.dz-float-wa:hover {
+  transform: scale(1.08);
+  box-shadow: 0 12px 30px rgba(37, 211, 102, 0.62);
+  color: #ffffff;
+}
+
+.dz-float-wa:active {
+  transform: scale(0.95);
+}
+
+.dz-wa-icon {
+  font-size: 26px;
+  color: #ffffff;
+  position: relative;
+  z-index: 2;
+  transition: transform 0.25s ease;
+}
+
+.dz-float-wa:hover .dz-wa-icon {
+  transform: scale(1.08);
+}
+
+/* Contained Elegant Ripple Rings (Never overlaps other button) */
+.dz-wa-ripple-ring {
+  position: absolute;
+  inset: -2px;
+  border-radius: 50%;
+  border: 2px solid #25D366;
+  opacity: 0.75;
+  z-index: 1;
+  pointer-events: none;
+  animation: dzWaRipple 2.4s cubic-bezier(0.1, 0.25, 0.45, 1) infinite;
+}
+
+.dz-wa-ripple-ring.ring-2 {
+  animation-delay: 1.2s;
+}
+
+/* =========================================================
+   2. SCROLL TO TOP BUTTON ("top wala" - Directly Underneath)
+========================================================= */
+.dz-float-top {
+  right: 25px;
+  bottom: 22px;
+  width: 44px;
+  height: 44px;
+  z-index: 99998;
+  background: #0f1318;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 6px 20px rgba(11, 13, 16, 0.32);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(12px) scale(0.85);
+  pointer-events: none;
+  transition: opacity 0.3s ease,
+              visibility 0.3s ease,
+              transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1),
+              background 0.25s ease,
+              border-color 0.25s ease,
+              box-shadow 0.25s ease;
+}
+
+.dz-float-top.is-visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0) scale(1);
+  pointer-events: auto;
+}
+
+.dz-float-top:hover {
+  background: #1b212a;
+  border-color: rgba(255, 255, 255, 0.32);
+  color: #68df82;
+  transform: translateY(-3px) scale(1.06);
+  box-shadow: 0 10px 24px rgba(11, 13, 16, 0.45);
+}
+
+.dz-float-top:active {
+  transform: translateY(-1px) scale(0.96);
+}
+
+.dz-arrow-up-icon {
+  font-size: 15px;
+  transition: transform 0.25s ease;
+}
+
+.dz-float-top:hover .dz-arrow-up-icon {
+  transform: translateY(-2px);
+}
+
+/* =========================================================
+   TOOLTIPS (Desktop)
+========================================================= */
+.dz-float-tooltip {
+  position: absolute;
+  right: calc(100% + 12px);
+  top: 50%;
+  transform: translateY(-50%) translateX(6px);
+  background: rgba(15, 19, 24, 0.94);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  padding: 5px 11px;
+  border-radius: 8px;
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.2s ease, transform 0.2s ease, visibility 0.2s ease;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.dz-float-btn:hover .dz-float-tooltip {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(-50%) translateX(0);
+}
+
+/* =========================================================
+   KEYFRAME ANIMATIONS
+========================================================= */
+
+/* Subtle Breathing Pulse */
+@keyframes dzWaPulse {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 8px 24px rgba(37, 211, 102, 0.42);
+  }
+  50% {
+    transform: scale(1.04);
+    box-shadow: 0 11px 28px rgba(37, 211, 102, 0.58);
+  }
+}
+
+/* Contained Wave Animation */
+@keyframes dzWaRipple {
+  0% {
+    transform: scale(0.98);
+    opacity: 0.75;
+  }
+  70% {
+    opacity: 0.25;
+  }
+  100% {
+    transform: scale(1.24);
+    opacity: 0;
+  }
+}
+
+/* =========================================================
+   RESPONSIVE DESIGN (Mobile & Tablet)
+========================================================= */
+@media (max-width: 768px) {
+  .dz-float-wa {
+    right: 16px;
+    bottom: 74px;
+    width: 46px;
+    height: 46px;
+  }
+
+  .dz-wa-icon {
+    font-size: 24px;
+  }
+
+  .dz-float-top {
+    right: 19px;
+    bottom: 20px;
+    width: 40px;
+    height: 40px;
+  }
+
+  .dz-arrow-up-icon {
+    font-size: 14px;
+  }
+
+  .dz-float-tooltip {
+    display: none; /* Avoid screen clutter on mobile touch */
+  }
+}
+
+@media (max-width: 480px) {
+  .dz-float-wa {
+    right: 14px;
+    bottom: 68px;
+    width: 44px;
+    height: 44px;
+  }
+
+  .dz-wa-icon {
+    font-size: 22px;
+  }
+
+  .dz-float-top {
+    right: 17px;
+    bottom: 16px;
+    width: 38px;
+    height: 38px;
+  }
+
+  .dz-arrow-up-icon {
+    font-size: 13px;
+  }
+}
+
+body.dz-menu-open .dz-float-btn {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dz-float-wa,
+  .dz-wa-ripple-ring {
+    animation: none !important;
+  }
+}

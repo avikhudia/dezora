@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Clean background for high-contrast visibility in dark/light browser tabs -->
+  <rect width="200" height="200" rx="42" fill="#ffffff" stroke="#e4e7e4" stroke-width="4"/>
+  
+  <g transform="translate(14, 18) scale(0.85)">
+    <!-- Digital Particle Blocks Trailing to Top-Left -->
+    <rect x="18" y="22" width="14" height="14" rx="2" fill="#0b0e14"/>
+    <rect x="36" y="22" width="10" height="10" rx="2" fill="#0b0e14"/>
+    <rect x="22" y="40" width="12" height="12" rx="2" fill="#0b0e14"/>
+    <rect x="38" y="36" width="24" height="24" rx="3" fill="#0b0e14"/>
+    <rect x="38" y="64" width="11" height="11" rx="2" fill="#0b0e14"/>
+    <rect x="52" y="64" width="8" height="8" rx="1.5" fill="#0b0e14"/>
+    <rect x="66" y="44" width="14" height="14" rx="2" fill="#0b0e14"/>
+
+    <!-- Main Bold 'D' Outer Path matching Dezora Logo -->
+    <path d="M50 14 H110 C154 14 186 46 186 90 C186 134 154 166 110 166 H48 L76 124 H110 C130 124 146 109 146 90 C146 71 130 56 110 56 H50 Z" fill="#0b0e14"/>
+    
+    <!-- Stylized Angular Core inside D -->
+    <path d="M74 54 H134 L92 126 H70 L96 78 H74 Z" fill="#0b0e14"/>
+  </g>
+</svg>
