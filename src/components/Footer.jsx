@@ -124,6 +124,16 @@ const Footer = () => {
                 </Link>
               </li>
               <li>
+                <Link to="/international">
+                  <FaChevronRight className="dz-chevron" /> International Clients
+                </Link>
+              </li>
+              <li>
+                <Link to="/blog">
+                  <FaChevronRight className="dz-chevron" /> Blog & Guides
+                </Link>
+              </li>
+              <li>
                 <Link to="/#faq">
                   <FaChevronRight className="dz-chevron" /> FAQs
                 </Link>

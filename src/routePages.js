@@ -1,4 +1,4 @@
-import { lazy } from "react";
+import { createElement, lazy } from "react";
 
 export const loadAboutUs = () => import("./pages/AboutUs");
 export const loadContact = () => import("./pages/Contact");
@@ -26,33 +26,57 @@ export const loadBasicComputerCourse = () => import("./components/Course page/Ba
 export const loadTypingCourse = () => import("./components/Course page/TypingCourse");
 export const loadUIUXDesignCourse = () => import("./components/Course page/UIUXDesignCourse");
 export const loadAppDevelopmentCourse = () => import("./components/Course page/AppDevelopmentCourse");
+export const loadInternational = () => import("./pages/International");
+export const loadBlog = () => import("./pages/Blog");
 
-export const AboutUs = lazy(loadAboutUs);
-export const Contact = lazy(loadContact);
-export const Verify = lazy(loadVerify);
-export const PrivacyPolicy = lazy(loadPrivacyPolicy);
-export const TermsConditions = lazy(loadTermsConditions);
-export const Support = lazy(loadSupport);
-export const Admin = lazy(loadAdmin);
-export const NotFound = lazy(loadNotFound);
-export const WebDevelopment = lazy(loadWebDevelopment);
-export const WebDesign = lazy(loadWebDesign);
-export const UIUXDesigning = lazy(loadUIUXDesigning);
-export const DigitalMarketing = lazy(loadDigitalMarketing);
-export const GraphicDesigen = lazy(loadGraphicDesigen);
-export const VideoEditing = lazy(loadVideoEditing);
-export const AppDevelopment = lazy(loadAppDevelopment);
-export const SEOServices = lazy(loadSEOServices);
-export const Software = lazy(loadSoftware);
-export const CoursesHub = lazy(loadCoursesHub);
-export const WebDevelopmentCourse = lazy(loadWebDevelopmentCourse);
-export const DigitalMarketingCourse = lazy(loadDigitalMarketingCourse);
-export const VideoEditingCourse = lazy(loadVideoEditingCourse);
-export const GraphicDesignCourse = lazy(loadGraphicDesignCourse);
-export const BasicComputerCourse = lazy(loadBasicComputerCourse);
-export const TypingCourse = lazy(loadTypingCourse);
-export const UIUXDesignCourse = lazy(loadUIUXDesignCourse);
-export const AppDevelopmentCourse = lazy(loadAppDevelopmentCourse);
+// Components for the route the page was prerendered for are loaded before
+// hydration (see preloadRoute) and cached here, so the first client render
+// is synchronous and matches the prerendered HTML. Without this, React.lazy
+// suspends during hydration and the page renders twice.
+const preloaded = new Map();
+
+function makeRoute(loader, pick = "default") {
+  const LazyComponent = lazy(() =>
+    loader().then((mod) => ({ default: mod[pick] })),
+  );
+  function RouteComponent(props) {
+    const Cached = preloaded.get(`${loader.name}:${pick}`);
+    if (Cached) return createElement(Cached, props);
+    return createElement(LazyComponent, props);
+  }
+  return RouteComponent;
+}
+
+export const AboutUs = makeRoute(loadAboutUs);
+export const Contact = makeRoute(loadContact);
+export const Verify = makeRoute(loadVerify);
+export const PrivacyPolicy = makeRoute(loadPrivacyPolicy);
+export const TermsConditions = makeRoute(loadTermsConditions);
+export const Support = makeRoute(loadSupport);
+export const Admin = makeRoute(loadAdmin);
+export const NotFound = makeRoute(loadNotFound);
+export const WebDevelopment = makeRoute(loadWebDevelopment);
+export const WebDesign = makeRoute(loadWebDesign);
+export const UIUXDesigning = makeRoute(loadUIUXDesigning);
+export const DigitalMarketing = makeRoute(loadDigitalMarketing);
+export const GraphicDesigen = makeRoute(loadGraphicDesigen);
+export const VideoEditing = makeRoute(loadVideoEditing);
+export const AppDevelopment = makeRoute(loadAppDevelopment);
+export const SEOServices = makeRoute(loadSEOServices);
+export const Software = makeRoute(loadSoftware);
+export const CoursesHub = makeRoute(loadCoursesHub);
+export const WebDevelopmentCourse = makeRoute(loadWebDevelopmentCourse);
+export const DigitalMarketingCourse = makeRoute(loadDigitalMarketingCourse);
+export const VideoEditingCourse = makeRoute(loadVideoEditingCourse);
+export const GraphicDesignCourse = makeRoute(loadGraphicDesignCourse);
+export const BasicComputerCourse = makeRoute(loadBasicComputerCourse);
+export const TypingCourse = makeRoute(loadTypingCourse);
+export const UIUXDesignCourse = makeRoute(loadUIUXDesignCourse);
+export const AppDevelopmentCourse = makeRoute(loadAppDevelopmentCourse);
+export const InternationalHub = makeRoute(loadInternational, "InternationalHub");
+export const CountryPage = makeRoute(loadInternational, "CountryPage");
+export const BlogHub = makeRoute(loadBlog, "BlogHub");
+export const BlogPost = makeRoute(loadBlog, "BlogPost");
 
 const ROUTE_LOADERS = {
   "/about-us": loadAboutUs,
@@ -79,19 +103,36 @@ const ROUTE_LOADERS = {
   "/course/typing-course": loadTypingCourse,
   "/course/ui-ux": loadUIUXDesignCourse,
   "/course/app-development": loadAppDevelopmentCourse,
+  "/international": loadInternational,
+  "/international/usa": loadInternational,
+  "/international/uk": loadInternational,
+  "/international/canada": loadInternational,
+  "/international/australia": loadInternational,
+  "/blog": loadBlog,
+  "/blog/website-cost-usa-2027": loadBlog,
+  "/blog/hire-web-developer-from-india-safely": loadBlog,
+  "/blog/seo-timeline-small-business": loadBlog,
+  "/blog/website-cost-abohar": loadBlog,
 };
+
+async function preloadLoader(loader) {
+  const mod = await loader();
+  for (const pick of Object.keys(mod)) {
+    preloaded.set(`${loader.name}:${pick}`, mod[pick]);
+  }
+}
 
 export async function preloadRoute(pathname) {
   const path = String(pathname || "/").split("?")[0].replace(/\/+$/, "") || "/";
-  if (path === "/" ) return;
+  if (path === "/") return;
   if (path === "/admin" || path.startsWith("/admin/")) {
-    await loadAdmin();
+    await preloadLoader(loadAdmin);
     return;
   }
   const loader = ROUTE_LOADERS[path];
   if (loader) {
-    await loader();
+    await preloadLoader(loader);
     return;
   }
-  await loadNotFound();
+  await preloadLoader(loadNotFound);
 }

@@ -120,6 +120,16 @@ async function prerender() {
       "/course/typing-course": "src/components/Course page/TypingCourse.jsx",
       "/course/ui-ux": "src/components/Course page/UIUXDesignCourse.jsx",
       "/course/app-development": "src/components/Course page/AppDevelopmentCourse.jsx",
+      "/international": "src/pages/International.jsx",
+      "/international/usa": "src/pages/International.jsx",
+      "/international/uk": "src/pages/International.jsx",
+      "/international/canada": "src/pages/International.jsx",
+      "/international/australia": "src/pages/International.jsx",
+      "/blog": "src/pages/Blog.jsx",
+      "/blog/website-cost-usa-2027": "src/pages/Blog.jsx",
+      "/blog/hire-web-developer-from-india-safely": "src/pages/Blog.jsx",
+      "/blog/seo-timeline-small-business": "src/pages/Blog.jsx",
+      "/blog/website-cost-abohar": "src/pages/Blog.jsx",
     };
 
     function injectRouteCss(html, route) {

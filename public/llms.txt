@@ -1,6 +1,6 @@
 # Dezora Technologies
 
-Dezora Technologies is a web development, digital marketing, and computer training company based in Abohar, Punjab, India.
+Dezora Technologies is a web development, digital marketing, and computer training company based in Abohar, Punjab, India, working with clients worldwide.
 
 ## Contact
 
@@ -39,5 +39,11 @@ Dezora Technologies is a web development, digital marketing, and computer traini
 - Home: https://dezoratechnologies.com/
 - About: https://dezoratechnologies.com/about-us
 - Contact: https://dezoratechnologies.com/contact
+- International clients: https://dezoratechnologies.com/international
+- USA: https://dezoratechnologies.com/international/usa
+- UK: https://dezoratechnologies.com/international/uk
+- Canada: https://dezoratechnologies.com/international/canada
+- Australia: https://dezoratechnologies.com/international/australia
+- Blog and guides: https://dezoratechnologies.com/blog
 - Privacy policy: https://dezoratechnologies.com/privacy-policy
 - Terms and conditions: https://dezoratechnologies.com/terms-conditions

@@ -1,0 +1,244 @@
+.dz-global-page {
+  background: #ffffff;
+  color: #0b0d10;
+}
+
+.dz-global-hero {
+  padding: clamp(72px, 10vw, 128px) 0 clamp(56px, 8vw, 96px);
+  background:
+    radial-gradient(circle at 85% 15%, rgba(255, 255, 255, 0.16), transparent 34%),
+    linear-gradient(145deg, #0b0d10, #242a2f);
+  color: #ffffff;
+}
+
+.dz-global-kicker {
+  margin: 0 0 14px;
+  color: #c5ccd1;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.dz-global-hero h1 {
+  max-width: 920px;
+  margin: 0 0 20px;
+  font-size: clamp(2.35rem, 6vw, 4.8rem);
+  line-height: 1.02;
+  letter-spacing: -0.04em;
+}
+
+.dz-global-hero p {
+  max-width: 780px;
+  margin: 0;
+  color: #d5dbde;
+  font-size: clamp(1rem, 1.6vw, 1.18rem);
+  line-height: 1.8;
+}
+
+.dz-global-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.dz-global-btn,
+.dz-global-btn-secondary {
+  display: inline-flex;
+  min-height: 50px;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 22px;
+  border-radius: 999px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.dz-global-btn {
+  background: #ffffff;
+  color: #0b0d10 !important;
+}
+
+.dz-global-btn-secondary {
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  color: #ffffff !important;
+}
+
+.dz-global-section {
+  padding: clamp(56px, 8vw, 96px) 0;
+}
+
+.dz-global-section.alt {
+  background: #f5f6f3;
+}
+
+.dz-global-section h2 {
+  max-width: 820px;
+  margin: 0 0 16px;
+  font-size: clamp(1.8rem, 4vw, 3rem);
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+}
+
+.dz-global-lead {
+  max-width: 800px;
+  margin: 0 0 34px;
+  color: #3f474c;
+  line-height: 1.8;
+}
+
+.dz-global-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.dz-global-grid.three {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.dz-global-card {
+  display: flex;
+  min-height: 100%;
+  flex-direction: column;
+  padding: 26px 24px;
+  border: 1px solid rgba(11, 13, 16, 0.09);
+  border-radius: 24px;
+  background: #ffffff;
+  box-shadow: 0 16px 42px rgba(11, 13, 16, 0.06);
+}
+
+.dz-global-card h3 {
+  margin: 0 0 10px;
+  font-size: 1.25rem;
+}
+
+.dz-global-card p {
+  margin: 0 0 18px;
+  color: #3f474c;
+  line-height: 1.7;
+}
+
+.dz-global-card a {
+  margin-top: auto;
+  color: #0b0d10;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.dz-price {
+  margin: 4px 0 12px !important;
+  color: #0b0d10 !important;
+  font-size: clamp(1.7rem, 3vw, 2.35rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.dz-global-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px 28px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.dz-global-list li {
+  position: relative;
+  padding: 18px 18px 18px 46px;
+  border: 1px solid rgba(11, 13, 16, 0.08);
+  border-radius: 18px;
+  background: #ffffff;
+  color: #242a2f;
+  line-height: 1.65;
+}
+
+.dz-global-list li::before {
+  position: absolute;
+  top: 17px;
+  left: 18px;
+  content: "✓";
+  font-weight: 900;
+}
+
+.dz-blog-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 18px;
+  margin-bottom: 22px;
+  color: #4f585d;
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.dz-article {
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.dz-article h2 {
+  margin-top: 44px;
+  font-size: clamp(1.55rem, 3vw, 2.25rem);
+}
+
+.dz-article p,
+.dz-article li {
+  color: #242a2f;
+  font-size: 1.05rem;
+  line-height: 1.85;
+}
+
+.dz-article ul {
+  padding-left: 22px;
+}
+
+.dz-article li + li {
+  margin-top: 8px;
+}
+
+.dz-related-box {
+  margin-top: 52px;
+  padding: 28px;
+  border-radius: 24px;
+  background: #0b0d10;
+  color: #ffffff;
+}
+
+.dz-related-box h2 {
+  margin-top: 0;
+  color: #ffffff;
+}
+
+.dz-related-box ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.dz-related-box a {
+  color: #ffffff;
+  font-weight: 700;
+}
+
+@media (max-width: 991px) {
+  .dz-global-grid,
+  .dz-global-grid.three {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .dz-global-grid,
+  .dz-global-grid.three,
+  .dz-global-list {
+    grid-template-columns: 1fr;
+  }
+
+  .dz-global-actions a {
+    width: 100%;
+  }
+
+  .dz-global-card {
+    padding: 22px 20px;
+  }
+}

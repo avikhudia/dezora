@@ -30,6 +30,10 @@ import {
   TypingCourse,
   UIUXDesignCourse,
   AppDevelopmentCourse,
+  InternationalHub,
+  CountryPage,
+  BlogHub,
+  BlogPost,
 } from "./routePages";
 import { redirectDestination } from "./siteMeta";
 
@@ -144,6 +148,16 @@ function App() {
             <Route path="/course/typing-course" element={<FadeRouteShell><TypingCourse /></FadeRouteShell>} />
             <Route path="/course/ui-ux" element={<FadeRouteShell><UIUXDesignCourse /></FadeRouteShell>} />
             <Route path="/course/app-development" element={<FadeRouteShell><AppDevelopmentCourse /></FadeRouteShell>} />
+            <Route path="/international" element={<FadeRouteShell><InternationalHub /></FadeRouteShell>} />
+            <Route path="/international/usa" element={<FadeRouteShell><CountryPage slug="usa" /></FadeRouteShell>} />
+            <Route path="/international/uk" element={<FadeRouteShell><CountryPage slug="uk" /></FadeRouteShell>} />
+            <Route path="/international/canada" element={<FadeRouteShell><CountryPage slug="canada" /></FadeRouteShell>} />
+            <Route path="/international/australia" element={<FadeRouteShell><CountryPage slug="australia" /></FadeRouteShell>} />
+            <Route path="/blog" element={<FadeRouteShell><BlogHub /></FadeRouteShell>} />
+            <Route path="/blog/website-cost-usa-2027" element={<FadeRouteShell><BlogPost slug="website-cost-usa-2027" /></FadeRouteShell>} />
+            <Route path="/blog/hire-web-developer-from-india-safely" element={<FadeRouteShell><BlogPost slug="hire-web-developer-from-india-safely" /></FadeRouteShell>} />
+            <Route path="/blog/seo-timeline-small-business" element={<FadeRouteShell><BlogPost slug="seo-timeline-small-business" /></FadeRouteShell>} />
+            <Route path="/blog/website-cost-abohar" element={<FadeRouteShell><BlogPost slug="website-cost-abohar" /></FadeRouteShell>} />
             <Route path="*" element={<FadeRouteShell><NotFound /></FadeRouteShell>} />
           </Routes>
         </Suspense>

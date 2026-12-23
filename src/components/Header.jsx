@@ -16,6 +16,7 @@ const menuData = [
       { label: "App Development", href: "/services/app-development" },
       { label: "SEO Services", href: "/services/seo-services" },
       { label: "Software", href: "/services/software" },
+      { label: "International Clients", href: "/international" },
     ],
   },
   {

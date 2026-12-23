@@ -31,7 +31,7 @@ const organization = {
     postalCode: BUSINESS_POSTAL_CODE,
     addressCountry: "IN",
   },
-  areaServed: "Abohar, Punjab",
+  areaServed: ["Abohar, Punjab", "India", "USA", "UK", "Canada", "Australia", "Worldwide"],
   sameAs: [BUSINESS_SOCIAL.instagram, BUSINESS_SOCIAL.facebook],
 };
 
@@ -171,6 +171,60 @@ const pages = {
       "Learn Android and cross-platform app development in Abohar with real projects and trainer support. Build and publish your own app. Book a demo class.",
     courseName: "App Development Course in Abohar",
   },
+  "/international": {
+    title: "Web Development Company in India for Global Clients | Dezora",
+    description:
+      "Dezora Technologies builds websites, software and marketing campaigns for clients worldwide from India, with clear USD pricing, milestone payments and direct communication.",
+  },
+  "/international/usa": {
+    title: "Website Development Company in India for USA Businesses | Dezora",
+    description:
+      "Custom websites for US businesses from $999+, built in India with written scope, milestone payments, NDA on request and direct team communication.",
+  },
+  "/international/uk": {
+    title: "Website Development Company in India for UK Businesses | Dezora",
+    description:
+      "Custom websites for UK businesses from £799+, built in India with written scope, milestone payments, NDA on request and direct team communication.",
+  },
+  "/international/canada": {
+    title: "Website Development Company in India for Canadian Businesses | Dezora",
+    description:
+      "Custom websites for Canadian businesses from C$1,399+, built in India with written scope, milestone payments, NDA on request and direct communication.",
+  },
+  "/international/australia": {
+    title: "Website Development Company in India for Australian Businesses | Dezora",
+    description:
+      "Custom websites for Australian businesses from A$1,499+, built in India with written scope, milestone payments, NDA on request and direct communication.",
+  },
+  "/blog": {
+    title: "Website, SEO & Digital Growth Guides | Dezora Insights",
+    description:
+      "Practical guides from Dezora Technologies on website costs, hiring a developer from India, SEO timelines and growing a business online.",
+  },
+  "/blog/website-cost-usa-2027": {
+    title: "How Much Does a Website Cost in the USA in 2027? | Dezora",
+    description:
+      "A practical breakdown of US website costs by project type, what changes the price, and how to compare quotes without buying features you do not need.",
+    articleDate: "2026-12-23",
+  },
+  "/blog/hire-web-developer-from-india-safely": {
+    title: "Hiring a Web Developer from India Safely | Dezora",
+    description:
+      "How international businesses can hire an Indian web team safely with a written scope, milestone payments, source-code ownership and clear communication.",
+    articleDate: "2026-12-23",
+  },
+  "/blog/seo-timeline-small-business": {
+    title: "SEO Timeline for Small Businesses: 3–6 Months | Dezora",
+    description:
+      "An honest SEO timeline for small businesses: technical fixes, local visibility, content, reviews and why no honest agency can guarantee rank one.",
+    articleDate: "2026-12-23",
+  },
+  "/blog/website-cost-abohar": {
+    title: "Abohar Mein Website Banwane Ka Kharcha | Dezora",
+    description:
+      "Abohar aur Punjab ke businesses ke liye website cost samjhein: landing page, business website, e-commerce, content, hosting aur maintenance.",
+    articleDate: "2026-12-23",
+  },
 };
 
 export const aliases = {
@@ -238,6 +292,16 @@ export const PRERENDER_ROUTES = [
   "/course/typing-course",
   "/course/ui-ux",
   "/course/app-development",
+  "/international",
+  "/international/usa",
+  "/international/uk",
+  "/international/canada",
+  "/international/australia",
+  "/blog",
+  "/blog/website-cost-usa-2027",
+  "/blog/hire-web-developer-from-india-safely",
+  "/blog/seo-timeline-small-business",
+  "/blog/website-cost-abohar",
 ];
 
 function absolute(path) {
@@ -378,14 +442,29 @@ export function resolvePageMeta(pathname) {
         sameAs: `${SITE_ORIGIN}/`,
       },
     });
-  } else if (canonicalPath.startsWith("/services/")) {
+  } else if (page.articleDate) {
+    graph.push({
+      "@type": "Article",
+      headline: page.title.replace(" | Dezora", ""),
+      description: page.description,
+      url,
+      datePublished: page.articleDate,
+      dateModified: page.articleDate,
+      author: { "@id": `${SITE_ORIGIN}/#organization` },
+      publisher: { "@id": `${SITE_ORIGIN}/#organization` },
+      image: SHARE_IMAGE,
+      mainEntityOfPage: { "@id": `${url}#webpage` },
+    });
+  } else if (canonicalPath.startsWith("/services/") || canonicalPath.startsWith("/international")) {
     graph.push({
       "@type": "Service",
       name: page.title.replace(" | Dezora Technologies", "").replace(" | Dezora", ""),
       description: page.description,
       url,
       provider: { "@id": `${SITE_ORIGIN}/#organization` },
-      areaServed: "Abohar, Punjab",
+      areaServed: canonicalPath.startsWith("/international")
+        ? ["USA", "UK", "Canada", "Australia", "Worldwide"]
+        : "Abohar, Punjab",
     });
   }
 

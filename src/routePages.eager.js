@@ -24,6 +24,8 @@ import BasicComputerCourse from "./components/Course page/BasicComputerCourse";
 import TypingCourse from "./components/Course page/TypingCourse";
 import UIUXDesignCourse from "./components/Course page/UIUXDesignCourse";
 import AppDevelopmentCourse from "./components/Course page/AppDevelopmentCourse";
+import { InternationalHub, CountryPage } from "./pages/International";
+import { BlogHub, BlogPost } from "./pages/Blog";
 
 export {
   AboutUs,
@@ -52,6 +54,10 @@ export {
   TypingCourse,
   UIUXDesignCourse,
   AppDevelopmentCourse,
+  InternationalHub,
+  CountryPage,
+  BlogHub,
+  BlogPost,
 };
 
 export async function preloadRoute() {}
