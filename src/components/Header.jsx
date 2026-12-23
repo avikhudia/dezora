@@ -163,6 +163,11 @@ function Header() {
             </li>
           ))}
           <li>
+            <Link to="/projects" className="dz-active-link" onClick={closeMenu}>
+              Projects
+            </Link>
+          </li>
+          <li>
             <Link to="/about-us" className="dz-active-link" onClick={closeMenu}>
               About Us
             </Link>

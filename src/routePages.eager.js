@@ -26,6 +26,7 @@ import UIUXDesignCourse from "./components/Course page/UIUXDesignCourse";
 import AppDevelopmentCourse from "./components/Course page/AppDevelopmentCourse";
 import { InternationalHub, CountryPage } from "./pages/International";
 import { BlogHub, BlogPost } from "./pages/Blog";
+import Projects from "./pages/Projects";
 
 export {
   AboutUs,
@@ -58,6 +59,7 @@ export {
   CountryPage,
   BlogHub,
   BlogPost,
+  Projects,
 };
 
 export async function preloadRoute() {}

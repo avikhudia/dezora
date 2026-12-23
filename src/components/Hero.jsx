@@ -87,7 +87,7 @@ const Hero = () => {
         <div className="container">
           <h2 className="visually-hidden">Featured client projects</h2>
           <div className="portfolio-grid">
-            {projects.map((project) => (
+            {projects.slice(0, 4).map((project) => (
               <div
                 className="project-card"
                 key={project.id}
@@ -116,6 +116,11 @@ const Hero = () => {
                 </div>
               </div>
             ))}
+          </div>
+          <div className="portfolio-more">
+            <Link to="/projects" className="portfolio-more-btn">
+              View More Projects <span aria-hidden="true">→</span>
+            </Link>
           </div>
         </div>
       </section>

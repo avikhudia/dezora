@@ -28,6 +28,7 @@ export const loadUIUXDesignCourse = () => import("./components/Course page/UIUXD
 export const loadAppDevelopmentCourse = () => import("./components/Course page/AppDevelopmentCourse");
 export const loadInternational = () => import("./pages/International");
 export const loadBlog = () => import("./pages/Blog");
+export const loadProjects = () => import("./pages/Projects");
 
 // Components for the route the page was prerendered for are loaded before
 // hydration (see preloadRoute) and cached here, so the first client render
@@ -77,6 +78,7 @@ export const InternationalHub = makeRoute(loadInternational, "InternationalHub")
 export const CountryPage = makeRoute(loadInternational, "CountryPage");
 export const BlogHub = makeRoute(loadBlog, "BlogHub");
 export const BlogPost = makeRoute(loadBlog, "BlogPost");
+export const Projects = makeRoute(loadProjects);
 
 const ROUTE_LOADERS = {
   "/about-us": loadAboutUs,
@@ -109,6 +111,7 @@ const ROUTE_LOADERS = {
   "/international/canada": loadInternational,
   "/international/australia": loadInternational,
   "/blog": loadBlog,
+  "/projects": loadProjects,
   "/blog/website-cost-usa-2027": loadBlog,
   "/blog/hire-web-developer-from-india-safely": loadBlog,
   "/blog/seo-timeline-small-business": loadBlog,

@@ -196,6 +196,11 @@ const pages = {
     description:
       "Custom websites for Australian businesses from A$1,499+, built in India with written scope, milestone payments, NDA on request and direct communication.",
   },
+  "/projects": {
+    title: "Our Projects | Website, App & Branding Work by Dezora",
+    description:
+      "See websites, apps, branding and marketing projects built by Dezora Technologies for businesses in India, USA, UK, Canada and Australia.",
+  },
   "/blog": {
     title: "Website, SEO & Digital Growth Guides | Dezora Insights",
     description:
@@ -309,6 +314,7 @@ export const PRERENDER_ROUTES = [
   "/international/uk",
   "/international/canada",
   "/international/australia",
+  "/projects",
   "/blog",
   "/blog/website-cost-usa-2027",
   "/blog/hire-web-developer-from-india-safely",

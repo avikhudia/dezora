@@ -34,6 +34,7 @@ import {
   CountryPage,
   BlogHub,
   BlogPost,
+  Projects,
 } from "./routePages";
 import { redirectDestination } from "./siteMeta";
 
@@ -153,6 +154,7 @@ function App() {
             <Route path="/international/uk" element={<FadeRouteShell><CountryPage slug="uk" /></FadeRouteShell>} />
             <Route path="/international/canada" element={<FadeRouteShell><CountryPage slug="canada" /></FadeRouteShell>} />
             <Route path="/international/australia" element={<FadeRouteShell><CountryPage slug="australia" /></FadeRouteShell>} />
+            <Route path="/projects" element={<FadeRouteShell><Projects /></FadeRouteShell>} />
             <Route path="/blog" element={<FadeRouteShell><BlogHub /></FadeRouteShell>} />
             <Route path="/blog/website-cost-usa-2027" element={<FadeRouteShell><BlogPost slug="website-cost-usa-2027" /></FadeRouteShell>} />
             <Route path="/blog/hire-web-developer-from-india-safely" element={<FadeRouteShell><BlogPost slug="hire-web-developer-from-india-safely" /></FadeRouteShell>} />

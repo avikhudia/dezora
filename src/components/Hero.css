@@ -685,3 +685,32 @@ body {
     background-size: 26px 26px;
   }
 }
+.portfolio-more {
+  display: flex;
+  justify-content: center;
+  margin-top: 28px;
+}
+
+.portfolio-more-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 30px;
+  border-radius: 999px;
+  background: #0b0d10;
+  color: #ffffff;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.25s ease, background 0.25s ease;
+}
+
+.portfolio-more-btn:hover {
+  background: #1d2329;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 640px) {
+  .portfolio-grid {
+    grid-template-columns: 1fr;
+  }
+}

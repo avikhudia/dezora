@@ -1,0 +1,68 @@
+.dz-projects-hero {
+  padding: 72px 0 28px;
+  background: #ffffff;
+}
+
+.dz-projects-kicker {
+  margin: 0 0 12px;
+  color: #3f474c;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+}
+
+.dz-projects-hero h1 {
+  margin: 0 0 16px;
+  font-size: clamp(2rem, 4.5vw, 3.4rem);
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+  color: #0b0d10;
+}
+
+.dz-projects-hero p {
+  max-width: 760px;
+  margin: 0;
+  color: #3f474c;
+  line-height: 1.8;
+  font-size: 1.05rem;
+}
+
+.dz-projects-grid-section {
+  padding-bottom: 64px;
+}
+
+.dz-project-link-card {
+  display: block;
+  text-decoration: none;
+}
+
+.dz-project-link-card .project-name h2 {
+  margin: 0;
+  color: var(--white, #ffffff);
+  font-size: 30px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.dz-project-open {
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.dz-project-link-card:focus-visible {
+  outline: 3px solid #0b0d10;
+  outline-offset: 3px;
+}
+
+.dz-project-link-card:focus-visible .project-overlay {
+  transform: translateY(0);
+  opacity: 1;
+  visibility: visible;
+}
+
+.dz-project-link-card:focus-visible .project-name {
+  opacity: 0;
+  visibility: hidden;
+}

@@ -125,6 +125,7 @@ async function prerender() {
       "/international/uk": "src/pages/International.jsx",
       "/international/canada": "src/pages/International.jsx",
       "/international/australia": "src/pages/International.jsx",
+      "/projects": "src/pages/Projects.jsx",
       "/blog": "src/pages/Blog.jsx",
       "/blog/website-cost-usa-2027": "src/pages/Blog.jsx",
       "/blog/hire-web-developer-from-india-safely": "src/pages/Blog.jsx",
