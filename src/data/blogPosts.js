@@ -204,6 +204,120 @@ export const blogPosts = [
       { href: "/contact", label: "Website quote ke liye baat karein" },
     ],
   },
+  {
+    slug: "ecommerce-website-cost-checklist",
+    title: "E-commerce Website Cost in 2027: A Budget Checklist for Small Businesses",
+    description:
+      "What an online store really costs: design, product setup, payments, shipping, apps and marketing, plus where small businesses can save without hurting sales.",
+    category: "E-commerce",
+    date: "2026-12-23",
+    readingTime: "6 min read",
+    intro:
+      "An e-commerce website is not just a business website with a cart button. Product data, payments, shipping rules, order emails, returns and trust signals all need planning and testing. This checklist shows where the money goes, so you can budget honestly and compare quotes fairly.",
+    sections: [
+      {
+        heading: "The build: design and store setup",
+        paragraphs: [
+          "The core build covers store design, category and product page layouts, cart and checkout setup, payment gateway connection and mobile testing. At Dezora, e-commerce projects for US businesses start at $1,999+, with UK, Canada and Australia pricing on our international pages. The final price depends on product count, custom features and integrations.",
+          "A store with 20 products and standard checkout is a very different project from one with 2,000 products, subscriptions, multi-currency pricing or a customer portal.",
+        ],
+      },
+      {
+        heading: "Costs people forget to budget",
+        list: [
+          "Product photography, descriptions and data entry for every item",
+          "Payment gateway fees on every order, plus currency conversion if you sell abroad",
+          "Shipping setup: zones, rates, labels and returns policy pages",
+          "Apps or plugins for reviews, discounts, abandoned-cart emails and analytics",
+          "Domain, hosting or platform plan, and an SSL certificate",
+          "Tax settings for the countries or states you sell in",
+        ],
+      },
+      {
+        heading: "Where you can safely save",
+        paragraphs: [
+          "Start with a clean, proven layout instead of fully custom design for every page. Launch with your best-selling products first and add the long tail later. Use the platform's built-in checkout rather than building your own, it is safer and customers already trust it.",
+          "Do not save money by skipping mobile testing, order-email checks or a real test purchase. A checkout bug costs more in lost orders than testing ever will.",
+        ],
+      },
+      {
+        heading: "After launch: the monthly reality",
+        paragraphs: [
+          "Budget monthly for platform or hosting fees, app subscriptions, small content updates and marketing. An online store with no traffic plan is a shop on an empty street: SEO product pages, Google shopping feeds and email offers are what bring buyers in.",
+          "Ask your developer what is included after launch, who updates products, and how quickly small changes are handled. Written answers here prevent most disputes.",
+        ],
+      },
+    ],
+    related: [
+      { href: "/international/usa", label: "E-commerce development for US businesses" },
+      { href: "/services/web-development", label: "Our website development service" },
+      { href: "/blog/website-cost-usa-2027", label: "How much a website costs in the USA" },
+    ],
+  },
+  {
+    slug: "website-redesign-signs",
+    title: "7 Signs Your Business Website Needs a Redesign (and What to Fix First)",
+    description:
+      "Slow pages, poor mobile layout, no enquiries: seven clear signs your website is costing you customers, and the order to fix them in.",
+    category: "Web Design",
+    date: "2026-12-23",
+    readingTime: "5 min read",
+    intro:
+      "Most business websites do not fail loudly. They quietly lose enquiries: a visitor cannot find the phone number, the page loads slowly on mobile, or the design looks ten years old next to a competitor. Here are the signs that matter, in the order we would fix them.",
+    sections: [
+      {
+        heading: "1. It is hard to use on a phone",
+        paragraphs: [
+          "Most first visits now come from a phone. If text is tiny, buttons are hard to tap, or the layout breaks on a small screen, visitors leave before reading a single service. Mobile layout is the first thing to check and the first thing to fix.",
+        ],
+      },
+      {
+        heading: "2. Pages load slowly",
+        paragraphs: [
+          "Oversized images, heavy sliders and too many plugins make pages crawl. Slow pages lose visitors and rank worse on Google. Compress images, remove what you do not use, and test speed on a real phone connection, not only office Wi-Fi.",
+        ],
+      },
+      {
+        heading: "3. Visitors arrive, but enquiries do not",
+        list: [
+          "No clear call, WhatsApp or enquiry button on service pages",
+          "Prices or next steps hidden, so visitors must guess",
+          "Contact form that is long, broken, or sends mail nobody checks",
+          "No reviews, photos or proof that the business is real and active",
+        ],
+      },
+      {
+        heading: "4. Google cannot understand your pages",
+        paragraphs: [
+          "If every page has the same title, services are buried in one long page, or the site has no sitemap, search engines struggle to match you with customers. Each important service deserves its own page with a clear title, description and internal links.",
+        ],
+      },
+      {
+        heading: "5. The design no longer matches your business",
+        paragraphs: [
+          "You have grown, changed services or moved upmarket, but the website still shows the old business. Outdated photos, old prices and dead links tell visitors the business may not even be running.",
+        ],
+      },
+      {
+        heading: "6. You cannot update it yourself",
+        paragraphs: [
+          "If changing a phone number or adding a project needs a developer and a week of waiting, the website will always be out of date. A redesign should leave you with editable content and a short handover guide.",
+        ],
+      },
+      {
+        heading: "7. It is not secure or not backed up",
+        paragraphs: [
+          "No HTTPS, outdated software and no backups are a risk to your business and your customers' data. Security updates and backups should be part of any redesign, not an afterthought.",
+          "You do not always need a full rebuild. Sometimes fixing mobile layout, speed and enquiry buttons is enough. A honest review should tell you which problems you actually have before quoting a new website.",
+        ],
+      },
+    ],
+    related: [
+      { href: "/services/web-design", label: "Website design and redesign service" },
+      { href: "/services/seo-services", label: "SEO services from Dezora" },
+      { href: "/contact", label: "Request a website review" },
+    ],
+  },
 ];
 
 export function blogPostBySlug(slug) {

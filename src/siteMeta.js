@@ -225,6 +225,18 @@ const pages = {
       "Abohar aur Punjab ke businesses ke liye website cost samjhein: landing page, business website, e-commerce, content, hosting aur maintenance.",
     articleDate: "2026-12-23",
   },
+  "/blog/ecommerce-website-cost-checklist": {
+    title: "E-commerce Website Cost in 2027: Budget Checklist | Dezora",
+    description:
+      "What an online store really costs: design, product setup, payments, shipping, apps and marketing, plus where small businesses can save without hurting sales.",
+    articleDate: "2026-12-23",
+  },
+  "/blog/website-redesign-signs": {
+    title: "7 Signs Your Business Website Needs a Redesign | Dezora",
+    description:
+      "Slow pages, poor mobile layout, no enquiries: seven clear signs your website is costing you customers, and the order to fix them in.",
+    articleDate: "2026-12-23",
+  },
 };
 
 export const aliases = {
@@ -302,6 +314,8 @@ export const PRERENDER_ROUTES = [
   "/blog/hire-web-developer-from-india-safely",
   "/blog/seo-timeline-small-business",
   "/blog/website-cost-abohar",
+  "/blog/ecommerce-website-cost-checklist",
+  "/blog/website-redesign-signs",
 ];
 
 function absolute(path) {

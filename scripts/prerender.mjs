@@ -130,6 +130,8 @@ async function prerender() {
       "/blog/hire-web-developer-from-india-safely": "src/pages/Blog.jsx",
       "/blog/seo-timeline-small-business": "src/pages/Blog.jsx",
       "/blog/website-cost-abohar": "src/pages/Blog.jsx",
+      "/blog/ecommerce-website-cost-checklist": "src/pages/Blog.jsx",
+      "/blog/website-redesign-signs": "src/pages/Blog.jsx",
     };
 
     function injectRouteCss(html, route) {

@@ -26,7 +26,7 @@ export function BlogHub() {
       </section>
       <section className="dz-global-section">
         <div className="container">
-          <div className="dz-global-grid">
+          <div className="dz-global-grid three">
             {blogPosts.map((post) => (
               <article className="dz-global-card" key={post.slug}>
                 <p className="dz-global-kicker">{post.category}</p>

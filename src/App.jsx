@@ -158,6 +158,8 @@ function App() {
             <Route path="/blog/hire-web-developer-from-india-safely" element={<FadeRouteShell><BlogPost slug="hire-web-developer-from-india-safely" /></FadeRouteShell>} />
             <Route path="/blog/seo-timeline-small-business" element={<FadeRouteShell><BlogPost slug="seo-timeline-small-business" /></FadeRouteShell>} />
             <Route path="/blog/website-cost-abohar" element={<FadeRouteShell><BlogPost slug="website-cost-abohar" /></FadeRouteShell>} />
+            <Route path="/blog/ecommerce-website-cost-checklist" element={<FadeRouteShell><BlogPost slug="ecommerce-website-cost-checklist" /></FadeRouteShell>} />
+            <Route path="/blog/website-redesign-signs" element={<FadeRouteShell><BlogPost slug="website-redesign-signs" /></FadeRouteShell>} />
             <Route path="*" element={<FadeRouteShell><NotFound /></FadeRouteShell>} />
           </Routes>
         </Suspense>
