@@ -37,7 +37,6 @@ export default function TeamSlider() {
     return () => window.clearInterval(timer);
   }, [move, paused]);
 
-  const activeMember = teamMembers[active];
   const cards = useMemo(
     () =>
       teamMembers.map((member, index) => ({
@@ -70,12 +69,7 @@ export default function TeamSlider() {
     <section className="dz-team" aria-labelledby="dz-team-title">
       <div className="container">
         <div className="dz-team-heading">
-          <p className="dz-team-kicker">Meet the team</p>
-          <h2 id="dz-team-title">One team for web, marketing, design and training</h2>
-          <p>
-            Designers, developers, marketers, editors and trainers work together at
-            Dezora, so a project does not get passed from one outside vendor to another.
-          </p>
+          <h2 id="dz-team-title">Our Team</h2>
         </div>
 
         <div
@@ -131,17 +125,6 @@ export default function TeamSlider() {
           })}
         </div>
 
-        <div className="dz-team-controls">
-          <button type="button" onClick={() => move(-1)} aria-label="Previous team member">
-            ←
-          </button>
-          <p aria-live="polite">
-            {active + 1} / {total} · {activeMember.name} — {activeMember.role}
-          </p>
-          <button type="button" onClick={() => move(1)} aria-label="Next team member">
-            →
-          </button>
-        </div>
       </div>
     </section>
   );
