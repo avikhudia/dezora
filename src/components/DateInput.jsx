@@ -8,10 +8,12 @@ export default function DateInput({ id, name, value, onChange, required = false,
   const inputRef = useRef(null);
   const [text, setText] = useState(() => isoToDisplay(value));
   const [touched, setTouched] = useState(false);
+  const [prevValue, setPrevValue] = useState(value);
 
-  useEffect(() => {
-    setText((current) => (displayToIso(current) === (value || "") ? current : isoToDisplay(value)));
-  }, [value]);
+  if (value !== prevValue) {
+    setPrevValue(value);
+    if (displayToIso(text) !== (value || "")) setText(isoToDisplay(value));
+  }
 
   useEffect(() => {
     const node = inputRef.current;

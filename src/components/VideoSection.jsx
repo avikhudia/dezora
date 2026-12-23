@@ -1,7 +1,25 @@
-import React from "react";
+import React, { useEffect, useRef } from "react";
 import video from "../assets/dezoravideo.mp4";
 
 const VideoSection = () => {
+  const videoRef = useRef(null);
+
+  useEffect(() => {
+    const node = videoRef.current;
+    if (!node) return undefined;
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry.isIntersecting) {
+          node.play().catch(() => {});
+        } else {
+          node.pause();
+        }
+      },
+      { rootMargin: "120px" },
+    );
+    observer.observe(node);
+    return () => observer.disconnect();
+  }, []);
   return (
     <>
       <style>{`
@@ -221,12 +239,12 @@ const VideoSection = () => {
             <div className="videoCard">
 
              <video
+  ref={videoRef}
   src={video}
-  autoPlay
   muted
   loop
   playsInline
-  preload="auto"
+  preload="metadata"
   className="heroVideo"
 />
 

@@ -522,7 +522,22 @@ app.use("/api", (_req, res) => {
 });
 
 if (process.env.NODE_ENV === "production") {
-  app.use(express.static(clientDist, { index: false, redirect: false }));
+  app.use(
+    express.static(clientDist, {
+      index: false,
+      redirect: false,
+      setHeaders(res, filePath) {
+        if (filePath.includes(`${path.sep}assets${path.sep}`)) {
+          // Hashed build assets never change at the same URL.
+          res.setHeader("Cache-Control", "public, max-age=31536000, immutable");
+        } else if (/\.(?:webp|png|jpe?g|svg|ico|woff2?|mp4)$/i.test(filePath)) {
+          res.setHeader("Cache-Control", "public, max-age=2592000");
+        } else {
+          res.setHeader("Cache-Control", "public, max-age=3600");
+        }
+      },
+    }),
+  );
   app.get("/{*path}", (req, res) => {
     if (isPublicHtmlPath(req.path) || isAdminPath(req.path)) {
       return res.sendFile(prerenderedHtmlPath(req.path));

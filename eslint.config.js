@@ -21,4 +21,10 @@ export default defineConfig([
       'no-unused-vars': ['error', { varsIgnorePattern: '^React$' }],
     },
   },
+  {
+    files: ['server/**/*.js', 'scripts/**/*.mjs'],
+    languageOptions: {
+      globals: globals.node,
+    },
+  },
 ])

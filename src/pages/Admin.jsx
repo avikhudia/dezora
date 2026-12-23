@@ -23,7 +23,7 @@ const emptyForm = {
   issue_date: "",
 };
 
-export const DEFAULT_COURSES = [
+const DEFAULT_COURSES = [
   "Web Development",
   "Digital Marketing",
   "Video Editing",
