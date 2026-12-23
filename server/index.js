@@ -166,8 +166,8 @@ function isValidDate(value) {
 }
 
 function certificateInput(body) {
-  const certificateId = referenceNumber(body.student_id, "DTB");
-  const studentId = referenceNumber(body.certificate_id, "DT");
+  const certificateId = referenceNumber(body.certificate_id, "DTB");
+  const studentId = referenceNumber(body.student_id, "DT");
   const studentName = String(body.student_name || "").trim();
   const guardianName = String(body.guardian_name || "").trim();
   const city = String(body.city || "").trim();
