@@ -95,8 +95,8 @@ function Software() {
                 </div>
 
                 <div className="wdx-float-card wdx-float-one">
-                  <strong>99.99%</strong>
-                  <span>Uptime SLA Standards</span>
+                  <strong>Reliable</strong>
+                  <span>Hosting & Monitoring</span>
                 </div>
 
                 <div className="wdx-float-card wdx-float-two">
@@ -114,8 +114,8 @@ function Software() {
         <div className="container">
           <div className="wdx-stats-shell">
             <div className="wdx-stat">
-              <strong>99.99%</strong>
-              <span>Uptime Reliability</span>
+              <strong>Reliable</strong>
+              <span>Hosting & Monitoring</span>
             </div>
 
             <div className="wdx-stat">
@@ -201,12 +201,12 @@ function Software() {
                 <div className="wdx-feature-stack">
                   <div className="wdx-feature-row">
                     <span>System Availability</span>
-                    <strong>99.99% Uptime SLA</strong>
+                    <strong>Monitoring & Backups</strong>
                   </div>
 
                   <div className="wdx-feature-row">
                     <span>API Performance</span>
-                    <strong>Sub-50ms Microservices</strong>
+                    <strong>Performance-tested APIs</strong>
                   </div>
 
                   <div className="wdx-feature-row">
@@ -605,7 +605,7 @@ function Software() {
                 <ul className="wdx-price-list">
                   <li><i className="bi bi-check2"></i>Multi-tenant SaaS cloud architecture</li>
                   <li><i className="bi bi-check2"></i>Docker & Kubernetes microservices</li>
-                  <li><i className="bi bi-check2"></i>High-availability 99.99% uptime SLA</li>
+                  <li><i className="bi bi-check2"></i>Hosting, monitoring and backup planning</li>
                   <li><i className="bi bi-check2"></i>Dedicated full-stack engineering squad</li>
                   <li><i className="bi bi-check2"></i>Ongoing CI/CD maintenance contract</li>
                 </ul>

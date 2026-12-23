@@ -577,7 +577,7 @@ function AppDevelopment() {
                   <li><i className="bi bi-check2"></i>Custom Web Admin Dashboard</li>
                   <li><i className="bi bi-check2"></i>Push notification engine (FCM)</li>
                   <li><i className="bi bi-check2"></i>Payment gateway (Razorpay/Stripe)</li>
-                  <li><i className="bi bi-check2"></i>App Store & Google Play guaranteed approval</li>
+                  <li><i className="bi bi-check2"></i>App Store & Google Play submission support</li>
                   <li><i className="bi bi-check2"></i>3 Months post-launch support</li>
                 </ul>
 

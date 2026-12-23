@@ -42,8 +42,8 @@ function CoursesHub() {
                 <hr style={{ borderColor: "rgba(255,255,255,0.1)", margin: "20px 0" }} />
                 <div className="row g-3 text-start">
                   <div className="col-6">
-                    <strong className="d-block text-white fs-5">500+</strong>
-                    <small className="text-secondary">Students Trained</small>
+                    <strong className="d-block text-white fs-5">8</strong>
+                    <small className="text-secondary">Practical Courses</small>
                   </div>
                   <div className="col-6">
                     <strong className="d-block text-white fs-5">10+</strong>
@@ -54,8 +54,8 @@ function CoursesHub() {
                     <small className="text-secondary">Mentor Guidance</small>
                   </div>
                   <div className="col-6">
-                    <strong className="d-block text-white fs-5">ISO</strong>
-                    <small className="text-secondary">Certified Course</small>
+                    <strong className="d-block text-white fs-5">Verified</strong>
+                    <small className="text-secondary">Student Certificate</small>
                   </div>
                 </div>
               </div>
@@ -131,7 +131,7 @@ function CoursesHub() {
                     Learn Search Engine Optimization, Google Ads campaigns, Social Media Management, Meta Ads, and ROI measurement.
                   </p>
                   <div className="d-flex flex-wrap gap-2 mb-3">
-                    <span className="badge bg-light text-dark border">SEO & GMB</span>
+                    <span className="badge bg-light text-dark border">SEO & Google Business Profile</span>
                     <span className="badge bg-light text-dark border">Google Ads</span>
                     <span className="badge bg-light text-dark border">Meta Ads</span>
                     <span className="badge bg-light text-dark border">Analytics</span>
@@ -406,9 +406,9 @@ function CoursesHub() {
                 <div style={{ width: "50px", height: "50px", borderRadius: "12px", background: "#10b981", color: "#fff", display: "flex", alignItems: "center", justifyContent: "center", fontSize: "20px", marginBottom: "20px" }}>
                   <i className="fas fa-certificate"></i>
                 </div>
-                <h3 style={{ fontSize: "18px", fontWeight: 700, marginBottom: "10px" }}>ISO Certification</h3>
+                <h3 style={{ fontSize: "18px", fontWeight: 700, marginBottom: "10px" }}>Verifiable Certificate</h3>
                 <p style={{ color: "#5c656a", fontSize: "14px", lineHeight: 1.6, margin: 0 }}>
-                  Receive recognized certification validating your technical competence and practical skills.
+                  Receive a Dezora Technologies certificate that can be verified on this website after course completion.
                 </p>
               </div>
             </div>

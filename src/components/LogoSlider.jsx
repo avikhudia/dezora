@@ -39,21 +39,20 @@ function LogoSlider() {
  
 
   <h2>
-    Brands <span>That Trust Dezora Technologies</span>
+    Brands and Businesses <span>We Design and Build For</span>
   </h2>
 
   <p>
-    Trusted by startups, enterprises, educational institutions, and growing
-    businesses for web development, digital marketing,
-    branding, and software solutions.
+    Web development, digital marketing, branding and software work for
+    startups, educational institutions and growing businesses.
   </p>
 </div>
         
         <div className="logo-slider">
           <div className="logo-track">
             {[...logos, ...logos].map((logo, index) => (
-              <div className="logo-item" key={index}>
-                <img src={logo} alt="" width="2700" height="700" loading="lazy" decoding="async" />
+              <div className="logo-item" key={index} aria-hidden={index >= logos.length}>
+                <img src={logo} alt={index >= logos.length ? "" : "Client brand logo"} width="2700" height="700" loading="lazy" decoding="async" />
               </div>
             ))}
           </div>

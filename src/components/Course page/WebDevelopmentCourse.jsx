@@ -127,7 +127,7 @@ function WebDevelopmentCourse() {
             </div>
 
             <div className="dz-course-float-badge dz-course-float-two">
-              <strong>ISO Certified</strong>
+              <strong>Verifiable Certificate</strong>
               <span>Industry Recognized</span>
             </div>
           </div>

@@ -26,7 +26,7 @@ function DigitalMarketingCourse() {
       step: "Module 2",
       title: "Search Engine Optimization (SEO)",
       desc: "Rank websites on Google page 1 with comprehensive keyword research, on-page optimization, and authority link building.",
-      topics: ["Keyword Research (Ahrefs / SEMrush)", "On-Page & Technical SEO", "Link Building & Local SEO (GMB)"],
+      topics: ["Keyword Research (Ahrefs / SEMrush)", "On-Page & Technical SEO", "Link Building & Local SEO (Google Business Profile)"],
     },
     {
       step: "Module 3",
@@ -127,7 +127,7 @@ function DigitalMarketingCourse() {
             </div>
 
             <div className="dz-course-float-badge dz-course-float-two">
-              <strong>ISO Certified</strong>
+              <strong>Verifiable Certificate</strong>
               <span>Agency Placement</span>
             </div>
           </div>

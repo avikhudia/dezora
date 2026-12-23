@@ -1,94 +1,46 @@
-import React, { useEffect, useRef, useState } from "react";
+import React from "react";
 import "./Counter.css";
+
+// Keep these numbers factual and easy to verify from the website itself.
+// Do not add project, student or satisfaction claims here without proof.
+// The real value is rendered directly so crawlers and no-JS visitors never see 0.
 const stats = [
   {
-    number: 250,
-    suffix: "+",
-    title: "Projects Delivered",
-    text: "Websites, software, and digital solutions.",
+    number: 9,
+    title: "Digital Services",
+    text: "Web, SEO, marketing, design, video, apps and software.",
     icon: "💼",
   },
   {
-    number: 98,
-    suffix: "%",
-    title: "Client Satisfaction",
-    text: "Trusted for quality and business growth.",
+    number: 8,
+    title: "Practical Courses",
+    text: "Job-ready training at Dezora Tech Institute in Abohar.",
     icon: "⭐",
   },
   {
-    number: 35,
-    suffix: "+",
-    title: "Digital Services",
-    text: "Web development, SEO, and marketing.",
+    number: 4,
+    title: "Global Focus Markets",
+    text: "USA, UK, Canada and Australia, with remote delivery worldwide.",
     icon: "🚀",
   },
   {
-    number: 24,
-    suffix: "/7",
-    title: "Expert Support",
-    text: "Reliable technical and customer support.",
+    number: 1,
+    title: "Connected Team",
+    text: "Design, development, marketing and training under one roof.",
     icon: "🤝",
   },
 ];
 
-function CounterCard({ number, suffix, title, text, icon, delay }) {
-  const [count, setCount] = useState(0);
-  const [started, setStarted] = useState(false);
-  const cardRef = useRef(null);
-
-  useEffect(() => {
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          setStarted(true);
-          observer.disconnect();
-        }
-      },
-      { threshold: 0.35 }
-    );
-
-    if (cardRef.current) observer.observe(cardRef.current);
-    return () => observer.disconnect();
-  }, []);
-
-  useEffect(() => {
-    if (!started) return;
-
-    let current = 0;
-    const duration = 1700;
-    const increment = Math.ceil(number / (duration / 16));
-
-    const timer = setInterval(() => {
-      current += increment;
-      if (current >= number) {
-        current = number;
-        clearInterval(timer);
-      }
-      setCount(current);
-    }, 16);
-
-    return () => clearInterval(timer);
-  }, [started, number]);
-
+function CounterCard({ number, title, text, icon, delay }) {
   return (
-    <div
-      className="counter-card"
-      ref={cardRef}
-      style={{ animationDelay: `${delay}s` }}
-    >
+    <div className="counter-card" style={{ animationDelay: `${delay}s` }}>
       <span className="counter-line"></span>
       <div className="counter-shine"></div>
-
       <div className="counter-icon-wrap">
         <div className="counter-icon-glow"></div>
-        <span className="counter-icon">{icon}</span>
+        <span className="counter-icon" aria-hidden="true">{icon}</span>
       </div>
-
-      <h3 className="counter-number">
-        {count}
-        {suffix}
-      </h3>
-
+      <h3 className="counter-number">{number}</h3>
       <h4 className="counter-title">{title}</h4>
       <p className="counter-text">{text}</p>
     </div>
@@ -100,21 +52,16 @@ function Counter() {
     <section className="counter-section">
       <div className="counter-bg counter-bg-1"></div>
       <div className="counter-bg counter-bg-2"></div>
-
       <div className="counter-container">
-       <div className="counter-heading">
- <h2>
-  Our <span>Achievements</span>
-</h2>
-
-<p>
-  Trusted by growing businesses.
-</p>
-</div>
-
+        <div className="counter-heading">
+          <h2>
+            What Dezora <span>Brings Together</span>
+          </h2>
+          <p>Services, training and global delivery from one team in Abohar.</p>
+        </div>
         <div className="counter-grid">
           {stats.map((item, index) => (
-            <CounterCard key={index} {...item} delay={index * 0.12} />
+            <CounterCard key={item.title} {...item} delay={index * 0.12} />
           ))}
         </div>
       </div>

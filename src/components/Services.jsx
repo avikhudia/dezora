@@ -110,7 +110,7 @@ const Services = () => {
       <span>SEO</span>
       <span>Google Ads</span>
       <span>SMM</span>
-      <span>GMB</span>
+      <span>Google Business Profile</span>
     </div>
 
     <Link to="/services/digital-marketing" className="dzsvc-link" aria-label="Explore Digital Marketing service">

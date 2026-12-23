@@ -95,8 +95,8 @@ function DigitalMarketing() {
                 </div>
 
                 <div className="wdx-float-card wdx-float-one">
-                  <strong>3.8x</strong>
-                  <span>Average ROAS</span>
+                  <strong>ROAS</strong>
+                  <span>Tracked by Campaign</span>
                 </div>
 
                 <div className="wdx-float-card wdx-float-two">
@@ -114,8 +114,8 @@ function DigitalMarketing() {
         <div className="container">
           <div className="wdx-stats-shell">
             <div className="wdx-stat">
-              <strong>3.8x</strong>
-              <span>Average Ad ROAS</span>
+              <strong>ROAS</strong>
+              <span>Tracked by Campaign</span>
             </div>
 
             <div className="wdx-stat">

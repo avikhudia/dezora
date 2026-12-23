@@ -1,4 +1,8 @@
-import React, { useEffect, useRef, useState } from "react";
+import React, { useEffect, useRef, useState, useSyncExternalStore } from "react";
+
+const subscribeNoop = () => () => {};
+const getClientMounted = () => true;
+const getServerMounted = () => false;
 import { Link } from "react-router-dom";
 import "./Course.css";
 import img1 from "../assets/web design.webp";
@@ -22,6 +26,7 @@ const PortfolioSlider = () => {
   const startPosRef = useRef(0);
   const hasMovedRef = useRef(false);
   const [isDragging, setIsDragging] = useState(false);
+  const mounted = useSyncExternalStore(subscribeNoop, getClientMounted, getServerMounted);
 
   const portfolioItems = [
     {
@@ -74,12 +79,15 @@ const PortfolioSlider = () => {
     },
   ];
 
-  // 3 sets for perfectly seamless infinite bidirectional looping
-  const loopItems = [...portfolioItems, ...portfolioItems, ...portfolioItems];
+  // Prerender only one set for crawlers; add loop copies after mount for the slider.
+  const loopItems = mounted
+    ? [...portfolioItems, ...portfolioItems, ...portfolioItems]
+    : portfolioItems;
 
   useEffect(() => {
+    if (!mounted) return undefined;
     const track = trackRef.current;
-    if (!track) return;
+    if (!track) return undefined;
 
     const updateMeasurements = () => {
       singleSetWidthRef.current = track.scrollWidth / 3;
@@ -152,7 +160,7 @@ const PortfolioSlider = () => {
       window.removeEventListener("mouseup", handleWindowMouseUp);
       cancelAnimationFrame(animationRef.current);
     };
-  }, []);
+  }, [mounted]);
 
   // Mouse Drag handlers
   const handleMouseDown = (e) => {
@@ -256,9 +264,9 @@ const PortfolioSlider = () => {
         >
           <div className="ps-track" ref={trackRef}>
             {loopItems.map((item, index) => (
-              <div className="ps-item" key={`${item.id}-${index}`}>
+              <div className="ps-item" key={`${item.id}-${index}`} aria-hidden={index >= portfolioItems.length}>
                 <div className="ps-card" onClick={handleCardClick}>
-                  <img src={item.image} alt={`${item.title} course at Dezora Tech Institute`} className="ps-image" width="1080" height="1080" loading="lazy" decoding="async" />
+                  <img src={item.image} alt={index >= portfolioItems.length ? "" : `${item.title} course at Dezora Tech Institute`} className="ps-image" width="1080" height="1080" loading="lazy" decoding="async" />
 
                   <div className="ps-visible">
                     {item.showLogo ? (
@@ -274,8 +282,8 @@ const PortfolioSlider = () => {
                     <span className="ps-badge">{item.category}</span>
                     <p className="ps-overlay-title">{item.title}</p>
                     <p>{item.description}</p>
-                    <Link to={item.link} onClick={handleCardClick} aria-label={`View ${item.title} course`}>
-                      View Course →
+                    <Link to={item.link} onClick={handleCardClick} aria-label={`View ${item.title} course`} tabIndex={index >= portfolioItems.length ? -1 : undefined}>
+                      View {item.title} Course →
                     </Link>
                   </div>
                 </div>

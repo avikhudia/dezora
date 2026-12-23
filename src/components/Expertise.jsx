@@ -12,8 +12,8 @@ const caseStudies = [
     image: img1,
     tags: ["Web Development", "React", "UI/UX"],
     stats: [
-      { value: "95%", label: "Client Satisfaction" },
-      { value: "3x", label: "More Leads" },
+      { value: "Custom", label: "Design & Development" },
+      { value: "SEO-ready", label: "Structure & Content" },
     ],
     theme: "warm",
   },
@@ -26,8 +26,8 @@ const caseStudies = [
     image: img2,
     tags: ["SEO", "Google Ads", "Marketing"],
     stats: [
-      { value: "250%", label: "Traffic Growth" },
-      { value: "4x", label: "Online Visibility" },
+      { value: "Monthly", label: "Performance Reporting" },
+      { value: "Local + Global", label: "Search Visibility" },
     ],
     theme: "cool",
   },
