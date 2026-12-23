@@ -135,3 +135,17 @@
     grid-template-columns: 1fr;
   }
 }
+
+.dz-home-inquiry { padding: 28px 0 56px; }
+.dz-home-inquiry-card {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 20px; padding: 28px; border-radius: 24px;
+  background: #0b0d10; color: #ffffff;
+}
+.dz-home-inquiry-card h2 { margin: 0 0 8px; font-size: 1.6rem; }
+.dz-home-inquiry-card p { margin: 0; color: #cfd6db; max-width: 560px; line-height: 1.7; }
+.dz-home-inquiry-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+@media (max-width: 640px) {
+  .dz-home-inquiry-card { padding: 22px; }
+  .dz-home-inquiry-actions a { width: 100%; text-align: center; }
+}

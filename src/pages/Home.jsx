@@ -9,13 +9,12 @@ import Expertise from "../components/Expertise";
 import LogoSlider from "../components/LogoSlider";
 import HowIt from "../components/HowIt";
 import Testimonial from "../components/Testimonial";
-import ProjectsGrid from "../components/ProjectsGrid";
 import FandQ from "../components/Fandq";
+import IndustriesTech from "../components/IndustriesTech";
 import {
-  BUSINESS_ADDRESS_DISPLAY,
-  BUSINESS_EMAIL,
   BUSINESS_PHONE_DISPLAY,
   BUSINESS_PHONE_TEL,
+  whatsAppLink,
 } from "../siteContact";
 import "./Home.css";
 
@@ -50,34 +49,23 @@ function Home() {
       <Counter />
       <HowIt />
       <Before />
-      <ProjectsGrid />
       <Course />
       <Expertise />
       <FandQ />
       <Testimonial />
       <LogoSlider />
-      <section className="dz-home-contact">
+      <IndustriesTech />
+      <section className="dz-home-inquiry">
         <div className="container">
-          <div className="dz-home-contact-card">
-            <div className="dz-home-contact-copy">
-              <p className="dz-home-kicker">Contact</p>
-              <h2>Talk to Dezora Technologies</h2>
-              <p>
-                Dezora Technologies, {BUSINESS_ADDRESS_DISPLAY}. Phone:{" "}
-                <a href={BUSINESS_PHONE_TEL}>{BUSINESS_PHONE_DISPLAY}</a>. Email:{" "}
-                <a href={`mailto:${BUSINESS_EMAIL}`}>{BUSINESS_EMAIL}</a>.
-              </p>
+          <div className="dz-home-inquiry-card">
+            <div>
+              <h2>Book a free demo or ask a question</h2>
+              <p>Planning a website, course or marketing campaign? Call or WhatsApp us, or send a message from the contact page.</p>
             </div>
-            <div className="dz-home-contact-actions">
-              <a href={BUSINESS_PHONE_TEL} className="dz-home-cta">
-                Call {BUSINESS_PHONE_DISPLAY}
-              </a>
-              <a href={`mailto:${BUSINESS_EMAIL}`} className="dz-home-cta dz-home-cta-secondary">
-                Email {BUSINESS_EMAIL}
-              </a>
-              <Link to="/contact" className="dz-home-cta" data-cta="Contact Dezora">
-                Get a Free Website Consultation
-              </Link>
+            <div className="dz-home-inquiry-actions">
+              <a href={BUSINESS_PHONE_TEL} className="dz-home-cta">Call {BUSINESS_PHONE_DISPLAY}</a>
+              <a href={whatsAppLink()} target="_blank" rel="noreferrer" className="dz-home-cta dz-home-cta-secondary">WhatsApp</a>
+              <Link to="/contact" className="dz-home-cta">Contact Page</Link>
             </div>
           </div>
         </div>

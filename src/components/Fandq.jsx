@@ -1,6 +1,5 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
-import EnquiryForm from "./EnquiryForm";
 import faqItems from "../faqItems";
 import "./Fandq.css";
 
@@ -198,12 +197,6 @@ function FandQ() {
             </div>
           </div>
         </div>
-        <EnquiryForm
-          kind="question"
-          topic="General question"
-          heading="Still have a question?"
-          intro="Send it here and the Dezora Technologies team will reply by email."
-        />
       </div>
     </section>
   );
