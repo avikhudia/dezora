@@ -39,6 +39,34 @@ const tools = [
       "Convert JPG, PNG and WebP images in bulk, resize them and download everything as a ZIP file.",
     href: `${TOOLS_ORIGIN}/image-converter.html`,
   },
+  {
+    name: "Passport Photo Print Sheet Maker",
+    category: "Photos",
+    description:
+      "Make a print-ready sheet of passport size photos on A4 or 4x6 paper, ready to print at home or in a shop.",
+    href: `${TOOLS_ORIGIN}/passport-photo-sheet.html`,
+  },
+  {
+    name: "Typing Test",
+    category: "Practice",
+    description:
+      "Check your typing speed and accuracy in a 1, 2 or 5 minute English typing test.",
+    href: `${TOOLS_ORIGIN}/typing-test.html`,
+  },
+  {
+    name: "Age Calculator",
+    category: "Calculators",
+    description:
+      "Calculate your exact age in years, months and days, and check age eligibility for government exams.",
+    href: `${TOOLS_ORIGIN}/age-calculator.html`,
+  },
+  {
+    name: "Resume Builder",
+    category: "Jobs",
+    description:
+      "Build a clean, professional resume for fresher jobs and download it as a PDF in minutes.",
+    href: `${TOOLS_ORIGIN}/resume-builder.html`,
+  },
 ];
 
 export default function OurSoftware() {

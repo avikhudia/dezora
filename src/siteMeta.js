@@ -204,7 +204,7 @@ const pages = {
   "/our-software": {
     title: "Our Software | Free Online Tools by Dezora Technologies",
     description:
-      "Free online tools by Dezora: PDF editor, PDF tools, QR code generator, exam photo resize and image converter. Fast, mobile-friendly and private.",
+      "Free online tools by Dezora: PDF editor, QR code generator, passport photo sheet, typing test, age calculator and resume builder. Fast and private.",
     softwareTools: true,
   },
   "/blog": {
@@ -468,6 +468,10 @@ export function resolvePageMeta(pathname) {
         ["Exam Photo & Signature Resize", "https://tools.dezoratechnologies.com/exam-photo-resize.html"],
         ["QR Code Generator", "https://tools.dezoratechnologies.com/google-review-qr.html"],
         ["Image Converter", "https://tools.dezoratechnologies.com/image-converter.html"],
+        ["Passport Photo Print Sheet Maker", "https://tools.dezoratechnologies.com/passport-photo-sheet.html"],
+        ["Typing Test", "https://tools.dezoratechnologies.com/typing-test.html"],
+        ["Age Calculator", "https://tools.dezoratechnologies.com/age-calculator.html"],
+        ["Resume Builder", "https://tools.dezoratechnologies.com/resume-builder.html"],
       ].map(([name, itemUrl], index) => ({
         "@type": "ListItem",
         position: index + 1,
