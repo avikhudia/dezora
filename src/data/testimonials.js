@@ -1,18 +1,18 @@
 // Testimonials / client reviews
 // ------------------------------
-// Avi: naya review add karne ke liye neeche list mein ek nayi entry jod do.
-// Har entry mein ye fields hain:
-//   name     - client ka naam
-//   role     - client ka role / company (jaise "Business Owner, ABC Traders")
-//   rating   - "5.0" jaisi rating string
-//   quote    - review ka text
-//   category - service ka naam bade aksharon mein (jaise "WEB DEVELOPMENT")
-//   link     - us service page ka link
-//   photo    - OPTIONAL: client ki photo ka path (jaise "/images/client.webp").
-//              Photo na ho to ye field chhod do, naam ke initials dikhenge.
-//   featured - true karne par card highlight hoga (ek samay par ek hi rakho)
-// id aur code agle number se badha do (jaise id: 5, code: "05").
-// Sirf asli client reviews hi yahan daalo.
+// Avi: to add a new review, add a new entry to the list below.
+// Each entry has these fields:
+//   name     - client name
+//   role     - client role / company (for example "Business Owner, ABC Traders")
+//   rating   - rating string such as "5.0"
+//   quote    - review text
+//   category - service name in capital letters (for example "WEB DEVELOPMENT")
+//   link     - link to that service page
+//   photo    - OPTIONAL: path to the client photo (for example "/images/client.webp").
+//              Without a photo, leave this field out; name initials will show.
+//   featured - true highlights the card (keep only one at a time)
+// Increase id and code to the next number (for example id: 5, code: "05").
+// Add only real client reviews here.
 
 export const testimonialsData = [
   {

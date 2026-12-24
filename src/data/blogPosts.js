@@ -157,51 +157,51 @@ export const blogPosts = [
   },
   {
     slug: "website-cost-abohar",
-    title: "Abohar Mein Website Banwane Ka Kharcha Kitna Hota Hai?",
+    title: "How Much Does a Website Cost in Abohar?",
     description:
-      "Abohar aur Punjab ke businesses ke liye website cost samjhein: landing page, business website, e-commerce, content, hosting aur maintenance mein kya-kya shamil hota hai.",
+      "What a website costs for businesses in Abohar and Punjab: landing page, business website, e-commerce, content, hosting and maintenance explained.",
     category: "Local Business",
     date: "2026-12-23",
     readingTime: "5 min read",
     intro:
-      "Abohar mein website ka kharcha sirf pages ki ginti par nahi hota. Design, content, online booking, payment, product upload aur Google par dikhne ki taiyari, sab price ko badalte hain. Isliye quote compare karne se pehle ye samajhna zaroori hai ki usmein shamil kya hai.",
+      "The cost of a website in Abohar does not depend only on the number of pages. Design, content, online booking, payments, product uploads and preparation to be found on Google all change the price. Before comparing quotes, it is important to understand exactly what each quote includes.",
     sections: [
       {
-        heading: "Teen common website types",
+        heading: "Three common website types",
         paragraphs: [
-          "Landing page ek service ya campaign ke liye hota hai. Business website mein home, about, services, gallery aur contact jaise pages hote hain. E-commerce website mein products, cart, payment aur order management bhi aata hai, isliye uska kaam aur testing zyada hota hai.",
-          "Dezora par website packages ki shuruaat current service page par di gayi hai. Final quote pages, features, content aur integrations dekh kar likhit mein diya jata hai.",
+          "A landing page is built for one service or campaign. A business website has pages such as home, about, services, gallery and contact. An e-commerce website also includes products, cart, payments and order management, so it needs more work and more testing.",
+          "Dezora website packages and their starting prices are listed on the service page. The final quote is given in writing after looking at the pages, features, content and integrations your business needs.",
         ],
       },
       {
-        heading: "Quote mein ye cheezein saaf poochho",
+        heading: "Ask these things clearly in every quote",
         list: [
-          "Kitne pages aur kitne alag design layouts milenge",
-          "Text aur photos kaun dega",
-          "WhatsApp, call button aur enquiry form shamil hai ya nahi",
-          "Mobile par website test hogi ya nahi",
-          "Basic SEO title, description aur sitemap shamil hai ya nahi",
-          "Domain, hosting aur maintenance ka kharcha alag hai ya nahi",
-          "Launch ke baad changes ka process kya hoga",
+          "How many pages and how many different design layouts are included",
+          "Who will provide the text and photos",
+          "Whether WhatsApp, call buttons and the enquiry form are included",
+          "Whether the website will be tested on mobile",
+          "Whether basic SEO titles, descriptions and a sitemap are included",
+          "Whether domain, hosting and maintenance cost extra",
+          "What the process for changes after launch will be",
         ],
       },
       {
-        heading: "Sirf website nahi, enquiry ka system banao",
+        heading: "Build an enquiry system, not just a website",
         paragraphs: [
-          "Clinic, school, restaurant, coaching institute ya local shop ke liye website ka kaam sirf online dikhna nahi hai. Customer ko service samajh aaye, price ya next step saaf ho, call ya WhatsApp ek tap mein ho aur Google Business Profile se website judi ho, tab website business ke kaam aati hai.",
+          "For a clinic, school, restaurant, coaching institute or local shop, a website should do more than exist online. Customers should understand the service, see a clear price or next step, call or message on WhatsApp in one tap, and reach the website from the Google Business Profile. That is when a website starts working for the business.",
         ],
       },
       {
-        heading: "Sasta quote hamesha sasta nahi hota",
+        heading: "A cheap quote is not always cheap",
         paragraphs: [
-          "Agar quote mein content, forms, mobile testing, SEO setup aur support shamil nahi hai, to baad mein alag kharcha pad sakta hai. Hamesha likhit scope lo aur kaam ko milestones mein check karo.",
+          "If a quote excludes content, forms, mobile testing, SEO setup and support, the extra cost appears later. Always take a written scope and check the work in milestones.",
         ],
       },
     ],
     related: [
       { href: "/services/web-development", label: "Website development in Abohar" },
       { href: "/services/seo-services", label: "SEO services in Abohar" },
-      { href: "/contact", label: "Website quote ke liye baat karein" },
+      { href: "/contact", label: "Talk to us about a website quote" },
     ],
   },
   {

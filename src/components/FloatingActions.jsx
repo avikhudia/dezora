@@ -47,7 +47,7 @@ const FloatingActions = () => {
         <span className="dz-float-tooltip">Chat with us</span>
       </a>
 
-      {/* Scroll to Top ("Top wala" button - directly below WhatsApp) */}
+      {/* Scroll to top button, directly below WhatsApp */}
       <button
         type="button"
         className={`dz-float-btn dz-float-top ${showScrollTop ? "is-visible" : ""}`}

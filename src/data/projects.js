@@ -1,20 +1,20 @@
 // Projects
 // --------
-// Avi: naya project add karne ke liye neeche list mein ek nayi entry jod do,
-// wo /projects page ke grid mein dikhega. Pehli 4 entries homepage par
-// hero ke neeche dikhti hain.
-// Har entry mein ye fields hain:
-//   title       - project ka naam
-//   category    - project ki type (jaise "Restaurant Website", "Mobile App")
-//   description - ek line mein project ke baare mein
-//   image       - project ki image. Nayi image src/assets mein rakho, upar
-//                 import karo, phir yahan use karo.
-//   link        - client ki website ka URL. Card par click karne se ye
-//                 naye tab mein khulega. Demo projects mein example.com
-//                 wala placeholder hai, use asli client URL se badal do.
+// Avi: to add a new project, add a new entry to the list below.
+// It will show in the /projects page grid. The first 4 entries show
+// on the homepage below the hero.
+// Each entry has these fields:
+//   title       - project name
+//   category    - project type (for example "Restaurant Website", "Mobile App")
+//   description - one line about the project
+//   image       - project image. Put a new image in src/assets, import
+//                 it above, then use it here.
+//   link        - client website URL. Clicking the card opens it in a
+//                 new tab. Demo projects use an example.com placeholder;
+//                 replace it with the real client URL.
 //
-// NOTE: Neeche "Demo Project" naam wali entries sirf jagah bharne ke liye
-// hain. Inhein apne asli projects ke naam, photo aur link se badal do.
+// NOTE: The "Demo Project" entries below are only placeholders.
+// Replace them with your real project names, photos and links.
 import stemoid from "../assets/stemoid.webp";
 import zavora from "../assets/zavora.webp";
 import winker from "../assets/smartmove.webp";

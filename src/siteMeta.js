@@ -201,6 +201,12 @@ const pages = {
     description:
       "See websites, apps, branding and marketing projects built by Dezora Technologies for businesses in India, USA, UK, Canada and Australia.",
   },
+  "/our-software": {
+    title: "Our Software | Free Online Tools by Dezora Technologies",
+    description:
+      "Free online tools by Dezora: PDF editor, PDF tools, QR code generator, exam photo resize and image converter. Fast, mobile-friendly and private.",
+    softwareTools: true,
+  },
   "/blog": {
     title: "Website, SEO & Digital Growth Guides | Dezora Insights",
     description:
@@ -225,9 +231,9 @@ const pages = {
     articleDate: "2026-12-23",
   },
   "/blog/website-cost-abohar": {
-    title: "Abohar Mein Website Banwane Ka Kharcha | Dezora",
+    title: "Website Cost in Abohar: What a Business Website Really Costs | Dezora",
     description:
-      "Abohar aur Punjab ke businesses ke liye website cost samjhein: landing page, business website, e-commerce, content, hosting aur maintenance.",
+      "What a website costs for businesses in Abohar and Punjab: landing page, business website, e-commerce, content, hosting and maintenance explained.",
     articleDate: "2026-12-23",
   },
   "/blog/ecommerce-website-cost-checklist": {
@@ -315,6 +321,7 @@ export const PRERENDER_ROUTES = [
   "/international/canada",
   "/international/australia",
   "/projects",
+  "/our-software",
   "/blog",
   "/blog/website-cost-usa-2027",
   "/blog/hire-web-developer-from-india-safely",
@@ -450,7 +457,32 @@ export function resolvePageMeta(pathname) {
   const faqs = faqSchema(canonicalPath);
   if (faqs) graph.push(faqs);
 
-  if (page.courseName) {
+  if (page.softwareTools) {
+    graph.push({
+      "@type": "ItemList",
+      name: "Free online tools by Dezora Technologies",
+      url,
+      itemListElement: [
+        ["PDF Editor", "https://tools.dezoratechnologies.com/pdf-editor.html"],
+        ["PDF Tools", "https://tools.dezoratechnologies.com/sarkari-document-pdf.html"],
+        ["Exam Photo & Signature Resize", "https://tools.dezoratechnologies.com/exam-photo-resize.html"],
+        ["QR Code Generator", "https://tools.dezoratechnologies.com/google-review-qr.html"],
+        ["Image Converter", "https://tools.dezoratechnologies.com/image-converter.html"],
+      ].map(([name, itemUrl], index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        item: {
+          "@type": "SoftwareApplication",
+          name,
+          url: itemUrl,
+          applicationCategory: "UtilitiesApplication",
+          operatingSystem: "Any",
+          offers: { "@type": "Offer", price: "0", priceCurrency: "INR" },
+          publisher: { "@id": `${SITE_ORIGIN}/#organization` },
+        },
+      })),
+    });
+  } else if (page.courseName) {
     graph.push({
       "@type": "Course",
       name: page.courseName,

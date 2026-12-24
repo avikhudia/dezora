@@ -1,5 +1,5 @@
 import React from "react";
-// import "./About.css"; // Agar CSS file banayi hai toh
+// import "./About.css"; // if a CSS file is created
 import AboutHero from "../components/About Us/AboutHero";
 import OurAbout from "../components/OurAbout";
 import Co from "../components/About Us/Co";

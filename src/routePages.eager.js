@@ -27,6 +27,7 @@ import AppDevelopmentCourse from "./components/Course page/AppDevelopmentCourse"
 import { InternationalHub, CountryPage } from "./pages/International";
 import { BlogHub, BlogPost } from "./pages/Blog";
 import Projects from "./pages/Projects";
+import OurSoftware from "./pages/OurSoftware";
 
 export {
   AboutUs,
@@ -60,6 +61,7 @@ export {
   BlogHub,
   BlogPost,
   Projects,
+  OurSoftware,
 };
 
 export async function preloadRoute() {}
