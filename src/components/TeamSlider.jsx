@@ -22,7 +22,9 @@ function circularOffset(index, active, total) {
 export default function TeamSlider() {
   const [active, setActive] = useState(0);
   const [paused, setPaused] = useState(false);
+  const [inView, setInView] = useState(true);
   const touchStartX = useRef(null);
+  const stageRef = useRef(null);
   const total = teamMembers.length;
 
   const move = useCallback(
@@ -30,12 +32,24 @@ export default function TeamSlider() {
     [total],
   );
 
+  // Section screen par na ho to auto-slide band: peeche lag nahi hoga
   useEffect(() => {
-    if (paused || typeof window === "undefined") return undefined;
+    if (typeof window === "undefined" || !stageRef.current) return undefined;
+    if (!("IntersectionObserver" in window)) return undefined;
+    const observer = new window.IntersectionObserver(
+      ([entry]) => setInView(entry.isIntersecting),
+      { rootMargin: "120px" },
+    );
+    observer.observe(stageRef.current);
+    return () => observer.disconnect();
+  }, []);
+
+  useEffect(() => {
+    if (paused || !inView || typeof window === "undefined") return undefined;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return undefined;
     const timer = window.setInterval(() => move(1), 2000);
     return () => window.clearInterval(timer);
-  }, [move, paused]);
+  }, [move, paused, inView]);
 
   const cards = useMemo(
     () =>
@@ -73,6 +87,7 @@ export default function TeamSlider() {
         </div>
 
         <div
+          ref={stageRef}
           className="dz-team-stage"
           role="region"
           aria-roledescription="carousel"
@@ -94,11 +109,16 @@ export default function TeamSlider() {
         >
           {cards.map(({ member, index, offset }) => {
             const isActive = offset === 0;
+            const absOffset = Math.abs(offset);
+            // Sirf dikhne wale card (center ke aas-paas 4) paint honge,
+            // baaki hidden rahenge taaki blur/shadow/image ka bojh na pade
+            const isFar = absOffset > 4;
+            const isNear = absOffset <= 2;
             return (
               <button
                 type="button"
                 key={`${member.name}-${index}`}
-                className={`dz-team-card${isActive ? " is-active" : ""}`}
+                className={`dz-team-card${isActive ? " is-active" : ""}${isNear ? " is-near" : ""}${isFar ? " is-far" : ""}`}
                 style={{
                   "--offset": offset,
                   "--abs-offset": Math.abs(offset),
@@ -108,10 +128,20 @@ export default function TeamSlider() {
                 onClick={() => setActive(index)}
                 aria-label={`${member.name}, ${member.role}${isActive ? ", currently shown" : ", show this team member"}`}
                 aria-current={isActive ? "true" : undefined}
-                tabIndex={Math.abs(offset) <= 2 ? 0 : -1}
+                tabIndex={absOffset <= 2 ? 0 : -1}
+                aria-hidden={isFar || undefined}
               >
-                {member.photo ? (
-                  <img src={member.photo} alt={member.name} className="dz-team-photo" loading="lazy" />
+                {member.photo && !isFar ? (
+                  <img
+                    src={member.photo}
+                    alt={member.name}
+                    className="dz-team-photo"
+                    width={320}
+                    height={440}
+                    loading="lazy"
+                    decoding="async"
+                    draggable={false}
+                  />
                 ) : (
                   <span className="dz-team-avatar" aria-hidden="true">
                     {initials(member.name)}

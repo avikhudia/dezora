@@ -66,23 +66,36 @@
   background: #0b0d10;
   color: #ffffff;
   text-align: left;
-  box-shadow: 0 24px 60px rgba(11, 13, 16, 0.14);
+  /* Shadow sirf paas wale cards par, door walon par band (lag kam) */
+  box-shadow: none;
   cursor: pointer;
   opacity: calc(1 - var(--abs-offset) * 0.13);
   transform:
-    translate(-50%, -50%)
+    translate3d(-50%, -50%, 0)
     translateX(calc(var(--offset) * var(--spacing)))
     translateZ(calc(var(--abs-offset) * -72px))
     rotateY(calc(var(--offset) * -9deg))
     scale(calc(1 - var(--abs-offset) * 0.065));
-  transform-style: preserve-3d;
-  transition: transform 650ms cubic-bezier(0.22, 1, 0.36, 1), opacity 650ms ease, box-shadow 650ms ease;
+  /* Shadow transition nahi: har slide par repaint ka bojh padta tha */
+  transition: transform 550ms cubic-bezier(0.22, 1, 0.36, 1), opacity 550ms ease;
+}
+
+/* GPU par sirf dikhne wale paas ke card rahenge */
+.dz-team-card.is-near {
+  will-change: transform;
+  box-shadow: 0 18px 42px rgba(11, 13, 16, 0.13);
 }
 
 .dz-team-card.is-active {
   border-color: rgba(11, 13, 16, 0.22);
-  box-shadow: 0 34px 80px rgba(11, 13, 16, 0.22);
+  box-shadow: 0 30px 70px rgba(11, 13, 16, 0.2);
   cursor: default;
+}
+
+/* Jo card dikh hi nahi rahe, wo paint bhi nahi honge */
+.dz-team-card.is-far {
+  visibility: hidden;
+  pointer-events: none;
 }
 
 .dz-team-card:focus-visible {
@@ -132,7 +145,9 @@
   object-fit: cover;
 }
 
-/* Text ke peeche transparent + blur (glass) hissa */
+/* Text ke peeche transparent hissa. Blur sirf center card par hai,
+   side walon par band hai (13 card ka blur hi lag ki sabse badi wajah tha),
+   wahan background thoda gehra hai taaki text waisa hi saaf padha jaye */
 .dz-team-meta {
   position: relative;
   z-index: 1;
@@ -143,9 +158,13 @@
   padding: 14px 16px;
   border: 1px solid rgba(255, 255, 255, 0.18);
   border-radius: 18px;
+  background: rgba(11, 13, 16, 0.55);
+}
+
+.dz-team-card.is-active .dz-team-meta {
   background: rgba(11, 13, 16, 0.38);
-  -webkit-backdrop-filter: blur(10px) saturate(1.2);
-  backdrop-filter: blur(10px) saturate(1.2);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
 }
 
 .dz-team-name,
