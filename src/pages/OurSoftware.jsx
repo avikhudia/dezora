@@ -67,6 +67,13 @@ const tools = [
       "Build a clean, professional resume for fresher jobs and download it as a PDF in minutes.",
     href: `${TOOLS_ORIGIN}/resume-builder.html`,
   },
+  {
+    name: "Quotation Maker",
+    category: "Business",
+    description:
+      "Create a professional quotation or estimate with GST, discount and totals, and download it as a PDF.",
+    href: `${TOOLS_ORIGIN}/quotation-maker.html`,
+  },
 ];
 
 export default function OurSoftware() {

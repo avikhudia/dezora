@@ -204,7 +204,7 @@ const pages = {
   "/our-software": {
     title: "Our Software | Free Online Tools by Dezora Technologies",
     description:
-      "Free online tools by Dezora: PDF editor, QR code generator, passport photo sheet, typing test, age calculator and resume builder. Fast and private.",
+      "Free online tools by Dezora: PDF editor, QR code generator, passport photo sheet, typing test, resume builder and quotation maker with GST.",
     softwareTools: true,
   },
   "/blog": {
@@ -472,6 +472,7 @@ export function resolvePageMeta(pathname) {
         ["Typing Test", "https://tools.dezoratechnologies.com/typing-test.html"],
         ["Age Calculator", "https://tools.dezoratechnologies.com/age-calculator.html"],
         ["Resume Builder", "https://tools.dezoratechnologies.com/resume-builder.html"],
+        ["Quotation Maker", "https://tools.dezoratechnologies.com/quotation-maker.html"],
       ].map(([name, itemUrl], index) => ({
         "@type": "ListItem",
         position: index + 1,
