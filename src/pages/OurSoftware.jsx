@@ -74,6 +74,20 @@ const tools = [
       "Create a professional quotation or estimate with GST, discount and totals, and download it as a PDF.",
     href: `${TOOLS_ORIGIN}/quotation-maker.html`,
   },
+  {
+    name: "Background Remover",
+    category: "Photos",
+    description:
+      "Remove the background from any photo and add colours, gradients, design backgrounds or a photo frame. Download a transparent PNG.",
+    href: `${TOOLS_ORIGIN}/background-remover.html`,
+  },
+  {
+    name: "Object Remover",
+    category: "Photos",
+    description:
+      "Paint over any unwanted object or person in your photo and remove it, so the photo looks neat and clean.",
+    href: `${TOOLS_ORIGIN}/object-remover.html`,
+  },
 ];
 
 export default function OurSoftware() {
