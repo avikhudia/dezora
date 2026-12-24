@@ -96,7 +96,7 @@ const AboutHero = () => {
           margin: 0 auto;
           display: flex;
           justify-content: center;
-          align-items: center;
+          align-items: flex-end;
         }
 
         .we-text {
@@ -138,7 +138,7 @@ const AboutHero = () => {
 
         .we-creative-badge {
           position: absolute;
-          top: 57%;
+          top: 40%;
           left: 50%;
           transform: translate(-50%, -50%);
           width: 175px;
