@@ -33,7 +33,7 @@ export default function TeamSlider() {
   useEffect(() => {
     if (paused || typeof window === "undefined") return undefined;
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return undefined;
-    const timer = window.setInterval(() => move(1), 3600);
+    const timer = window.setInterval(() => move(1), 2000);
     return () => window.clearInterval(timer);
   }, [move, paused]);
 
@@ -117,9 +117,11 @@ export default function TeamSlider() {
                     {initials(member.name)}
                   </span>
                 )}
-                <span className="dz-team-name">{member.name}</span>
-                <span className="dz-team-role">{member.role}</span>
-                <span className="dz-team-focus">{member.focus}</span>
+                <span className="dz-team-meta">
+                  <span className="dz-team-name">{member.name}</span>
+                  <span className="dz-team-role">{member.role}</span>
+                  <span className="dz-team-focus">{member.focus}</span>
+                </span>
               </button>
             );
           })}
