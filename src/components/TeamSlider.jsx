@@ -110,15 +110,14 @@ export default function TeamSlider() {
           {cards.map(({ member, index, offset }) => {
             const isActive = offset === 0;
             const absOffset = Math.abs(offset);
-            // Sirf dikhne wale card (center ke aas-paas 4) paint honge,
-            // baaki hidden rahenge taaki blur/shadow/image ka bojh na pade
-            const isFar = absOffset > 4;
+            // Saare 13 member ek saath dikhenge, koi card chhupa nahi hoga.
+            // Lag ke liye blur/shadow/will-change sirf center ke paas walon par hai
             const isNear = absOffset <= 2;
             return (
               <button
                 type="button"
                 key={`${member.name}-${index}`}
-                className={`dz-team-card${isActive ? " is-active" : ""}${isNear ? " is-near" : ""}${isFar ? " is-far" : ""}`}
+                className={`dz-team-card${isActive ? " is-active" : ""}${isNear ? " is-near" : ""}`}
                 style={{
                   "--offset": offset,
                   "--abs-offset": Math.abs(offset),
@@ -129,9 +128,8 @@ export default function TeamSlider() {
                 aria-label={`${member.name}, ${member.role}${isActive ? ", currently shown" : ", show this team member"}`}
                 aria-current={isActive ? "true" : undefined}
                 tabIndex={absOffset <= 2 ? 0 : -1}
-                aria-hidden={isFar || undefined}
               >
-                {member.photo && !isFar ? (
+                {member.photo ? (
                   <img
                     src={member.photo}
                     alt={member.name}

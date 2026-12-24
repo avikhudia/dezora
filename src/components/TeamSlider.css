@@ -48,7 +48,9 @@
 }
 
 .dz-team-card {
-  --spacing: clamp(42px, 7.2vw, 96px);
+  /* Spacing itni rakhi hai ki 13 ke 13 card (6 idhar, center, 6 udhar)
+     screen ke andar aa jayein, koi card kata/chhupa na ho */
+  --spacing: clamp(44px, 5vw, 66px);
   position: absolute;
   top: 50%;
   left: 50%;
@@ -69,13 +71,13 @@
   /* Shadow sirf paas wale cards par, door walon par band (lag kam) */
   box-shadow: none;
   cursor: pointer;
-  opacity: calc(1 - var(--abs-offset) * 0.13);
+  opacity: calc(1 - var(--abs-offset) * 0.09);
   transform:
     translate3d(-50%, -50%, 0)
     translateX(calc(var(--offset) * var(--spacing)))
-    translateZ(calc(var(--abs-offset) * -72px))
-    rotateY(calc(var(--offset) * -9deg))
-    scale(calc(1 - var(--abs-offset) * 0.065));
+    translateZ(calc(var(--abs-offset) * -55px))
+    rotateY(calc(var(--offset) * -7deg))
+    scale(calc(1 - var(--abs-offset) * 0.055));
   /* Shadow transition nahi: har slide par repaint ka bojh padta tha */
   transition: transform 550ms cubic-bezier(0.22, 1, 0.36, 1), opacity 550ms ease;
 }
@@ -90,12 +92,6 @@
   border-color: rgba(11, 13, 16, 0.22);
   box-shadow: 0 30px 70px rgba(11, 13, 16, 0.2);
   cursor: default;
-}
-
-/* Jo card dikh hi nahi rahe, wo paint bhi nahi honge */
-.dz-team-card.is-far {
-  visibility: hidden;
-  pointer-events: none;
 }
 
 .dz-team-card:focus-visible {
@@ -154,6 +150,8 @@
   display: flex;
   width: 100%;
   flex-direction: column;
+  align-items: center;
+  text-align: center;
   gap: 3px;
   padding: 14px 16px;
   border: 1px solid rgba(255, 255, 255, 0.18);
@@ -234,8 +232,9 @@
   }
 
   .dz-team-card {
-    --spacing: clamp(34px, 11vw, 48px);
-    width: min(258px, 72vw);
+    /* Mobile par bhi 13 ke 13 card screen ke andar */
+    --spacing: clamp(17px, 5vw, 26px);
+    width: min(240px, 58vw);
     min-height: 392px;
     padding: 20px 18px;
     border-radius: 24px;
