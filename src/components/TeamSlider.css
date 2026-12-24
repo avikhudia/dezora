@@ -5,6 +5,13 @@
   color: #0b0d10;
 }
 
+/* Section poori screen ki chaudai lega: aam .container 1200px par rok deta
+   tha, isliye peeche wale members sikude hue dikhte the */
+.dz-team .container {
+  width: 100%;
+  max-width: none;
+}
+
 .dz-team-heading {
   max-width: 760px;
   margin: 0 auto 18px;
@@ -35,7 +42,8 @@
 
 .dz-team-stage {
   position: relative;
-  height: clamp(430px, 52vw, 540px);
+  width: 100%;
+  height: clamp(500px, 56vw, 610px);
   margin-top: 12px;
   perspective: 1200px;
   outline: none;
@@ -48,15 +56,17 @@
 }
 
 .dz-team-card {
-  /* Spacing itni rakhi hai ki 13 ke 13 card (6 idhar, center, 6 udhar)
-     screen ke andar aa jayein, koi card kata/chhupa na ho */
-  --spacing: clamp(44px, 5vw, 66px);
+  /* Spacing chaudi rakhi hai taaki 13 ke 13 card (6 idhar, center, 6 udhar)
+     poori screen mein khule dikhen, peeche wale bhi saaf nazar aayein,
+     phir bhi koi card screen se kata na ho */
+  --spacing: clamp(46px, 6.2vw, 120px);
+  --scale-step: 0.04;
   position: absolute;
   top: 50%;
   left: 50%;
   display: flex;
-  width: clamp(240px, 28vw, 320px);
-  min-height: clamp(360px, 42vw, 440px);
+  width: clamp(260px, 26vw, 380px);
+  min-height: clamp(400px, 44vw, 500px);
   flex-direction: column;
   align-items: flex-start;
   justify-content: flex-end;
@@ -71,13 +81,13 @@
   /* Shadow sirf paas wale cards par, door walon par band (lag kam) */
   box-shadow: none;
   cursor: pointer;
-  opacity: calc(1 - var(--abs-offset) * 0.09);
+  opacity: calc(1 - var(--abs-offset) * 0.07);
   transform:
     translate3d(-50%, -50%, 0)
     translateX(calc(var(--offset) * var(--spacing)))
-    translateZ(calc(var(--abs-offset) * -55px))
-    rotateY(calc(var(--offset) * -7deg))
-    scale(calc(1 - var(--abs-offset) * 0.055));
+    translateZ(calc(var(--abs-offset) * -45px))
+    rotateY(calc(var(--offset) * -6deg))
+    scale(calc(1 - var(--abs-offset) * var(--scale-step)));
   /* Shadow transition nahi: har slide par repaint ka bojh padta tha */
   transition: transform 550ms cubic-bezier(0.22, 1, 0.36, 1), opacity 550ms ease;
 }
@@ -228,14 +238,15 @@
 
 @media (max-width: 767px) {
   .dz-team-stage {
-    height: 460px;
+    height: 500px;
   }
 
   .dz-team-card {
-    /* Mobile par bhi 13 ke 13 card screen ke andar */
-    --spacing: clamp(17px, 5vw, 26px);
-    width: min(240px, 58vw);
-    min-height: 392px;
+    /* Mobile par bhi 13 ke 13 card screen ke andar, kata koi na ho */
+    --spacing: clamp(16px, 4.9vw, 26px);
+    --scale-step: 0.055;
+    width: min(248px, 59vw);
+    min-height: 420px;
     padding: 20px 18px;
     border-radius: 24px;
   }
