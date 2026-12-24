@@ -129,7 +129,7 @@ function App() {
             <Route path="/privacy-policy" element={<FadeRouteShell><PrivacyPolicy /></FadeRouteShell>} />
             <Route path="/terms-conditions" element={<FadeRouteShell><TermsConditions /></FadeRouteShell>} />
             <Route path="/support" element={<FadeRouteShell><Support /></FadeRouteShell>} />
-            <Route path="/admin/*" element={<FadeRouteShell><Admin /></FadeRouteShell>} />
+            <Route path="/admin/*" element={<Admin />} />
 
             <Route path="/services/web-development" element={<FadeRouteShell><WebDevelopment /></FadeRouteShell>} />
             <Route path="/services/web-design" element={<FadeRouteShell><WebDesign /></FadeRouteShell>} />
