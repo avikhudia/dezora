@@ -432,7 +432,7 @@ const Testimonial = () => {
 
           <div className="dztest-trust-divider"></div>
 
-          <Link to="/contact" className="dztest-cta">
+          <Link to="/contact#contact-form" className="dztest-cta">
             <span>Build Your Story</span>
             <i className="bi bi-arrow-up-right"></i>
           </Link>

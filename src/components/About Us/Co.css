@@ -137,7 +137,7 @@
 .founder-name {
     position: absolute;
     z-index: 5;
-    font-family: "Playfair Display", serif;
+    font-family: "Poppins", sans-serif;
     font-style: italic;
     font-size: 25px;
     color: #373737;
@@ -257,7 +257,7 @@
     fill: #ffffff;
 
     font-family:
-        "Inter",
+        "Poppins",
         "Arial",
         sans-serif;
 

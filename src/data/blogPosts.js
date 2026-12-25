@@ -157,14 +157,14 @@ export const blogPosts = [
   },
   {
     slug: "website-cost-abohar",
-    title: "How Much Does a Website Cost in Abohar?",
+    title: "How Much Does a Website Cost?",
     description:
-      "What a website costs for businesses in Abohar and Punjab: landing page, business website, e-commerce, content, hosting and maintenance explained.",
+      "What a website costs for businesses: landing page, business website, e-commerce, content, hosting and maintenance explained.",
     category: "Local Business",
     date: "2026-12-23",
     readingTime: "5 min read",
     intro:
-      "The cost of a website in Abohar does not depend only on the number of pages. Design, content, online booking, payments, product uploads and preparation to be found on Google all change the price. Before comparing quotes, it is important to understand exactly what each quote includes.",
+      "The cost of a website does not depend only on the number of pages. Design, content, online booking, payments, product uploads and preparation to be found on Google all change the price. Before comparing quotes, it is important to understand exactly what each quote includes.",
     sections: [
       {
         heading: "Three common website types",
@@ -199,8 +199,8 @@ export const blogPosts = [
       },
     ],
     related: [
-      { href: "/services/web-development", label: "Website development in Abohar" },
-      { href: "/services/seo-services", label: "SEO services in Abohar" },
+      { href: "/services/web-development", label: "Website development" },
+      { href: "/services/seo-services", label: "SEO services" },
       { href: "/contact", label: "Talk to us about a website quote" },
     ],
   },

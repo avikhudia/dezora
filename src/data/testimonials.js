@@ -1,6 +1,6 @@
 // Testimonials / client reviews
 // ------------------------------
-// Avi: to add a new review, add a new entry to the list below.
+// To add a new review, add a new entry to the list below.
 // Each entry has these fields:
 //   name     - client name
 //   role     - client role / company (for example "Business Owner, ABC Traders")

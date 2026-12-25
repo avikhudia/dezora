@@ -65,11 +65,11 @@ function VideoEditingCourse() {
             </div>
 
             <h1 className="dz-course-title">
-              Video Editing Course in Abohar
+              Video Editing Course
             </h1>
 
             <p className="dz-course-desc">
-              Learn video editing for reels, YouTube and ads in Abohar. Topics include cutting and pacing, transitions, colour correction, audio, captions and basic motion graphics, using Premiere Pro, After Effects, DaVinci Resolve and CapCut. Projects include a reel, a YouTube video and a promo ad. Duration is about 3–6 months. Contact us for current batch timings and fees.
+              Learn video editing for reels, YouTube and ads with us. Topics include cutting and pacing, transitions, colour correction, audio, captions and basic motion graphics, using Premiere Pro, After Effects, DaVinci Resolve and CapCut. Projects include a reel, a YouTube video and a promo ad. Duration is about 3–6 months. Contact us for current batch timings and fees.
             </p>
 
             <div className="dz-course-meta-tags">
@@ -88,7 +88,7 @@ function VideoEditingCourse() {
             </div>
 
             <div className="dz-hero-cta-group">
-              <Link to="/contact" className="dz-btn-primary">
+              <Link to="#contact-form" className="dz-btn-primary">
                 <span>Enroll Now</span>
                 <div className="arrow-circle"><i className="bi bi-arrow-up-right"></i></div>
               </Link>
@@ -249,12 +249,12 @@ function VideoEditingCourse() {
             Join hundreds of video editors who launched successful freelance and
             creator careers at Dezora Technologies.
           </p>
-          <Link to="/contact" className="dz-btn-primary">
+          <Link to="#contact-form" className="dz-btn-primary">
             <span>Book Free Demo Class</span>
             <div className="arrow-circle"><i className="bi bi-arrow-up-right"></i></div>
           </Link>
           <div className="dz-enroll-stamp">
-            DEZORA TECHNOLOGIES • ABOHAR, PUNJAB • CALL +91 78378 78383
+            DEZORA TECHNOLOGIES • CALL +91 78378 78383
           </div>
         </div>
       </div>

@@ -14,14 +14,14 @@ const Hero = () => {
 
         <div className="container">
           <div className="hero-content">
-            <span className="hero-tag">Based in Abohar, Punjab · Working worldwide</span>
+            <span className="hero-tag">Working worldwide</span>
 
             <h1 className="hero-title">
               Websites, Software & Marketing for Businesses Worldwide
             </h1>
 
             <p className="hero-desc">
-              Dezora Technologies helps businesses in Abohar, across India and around the world
+              Dezora Technologies helps businesses across India and around the world
               grow online with fast websites, SEO, Google Ads and custom software. Clear pricing,
               written scope and direct communication with the team doing the work. We also run a
               tech training institute where students learn web development, digital marketing,
@@ -31,7 +31,7 @@ const Hero = () => {
             <div className="hero-btn-box">
               <div className="hero-buttons">
                 <Link
-                  to="/contact"
+                  to="/contact#contact-form"
                   className="hero-btn"
                   data-cta="Get a Free Website Consultation"
                 >
@@ -40,7 +40,7 @@ const Hero = () => {
                 </Link>
 
                 <Link
-                  to="/contact"
+                  to="/contact#contact-form"
                   className="hero-arrow"
                   aria-label="Get a Free Website Consultation"
                   data-cta="Get a Free Website Consultation"

@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from "react";
-import { FaWhatsapp, FaArrowUp } from "react-icons/fa";
-import { whatsAppLink } from "../siteContact";
+import { FaWhatsapp, FaArrowUp, FaPhoneAlt } from "react-icons/fa";
+import { BUSINESS_PHONE_DISPLAY, BUSINESS_PHONE_TEL, whatsAppLink } from "../siteContact";
 import "./FloatingActions.css";
 
 const FloatingActions = () => {
@@ -32,6 +32,17 @@ const FloatingActions = () => {
 
   return (
     <>
+      {/* Call Button */}
+      <a
+        href={BUSINESS_PHONE_TEL}
+        className="dz-float-btn dz-float-call"
+        aria-label={`Call Dezora Technologies on ${BUSINESS_PHONE_DISPLAY}`}
+        title={`Call ${BUSINESS_PHONE_DISPLAY}`}
+      >
+        <FaPhoneAlt className="dz-float-icon dz-call-icon" />
+        <span className="dz-float-tooltip">Call {BUSINESS_PHONE_DISPLAY}</span>
+      </a>
+
       {/* WhatsApp Button (Upper Position with Breathing Glow & Contained Ripple) */}
       <a
         href={whatsAppLink()}

@@ -102,6 +102,7 @@ li {
     aspect-ratio: 1;
   }
 
+  .dz-float-call,
   .dz-float-wa,
   .dz-float-top {
     right: 12px;

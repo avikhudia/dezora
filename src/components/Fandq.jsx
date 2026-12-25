@@ -36,7 +36,7 @@ function FandQ() {
               <div className="dzfaq-top-side">
                 <p>
                   Answers about website development, SEO, digital marketing,
-                  courses and custom software in Abohar.
+                  courses and custom software with us.
                 </p>
 
                 <div className="dzfaq-availability">
@@ -54,7 +54,7 @@ function FandQ() {
               <div className="dzfaq-panel">
                 <div className="dzfaq-panel-top">
                   <div className="dzfaq-panel-label">
-                    <span>DEZORA</span>
+                    <span>DEZORA</span>{" "}
                     SUPPORT CENTER
                   </div>
 
@@ -78,7 +78,7 @@ function FandQ() {
                   <small>HAVE A QUESTION?</small>
 
                   <h3>
-                    Get Expert
+                    Get Expert{" "}
                     <span>Guidance.</span>
                   </h3>
 
@@ -121,7 +121,7 @@ function FandQ() {
                     </div>
                   </div>
 
-                  <Link to="/contact" className="dzfaq-panel-btn" aria-label="Contact Support">
+                  <Link to="/contact#contact-form" className="dzfaq-panel-btn" aria-label="Contact Support">
                     <i className="bi bi-arrow-up-right"></i>
                   </Link>
                 </div>

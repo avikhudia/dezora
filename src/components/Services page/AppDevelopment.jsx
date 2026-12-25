@@ -37,7 +37,7 @@ function AppDevelopment() {
               </div>
 
               <h1>
-                Mobile App Development Company in Abohar
+                Mobile App Development Company
               </h1>
 
               <p className="wdx-hero-copy">
@@ -305,7 +305,7 @@ function AppDevelopment() {
                 </div>
                 <h3>React Native Apps</h3>
                 <p>
-                  Modern Javascript and Typescript mobile applications sharing
+                  Modern JavaScript and TypeScript mobile applications sharing
                   code modules seamlessly with your existing React web apps.
                 </p>
                 <a href="#pricing">
@@ -551,7 +551,7 @@ function AppDevelopment() {
                   <li><i className="bi bi-check2"></i>Store submission guidance</li>
                 </ul>
 
-                <a href="/contact" className="wdx-price-btn">
+                <a href="#contact-form" className="wdx-price-btn">
                   Start Mobile MVP
                   <i className="bi bi-arrow-up-right"></i>
                 </a>
@@ -581,7 +581,7 @@ function AppDevelopment() {
                   <li><i className="bi bi-check2"></i>3 Months post-launch support</li>
                 </ul>
 
-                <a href="/contact" className="wdx-price-btn">
+                <a href="#contact-form" className="wdx-price-btn">
                   Choose Full Production
                   <i className="bi bi-arrow-up-right"></i>
                 </a>
@@ -610,7 +610,7 @@ function AppDevelopment() {
                   <li><i className="bi bi-check2"></i>Dedicated engineering squad & SLA</li>
                 </ul>
 
-                <a href="/contact" className="wdx-price-btn">
+                <a href="#contact-form" className="wdx-price-btn">
                   Request Custom Quote
                   <i className="bi bi-arrow-up-right"></i>
                 </a>
@@ -745,7 +745,7 @@ function AppDevelopment() {
                   requirements. We’ll outline a clear engineering roadmap for you.
                 </p>
 
-                <a href="/contact" className="wdx-primary-btn">
+                <a href="#contact-form" className="wdx-primary-btn">
                   Start Mobile App Project
                   <i className="bi bi-arrow-up-right"></i>
                 </a>

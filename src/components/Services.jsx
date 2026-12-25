@@ -462,7 +462,7 @@ const Services = () => {
 </p>
 
 
-              <Link to="/contact" className="dzsvc-main-cta">
+              <Link to="/contact#contact-form" className="dzsvc-main-cta">
 
                 <span>
                   Start a Conversation
@@ -516,7 +516,7 @@ const Services = () => {
 
   </div>
 
-  <Link to="/contact" className="dzsvc-bottom-btn">
+  <Link to="/contact#contact-form" className="dzsvc-bottom-btn">
 
     Get Free Consultation
 

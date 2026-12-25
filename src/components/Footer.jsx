@@ -254,7 +254,7 @@ const Footer = () => {
                 aria-label="View Dezora Technologies location on Google Maps"
               >
                 <FaMapMarkerAlt className="dz-contact-icon" />
-                <span>South Avenue, Street No. 5, Abohar, Punjab - 152116</span>
+                <span>South Avenue, Street No. 5 - 152116</span>
               </a>
             </div>
           </div>

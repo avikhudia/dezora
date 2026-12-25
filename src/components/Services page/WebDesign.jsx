@@ -37,7 +37,7 @@ function WebDesign() {
               </div>
 
               <h1>
-                Website Design Services in Abohar
+                Website Design Services
               </h1>
 
               <p className="wdx-hero-copy">
@@ -547,7 +547,7 @@ function WebDesign() {
                   <li><i className="bi bi-check2"></i>2 revision cycles</li>
                 </ul>
 
-                <a href="/contact" className="wdx-price-btn">
+                <a href="#contact-form" className="wdx-price-btn">
                   Start Design
                   <i className="bi bi-arrow-up-right"></i>
                 </a>
@@ -577,7 +577,7 @@ function WebDesign() {
                   <li><i className="bi bi-check2"></i>Developer handoff support</li>
                 </ul>
 
-                <a href="/contact" className="wdx-price-btn">
+                <a href="#contact-form" className="wdx-price-btn">
                   Choose Complete
                   <i className="bi bi-arrow-up-right"></i>
                 </a>
@@ -606,7 +606,7 @@ function WebDesign() {
                   <li><i className="bi bi-check2"></i>Dedicated design sprint support</li>
                 </ul>
 
-                <a href="/contact" className="wdx-price-btn">
+                <a href="#contact-form" className="wdx-price-btn">
                   Request Quote
                   <i className="bi bi-arrow-up-right"></i>
                 </a>
@@ -750,7 +750,7 @@ function WebDesign() {
                   goals with us. We'll craft a custom design proposal for you.
                 </p>
 
-                <a href="/contact" className="wdx-primary-btn">
+                <a href="#contact-form" className="wdx-primary-btn">
                   Start Your Web Design
                   <i className="bi bi-arrow-up-right"></i>
                 </a>

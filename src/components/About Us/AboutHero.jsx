@@ -7,7 +7,7 @@ const AboutHero = () => {
     <>
       <style>{`
         .we-are-section {
-          --wa-orange: #ff5a00;
+          --wa-orange: #242a2f;
           --wa-black: #050505;
           --wa-bg: #f8f6f2;
 
@@ -112,7 +112,7 @@ const AboutHero = () => {
           z-index: 1;
           display: block;
           margin: 0;
-          font-family: Inter, Arial, sans-serif;
+          font-family: Poppins, Arial, sans-serif;
           font-size: clamp(64px, 9vw, 112px);
           font-weight: 900;
           line-height: .84;
@@ -148,7 +148,7 @@ const AboutHero = () => {
           display: flex;
           align-items: center;
           justify-content: center;
-          background: linear-gradient(135deg, #ff5a00, #d90429);
+          background: linear-gradient(135deg, #242a2f, #0b0d10);
           border: 4px solid #ffffff;
           box-shadow:
             0 16px 45px rgba(0, 0, 0, 0.20),
@@ -186,7 +186,7 @@ const AboutHero = () => {
 
         .we-badge-svg-text {
           fill: #ffffff;
-          font-family: Inter, Arial, sans-serif;
+          font-family: Poppins, Arial, sans-serif;
           font-size: 7.8px;
           font-weight: 750;
           letter-spacing: 1.8px;
@@ -639,6 +639,48 @@ const AboutHero = () => {
           }
         }
 
+
+        /* Mobile: stacked, centred, no overlap */
+        @media (max-width: 767px) {
+          .we-wrapper {
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-start;
+            min-height: 0;
+            padding: 110px 16px 28px;
+            gap: 18px;
+          }
+          .we-text { order: 1; }
+          .we-text .line1, .we-text .line2 {
+            font-size: clamp(54px, 17vw, 84px);
+            line-height: .9;
+            letter-spacing: -0.03em;
+            text-align: center;
+          }
+          .we-creative-badge {
+            order: 2;
+            position: relative;
+            top: auto; left: auto;
+            transform: none;
+            width: 132px; height: 132px;
+            margin: 2px auto;
+          }
+          .we-creative-badge:hover { transform: scale(1.03); }
+          .info-card.left-card, .info-card.right-card {
+            order: 3;
+            position: relative;
+            top: auto; bottom: auto; left: auto; right: auto;
+            transform: none;
+            width: min(100%, 340px);
+            min-width: 0; max-width: 340px;
+            justify-content: center;
+          }
+          .info-card.left-card:hover, .info-card.right-card:hover { transform: translateY(-3px); }
+        }
+        @media (max-width: 360px) {
+          .we-text .line1, .we-text .line2 { font-size: 56px; }
+          .we-creative-badge { width: 116px; height: 116px; }
+        }
         @keyframes waFloatLeft {
           0%, 100% {
             transform: rotate(-9deg) translateY(0);
@@ -750,7 +792,7 @@ const AboutHero = () => {
       </section>
       <section className="about-seo-heading">
         <div className="container">
-          <h1>About Dezora Technologies: Websites, Marketing and Tech Training in Abohar</h1>
+          <h1>About Dezora Technologies: Websites, Marketing and Tech Training</h1>
         </div>
       </section>
     </>

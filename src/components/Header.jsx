@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { Link, useNavigate, useLocation } from "react-router-dom";
 import "./Header.css";
 import logo from "../assets/dezora-logo.webp";
+import { BUSINESS_PHONE_DISPLAY, BUSINESS_PHONE_TEL } from "../siteContact";
 
 const menuData = [
   {
@@ -80,7 +81,13 @@ function Header() {
   const closeMenu = () => {
     setIsMenuOpen(false);
     setOpenDropdown(null);
+    if (document.activeElement instanceof HTMLElement) {
+      document.activeElement.blur();
+    }
+    document.body.classList.add("dz-dropdown-suppressed");
+    window.setTimeout(() => document.body.classList.remove("dz-dropdown-suppressed"), 700);
   };
+
 
   const handleBookSession = (e) => {
     if (e) e.preventDefault();
@@ -211,6 +218,15 @@ function Header() {
             </button>
           </li>
         </ul>
+
+        <a
+          href={BUSINESS_PHONE_TEL}
+          className="dezora-header-call"
+          aria-label={`Call Dezora Technologies on ${BUSINESS_PHONE_DISPLAY}`}
+        >
+          <i className="bi bi-telephone-fill" aria-hidden="true"></i>
+          <span>{BUSINESS_PHONE_DISPLAY}</span>
+        </a>
 
         <button
           type="button"

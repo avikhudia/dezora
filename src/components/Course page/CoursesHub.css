@@ -18,7 +18,7 @@
 .dz-course-page-wrapper {
   background-color: var(--ch-light);
   color: var(--ch-text-dark);
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: "Poppins", -apple-system, BlinkMacSystemFont, sans-serif;
   overflow-x: hidden;
   min-height: 100vh;
 }

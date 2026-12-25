@@ -11,7 +11,7 @@
   --dz-border: rgba(15, 18, 22, 0.08);
   --dz-text-main: #171a1d;
   --dz-text-muted: #6f777c;
-  --dz-font: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --dz-font: "Poppins", -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 }
 
 .dz-course-page-wrapper {

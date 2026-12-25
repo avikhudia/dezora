@@ -247,7 +247,7 @@ const PortfolioSlider = () => {
         <div className="course-heading">
           <h2 className="course-text">Learn Skills at Dezora Tech Institute</h2>
           <p className="course-ph">
-            Join hands-on courses in Abohar: Web Development, Digital Marketing, Graphic Design,
+            Join hands-on courses: Web Development, Digital Marketing, Graphic Design,
             Video Editing, UI/UX, App Development, Basic Computer and Typing. Learn by building
             real projects, with guidance from trainers who have more than 5 years of industry experience.
           </p>
@@ -282,8 +282,8 @@ const PortfolioSlider = () => {
                     <span className="ps-badge">{item.category}</span>
                     <p className="ps-overlay-title">{item.title}</p>
                     <p>{item.description}</p>
-                    <Link to={item.link} onClick={handleCardClick} aria-label={`View ${item.title} course`} tabIndex={index >= portfolioItems.length ? -1 : undefined}>
-                      View {item.title} Course →
+                    <Link to={item.link} onClick={handleCardClick} aria-label={`View ${item.title.replace(/ Course$/, "")} course`} tabIndex={index >= portfolioItems.length ? -1 : undefined}>
+                      View {item.title.replace(/ Course$/, "")} Course →
                     </Link>
                   </div>
                 </div>

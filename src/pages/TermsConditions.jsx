@@ -34,7 +34,7 @@ const TermsConditions = () => {
               <i className="bi bi-shield-check" /> Legally Binding Agreement
             </span>
             <span className="dz-legal-meta-item">
-              <i className="bi bi-geo-alt" /> Abohar, Punjab, India
+              <i className="bi bi-geo-alt" /> India
             </span>
           </div>
         </div>
@@ -368,7 +368,7 @@ const TermsConditions = () => {
                 </div>
                 <div>
                   <span style={{ color: "#5c656a" }}>Location: </span>
-                  <strong style={{ color: "#171a1d" }}>South Avenue, Street No. 5, Abohar, Punjab - 152116</strong>
+                  <strong style={{ color: "#171a1d" }}>South Avenue, Street No. 5 - 152116</strong>
                 </div>
               </div>
               <p style={{ marginTop: "16px", fontSize: "14px", color: "#5c656a", fontStyle: "italic" }}>
@@ -389,7 +389,7 @@ const TermsConditions = () => {
                 </p>
               </div>
               <div className="dz-legal-bottom-banner-actions">
-                <Link to="/contact" className="dz-legal-btn dz-legal-btn-primary">
+                <Link to="/contact#contact-form" className="dz-legal-btn dz-legal-btn-primary">
                   <span>Contact Business Office</span>
                   <i className="bi bi-arrow-up-right" />
                 </Link>

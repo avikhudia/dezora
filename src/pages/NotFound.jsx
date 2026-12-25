@@ -15,7 +15,7 @@ export default function NotFound() {
           <Link to="/">Home</Link>
           <a href="/#services">Services</a>
           <Link to="/courses">Courses</Link>
-          <Link to="/contact">Contact</Link>
+          <Link to="/contact#contact-form">Contact</Link>
         </nav>
       </div>
     </section>

@@ -50,7 +50,7 @@ export default function IndustriesTech() {
 
         <div className="dz-indtech-cta">
           <Link to="/projects" className="dz-indtech-btn">See Our Projects</Link>
-          <Link to="/contact" className="dz-indtech-btn dz-indtech-btn-light">
+          <Link to="/contact#contact-form" className="dz-indtech-btn dz-indtech-btn-light">
             Get a Free Quote
           </Link>
         </div>

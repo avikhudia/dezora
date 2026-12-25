@@ -403,3 +403,8 @@
         max-width: 150px;
     }
 }
+.dezora-header-call{display:inline-flex;align-items:center;gap:8px;margin-left:auto;margin-right:14px;color:#0b0d10!important;font-weight:750;font-size:14.5px;text-decoration:none;white-space:nowrap}
+.dezora-header-call i{font-size:15px}
+.dezora-header-call:hover{color:#3f474c!important}
+@media(max-width:991px){.dezora-header-call{margin-right:10px}.dezora-header-call span{display:none}.dezora-header-call i{font-size:19px}}
+body.dz-dropdown-suppressed .dezora-mega-vault{opacity:0!important;visibility:hidden!important;pointer-events:none!important}

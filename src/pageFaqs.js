@@ -2,14 +2,14 @@ export const homeFaqs = [
   {
     id: "dzFaqOne",
     number: "01",
-    question: "Which services does Dezora Technologies offer in Abohar?",
+    question: "Which services does Dezora Technologies offer?",
     answer:
       "We offer website development, web design, SEO, digital marketing, UI/UX design, app development, graphic design, video editing and custom software.",
   },
   {
     id: "dzFaqTwo",
     number: "02",
-    question: "Do you offer computer and digital marketing courses in Abohar?",
+    question: "Do you offer computer and digital marketing courses?",
     answer:
       "Yes. We run courses in web development, digital marketing, graphic design, video editing, UI/UX, app development, basic computer and typing. Contact us for batch timings and fees.",
   },
@@ -57,12 +57,12 @@ export const aboutFaqs = [
   {
     title: "Where is Dezora Technologies located?",
     content:
-      "We are based at South Avenue, Street No. 5, Abohar, Punjab 152116. You can visit, call or message us for a website, marketing or course enquiry.",
+      "We are based at South Avenue, Street No. 5, 152116. You can visit, call or message us for a website, marketing or course enquiry.",
   },
   {
     title: "Who leads the company?",
     content:
-      "Dezora Technologies was founded by Avinash Khudia and Narinder Yadav, who lead client work and practical training.",
+      "The Dezora Technologies leadership team leads client work and practical training.",
   },
 ];
 

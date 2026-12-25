@@ -65,11 +65,11 @@ function TypingCourse() {
             </div>
 
             <h1 className="dz-course-title">
-              Typing Course in Abohar: English and Hindi
+              Typing Course: English and Hindi
             </h1>
 
             <p className="dz-course-desc">
-              Improve your typing speed and accuracy in Abohar. Topics include keyboard basics, speed and accuracy drills, English typing, Hindi typing and exam-style practice tests. Useful for government exam typing tests, office jobs and data entry. Duration is about 1–3 months. Contact us for current batch timings and fees.
+              Improve your typing speed and accuracy with us. Topics include keyboard basics, speed and accuracy drills, English typing, Hindi typing and exam-style practice tests. Useful for government exam typing tests, office jobs and data entry. Duration is about 1–3 months. Contact us for current batch timings and fees.
             </p>
 
             <div className="dz-course-meta-tags">
@@ -88,7 +88,7 @@ function TypingCourse() {
             </div>
 
             <div className="dz-hero-cta-group">
-              <Link to="/contact" className="dz-btn-primary">
+              <Link to="#contact-form" className="dz-btn-primary">
                 <span>Enroll Now</span>
                 <div className="arrow-circle"><i className="bi bi-arrow-up-right"></i></div>
               </Link>
@@ -249,12 +249,12 @@ function TypingCourse() {
             Clear your government exam typing test or increase your workplace
             productivity with daily lab training at Dezora Technologies.
           </p>
-          <Link to="/contact" className="dz-btn-primary">
+          <Link to="#contact-form" className="dz-btn-primary">
             <span>Book Free Demo Class</span>
             <div className="arrow-circle"><i className="bi bi-arrow-up-right"></i></div>
           </Link>
           <div className="dz-enroll-stamp">
-            DEZORA TECHNOLOGIES • ABOHAR, PUNJAB • CALL +91 78378 78383
+            DEZORA TECHNOLOGIES • CALL +91 78378 78383
           </div>
         </div>
       </div>

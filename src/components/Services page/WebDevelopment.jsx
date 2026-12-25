@@ -37,7 +37,7 @@ function WebDevelopment() {
               </div>
 
               <h1>
-                Website Development Company in Abohar
+                Website Development Company
               </h1>
 
               <p className="wdx-hero-copy">
@@ -550,7 +550,7 @@ function WebDevelopment() {
                   <li><i className="bi bi-check2"></i>Social links</li>
                 </ul>
 
-                <a href="/contact" className="wdx-price-btn">
+                <a href="#contact-form" className="wdx-price-btn">
                   Start Project
                   <i className="bi bi-arrow-up-right"></i>
                 </a>
@@ -580,7 +580,7 @@ function WebDevelopment() {
                   <li><i className="bi bi-check2"></i>Speed optimization</li>
                 </ul>
 
-                <a href="/contact" className="wdx-price-btn">
+                <a href="#contact-form" className="wdx-price-btn">
                   Choose Growth
                   <i className="bi bi-arrow-up-right"></i>
                 </a>
@@ -609,7 +609,7 @@ function WebDevelopment() {
                   <li><i className="bi bi-check2"></i>API possibilities</li>
                 </ul>
 
-                <a href="/contact" className="wdx-price-btn">
+                <a href="#contact-form" className="wdx-price-btn">
                   Request Quote
                   <i className="bi bi-arrow-up-right"></i>
                 </a>
@@ -754,7 +754,7 @@ function WebDevelopment() {
                   a suitable direction for your project.
                 </p>
 
-                <a href="/contact" className="wdx-primary-btn">
+                <a href="#contact-form" className="wdx-primary-btn">
                   Discuss Your Project
                   <i className="bi bi-arrow-up-right"></i>
                 </a>

@@ -24,7 +24,7 @@ const Contactmeet = () => {
 
       <div className="col-lg-7">
         <h1>
-          Contact With Dezora
+          Contact Dezora Technologies
         </h1>
       </div>
 

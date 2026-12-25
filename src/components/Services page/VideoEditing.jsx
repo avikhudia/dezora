@@ -37,7 +37,7 @@ function VideoEditing() {
               </div>
 
               <h1>
-                Video Editing Services in Abohar
+                Video Editing Services
               </h1>
 
               <p className="wdx-hero-copy">
@@ -551,7 +551,7 @@ function VideoEditing() {
                   <li><i className="bi bi-check2"></i>48-hour delivery per batch</li>
                 </ul>
 
-                <a href="/contact" className="wdx-price-btn">
+                <a href="#contact-form" className="wdx-price-btn">
                   Start Reels Pack
                   <i className="bi bi-arrow-up-right"></i>
                 </a>
@@ -581,7 +581,7 @@ function VideoEditing() {
                   <li><i className="bi bi-check2"></i>Dedicated editor & WhatsApp channel</li>
                 </ul>
 
-                <a href="/contact" className="wdx-price-btn">
+                <a href="#contact-form" className="wdx-price-btn">
                   Choose Growth Retainer
                   <i className="bi bi-arrow-up-right"></i>
                 </a>
@@ -610,7 +610,7 @@ function VideoEditing() {
                   <li><i className="bi bi-check2"></i>Full broadcast commercial license</li>
                 </ul>
 
-                <a href="/contact" className="wdx-price-btn">
+                <a href="#contact-form" className="wdx-price-btn">
                   Request Commercial
                   <i className="bi bi-arrow-up-right"></i>
                 </a>
@@ -754,7 +754,7 @@ function VideoEditing() {
                   goals. We’ll deliver a high-impact edit that captivates your audience.
                 </p>
 
-                <a href="/contact" className="wdx-primary-btn">
+                <a href="#contact-form" className="wdx-primary-btn">
                   Start Video Project
                   <i className="bi bi-arrow-up-right"></i>
                 </a>

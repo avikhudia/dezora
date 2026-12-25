@@ -23,7 +23,31 @@
 }
 
 /* =========================================================
-   1. WHATSAPP BUTTON (Upper Position)
+   1. CALL BUTTON (Top Position)
+========================================================= */
+.dz-float-call {
+  right: 22px;
+  bottom: 144px;
+  width: 50px;
+  height: 50px;
+  z-index: 99999;
+  background: #0f1318;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  box-shadow: 0 8px 24px rgba(11, 13, 16, 0.36);
+}
+
+.dz-float-call:hover {
+  transform: scale(1.08);
+  color: #68df82;
+}
+
+.dz-call-icon {
+  font-size: 20px;
+}
+
+/* =========================================================
+   2. WHATSAPP BUTTON (Upper Position)
 ========================================================= */
 .dz-float-wa {
   right: 22px;
@@ -195,6 +219,13 @@
    RESPONSIVE DESIGN (Mobile & Tablet)
 ========================================================= */
 @media (max-width: 768px) {
+  .dz-float-call {
+    right: 16px;
+    bottom: 132px;
+    width: 46px;
+    height: 46px;
+  }
+
   .dz-float-wa {
     right: 16px;
     bottom: 74px;
@@ -223,6 +254,13 @@
 }
 
 @media (max-width: 480px) {
+  .dz-float-call {
+    right: 14px;
+    bottom: 124px;
+    width: 44px;
+    height: 44px;
+  }
+
   .dz-float-wa {
     right: 14px;
     bottom: 68px;

@@ -551,7 +551,7 @@ function Software() {
                   <li><i className="bi bi-check2"></i>Cloud hosting setup included</li>
                 </ul>
 
-                <a href="/contact" className="wdx-price-btn">
+                <a href="#contact-form" className="wdx-price-btn">
                   Start Automation Tool
                   <i className="bi bi-arrow-up-right"></i>
                 </a>
@@ -581,7 +581,7 @@ function Software() {
                   <li><i className="bi bi-check2"></i>3 Months dedicated maintenance support</li>
                 </ul>
 
-                <a href="/contact" className="wdx-price-btn">
+                <a href="#contact-form" className="wdx-price-btn">
                   Choose Core Platform
                   <i className="bi bi-arrow-up-right"></i>
                 </a>
@@ -610,7 +610,7 @@ function Software() {
                   <li><i className="bi bi-check2"></i>Ongoing CI/CD maintenance contract</li>
                 </ul>
 
-                <a href="/contact" className="wdx-price-btn">
+                <a href="#contact-form" className="wdx-price-btn">
                   Request Custom Quote
                   <i className="bi bi-arrow-up-right"></i>
                 </a>
@@ -745,7 +745,7 @@ function Software() {
                   features. We’ll architect an engineering proposal for you.
                 </p>
 
-                <a href="/contact" className="wdx-primary-btn">
+                <a href="#contact-form" className="wdx-primary-btn">
                   Start Software Project
                   <i className="bi bi-arrow-up-right"></i>
                 </a>

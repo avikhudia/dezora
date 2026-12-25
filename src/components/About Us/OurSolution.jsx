@@ -28,7 +28,7 @@ const DztSuccessSection = () => {
                 DEZORA TECHNOLOGIES
               </span>
 
-              <h3>Digital Growth Hub</h3>
+              <h3>Digital Growth</h3>
             </div>
 
             <div className="dzt-top-icon">
@@ -271,7 +271,7 @@ const DztSuccessSection = () => {
             </div>
 
             <Link
-              to="/contact"
+              to="/contact#contact-form"
               className="dzt-circle-btn"
               aria-label="Contact Dezora Technologies"
             >

@@ -24,7 +24,7 @@ const OurAbout = () => {
               <div className="dzabout-main-image">
                 <img
                   src="/images/about-team.svg"
-                  alt="Dezora Technologies team working on websites and training in Abohar"
+                  alt="Dezora Technologies team working on websites and training"
                   width="800"
                   height="600"
                   loading="lazy"
@@ -117,7 +117,7 @@ const OurAbout = () => {
 
 <p className="dzabout-lead">
   Dezora Technologies is a web development, digital marketing and tech training company
-  based in Abohar, Punjab. We started with a simple goal: help local businesses get found
+  based in India. We started with a simple goal: help local businesses get found
   online and help students learn skills that lead to real work. We build websites and apps,
   run SEO and Google Ads campaigns, design brands and create videos for businesses.
   Alongside this, our institute trains students in web development, digital marketing,
@@ -128,7 +128,7 @@ const OurAbout = () => {
   Students work on real projects, not only slides.
 </p>
 <p>
-  <Link to="/contact" data-cta="Talk to our team">Talk to our team about your website or course.</Link>
+  <Link to="/contact#contact-form" data-cta="Talk to our team">Talk to our team about your website or course.</Link>
 </p>
 
               <div className="dzabout-metrics">

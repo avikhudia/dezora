@@ -49,12 +49,12 @@ export function InternationalHub() {
           <p className="dz-global-kicker">Dezora Technologies · Based in India, working worldwide</p>
           <h1>Websites, software and marketing for businesses worldwide</h1>
           <p>
-            Dezora is based in Abohar, Punjab, and works with clients remotely across
+            Dezora is based in India and works with clients remotely across
             time zones. Lower operating costs mean honest starting prices, while direct
             communication means you speak with the team designing and building your project.
           </p>
           <div className="dz-global-actions">
-            <Link className="dz-global-btn" to="/contact">Book a free consultation</Link>
+            <Link className="dz-global-btn" to="/contact#contact-form">Book a free consultation</Link>
             <Link className="dz-global-btn-secondary" to="/blog/hire-web-developer-from-india-safely">
               How to hire safely from India
             </Link>
@@ -102,7 +102,7 @@ export function CountryPage({ slug }) {
           <h1>Website development for {country.adjective} businesses, built in India</h1>
           <p>{country.audience}</p>
           <div className="dz-global-actions">
-            <Link className="dz-global-btn" to="/contact">Request a written quote</Link>
+            <Link className="dz-global-btn" to="/contact#contact-form">Request a written quote</Link>
             <Link className="dz-global-btn-secondary" to="/services/web-development">
               Explore website development
             </Link>
@@ -125,7 +125,7 @@ export function CountryPage({ slug }) {
                 <h3>{name}</h3>
                 <p className="dz-price">{price}</p>
                 <p>{text}</p>
-                <Link to="/contact">Discuss this package →</Link>
+                <Link to="/contact#contact-form">Discuss this package →</Link>
               </article>
             ))}
           </div>

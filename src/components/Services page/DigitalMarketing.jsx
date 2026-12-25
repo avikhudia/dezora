@@ -37,7 +37,7 @@ function DigitalMarketing() {
               </div>
 
               <h1>
-                Digital Marketing Services in Abohar
+                Digital Marketing Services
               </h1>
 
               <p className="wdx-hero-copy">
@@ -551,7 +551,7 @@ function DigitalMarketing() {
                   <li><i className="bi bi-check2"></i>Monthly performance report</li>
                 </ul>
 
-                <a href="/contact" className="wdx-price-btn">
+                <a href="#contact-form" className="wdx-price-btn">
                   Start Growth
                   <i className="bi bi-arrow-up-right"></i>
                 </a>
@@ -581,7 +581,7 @@ function DigitalMarketing() {
                   <li><i className="bi bi-check2"></i>Weekly analytics & ROAS reporting</li>
                 </ul>
 
-                <a href="/contact" className="wdx-price-btn">
+                <a href="#contact-form" className="wdx-price-btn">
                   Choose Scale
                   <i className="bi bi-arrow-up-right"></i>
                 </a>
@@ -610,7 +610,7 @@ function DigitalMarketing() {
                   <li><i className="bi bi-check2"></i>Custom CRM & pipeline integration</li>
                 </ul>
 
-                <a href="/contact" className="wdx-price-btn">
+                <a href="#contact-form" className="wdx-price-btn">
                   Request Quote
                   <i className="bi bi-arrow-up-right"></i>
                 </a>
@@ -754,7 +754,7 @@ function DigitalMarketing() {
                   goals. We’ll perform a complimentary marketing audit for you.
                 </p>
 
-                <a href="/contact" className="wdx-primary-btn">
+                <a href="#contact-form" className="wdx-primary-btn">
                   Start Marketing Growth
                   <i className="bi bi-arrow-up-right"></i>
                 </a>

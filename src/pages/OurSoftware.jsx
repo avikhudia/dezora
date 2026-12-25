@@ -50,7 +50,7 @@ const tools = [
     name: "Typing Test",
     category: "Practice",
     description:
-      "Check your typing speed and accuracy in a 1, 2 or 5 minute English typing test.",
+      "Check your typing speed and accuracy in English, Hindi and Punjabi with a 1, 2 or 5 minute typing test.",
     href: `${TOOLS_ORIGIN}/typing-test.html`,
   },
   {
@@ -154,7 +154,7 @@ export default function OurSoftware() {
           <p className="dz-software-note">
             Need a tool or software built for your own business?{" "}
             <a href="/services/software">See our custom software service</a> or{" "}
-            <a href="/contact">talk to us</a>.
+            <a href="/contact#contact-form">talk to us</a>.
           </p>
         </div>
       </section>

@@ -65,11 +65,11 @@ function AppDevelopmentCourse() {
             </div>
 
             <h1 className="dz-course-title">
-              App Development Course in Abohar
+              App Development Course
             </h1>
 
             <p className="dz-course-desc">
-              Learn Android and cross-platform app development in Abohar with real projects and trainer support. Topics include programming basics, Flutter, React Native, app UI, APIs, databases and publishing. The main project is a working app ready for the Play Store. Duration is about 3–6 months. Contact us for current batch timings and fees.
+              Learn Android and cross-platform app development with us with real projects and trainer support. Topics include programming basics, Flutter, React Native, app UI, APIs, databases and publishing. The main project is a working app ready for the Play Store. Duration is about 3–6 months. Contact us for current batch timings and fees.
             </p>
 
             <div className="dz-course-meta-tags">
@@ -88,7 +88,7 @@ function AppDevelopmentCourse() {
             </div>
 
             <div className="dz-hero-cta-group">
-              <Link to="/contact" className="dz-btn-primary">
+              <Link to="#contact-form" className="dz-btn-primary">
                 <span>Enroll Now</span>
                 <div className="arrow-circle"><i className="bi bi-arrow-up-right"></i></div>
               </Link>
@@ -249,12 +249,12 @@ function AppDevelopmentCourse() {
             Turn your app ideas into real downloadable products on the Google
             Play Store and Apple App Store with Dezora Technologies.
           </p>
-          <Link to="/contact" className="dz-btn-primary">
+          <Link to="#contact-form" className="dz-btn-primary">
             <span>Book Free Demo Class</span>
             <div className="arrow-circle"><i className="bi bi-arrow-up-right"></i></div>
           </Link>
           <div className="dz-enroll-stamp">
-            DEZORA TECHNOLOGIES • ABOHAR, PUNJAB • CALL +91 78378 78383
+            DEZORA TECHNOLOGIES • CALL +91 78378 78383
           </div>
         </div>
       </div>

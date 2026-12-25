@@ -11,7 +11,7 @@ export default function RelatedLinks() {
     <section className="dz-related" aria-labelledby="dz-related-title">
       <div className="container">
         <h2 id="dz-related-title">Related pages</h2>
-        <p>Continue with a matching course, another service, or a conversation with our Abohar team.</p>
+        <p>Continue with a matching course, another service, or a conversation with our team.</p>
         <div className="dz-related-links">
           {related.course && <Link to={related.course.href}>{related.course.label}</Link>}
           {related.service && <Link to={related.service.href}>{related.service.label}</Link>}
@@ -19,7 +19,7 @@ export default function RelatedLinks() {
           {related.services?.map((item) => (
             <Link key={item.href} to={item.href}>{item.label}</Link>
           ))}
-          <Link to="/contact" data-cta="Contact Dezora">Contact Dezora Technologies</Link>
+          <Link to="/contact#contact-form" data-cta="Contact Dezora">Contact Dezora Technologies</Link>
         </div>
       </div>
     </section>

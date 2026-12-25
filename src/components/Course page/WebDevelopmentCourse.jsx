@@ -65,7 +65,7 @@ function WebDevelopmentCourse() {
             </div>
 
             <h1 className="dz-course-title">
-              Web Development Course in Abohar
+              Web Development Course
             </h1>
 
             <p className="dz-course-desc">
@@ -88,7 +88,7 @@ function WebDevelopmentCourse() {
             </div>
 
             <div className="dz-hero-cta-group">
-              <Link to="/contact" className="dz-btn-primary">
+              <Link to="#contact-form" className="dz-btn-primary">
                 <span>Enroll Now</span>
                 <div className="arrow-circle"><i className="bi bi-arrow-up-right"></i></div>
               </Link>
@@ -249,12 +249,12 @@ function WebDevelopmentCourse() {
             Join hundreds of successful students who transformed their careers with
             hands-on practical training at Dezora Technologies.
           </p>
-          <Link to="/contact" className="dz-btn-primary">
+          <Link to="#contact-form" className="dz-btn-primary">
             <span>Book Free Demo Class</span>
             <div className="arrow-circle"><i className="bi bi-arrow-up-right"></i></div>
           </Link>
           <div className="dz-enroll-stamp">
-            DEZORA TECHNOLOGIES • ABOHAR, PUNJAB • CALL +91 78378 78383
+            DEZORA TECHNOLOGIES • CALL +91 78378 78383
           </div>
         </div>
       </div>

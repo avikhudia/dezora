@@ -545,9 +545,10 @@ function UIUXDesigning() {
                   <li><i className="bi bi-check2"></i>Low-fidelity wireframes</li>
                   <li><i className="bi bi-check2"></i>Key friction point analysis</li>
                   <li><i className="bi bi-check2"></i>Actionable UX report</li>
+                  <li><i className="bi bi-check2"></i>Report walkthrough call</li>
                 </ul>
 
-                <a href="/contact" className="wdx-price-btn">
+                <a href="#contact-form" className="wdx-price-btn">
                   Start UX Audit
                   <i className="bi bi-arrow-up-right"></i>
                 </a>
@@ -577,7 +578,7 @@ function UIUXDesigning() {
                   <li><i className="bi bi-check2"></i>Developer handoff & documentation</li>
                 </ul>
 
-                <a href="/contact" className="wdx-price-btn">
+                <a href="#contact-form" className="wdx-price-btn">
                   Choose Product UI
                   <i className="bi bi-arrow-up-right"></i>
                 </a>
@@ -606,7 +607,7 @@ function UIUXDesigning() {
                   <li><i className="bi bi-check2"></i>Ongoing sprint collaboration</li>
                 </ul>
 
-                <a href="/contact" className="wdx-price-btn">
+                <a href="#contact-form" className="wdx-price-btn">
                   Request Quote
                   <i className="bi bi-arrow-up-right"></i>
                 </a>
@@ -750,7 +751,7 @@ function UIUXDesigning() {
                   we bring clarity, beauty, and engagement to your interface.
                 </p>
 
-                <a href="/contact" className="wdx-primary-btn">
+                <a href="#contact-form" className="wdx-primary-btn">
                   Discuss Your Product
                   <i className="bi bi-arrow-up-right"></i>
                 </a>

@@ -281,14 +281,14 @@ const Co = () => {
         ================================== */}
         <div className="founders-intro px-2">
   <p>
-    <strong>Dezora Technologies</strong> was founded by <strong>Avinash Khudia</strong> and <strong>Narinder Yadav</strong>, two passionate digital professionals with over <strong>5 years of industry experience</strong>. Together, we have helped businesses build a strong online presence through <strong>website development, custom software development, SEO, Google Ads, social media marketing, graphic design, video editing, branding, and digital marketing solutions</strong>. Along with delivering professional IT services, we are committed to empowering students through practical technology training and helping businesses achieve sustainable digital growth with innovative, reliable, and result-driven solutions.
+    <strong>Dezora Technologies</strong> was founded by a team of passionate digital professionals with over <strong>5 years of industry experience</strong>. We have helped businesses build a strong online presence through <strong>website development, custom software development, SEO, Google Ads, social media marketing, graphic design, video editing, branding, and digital marketing solutions</strong>. Along with delivering professional IT services, we are committed to empowering students through practical technology training and helping businesses achieve sustainable digital growth with innovative, reliable, and result-driven solutions.
   </p>
 </div>
 
         <div className="founders-visual" aria-hidden="false">
           <div className="visual-panel"></div>
           <div className="founder-person founder-left">
-            <img src="/images/founder-avinash.svg" alt="Avinash Khudia, Founder and CEO of Dezora Technologies" width="280" height="360" loading="lazy" decoding="async" />
+            <img src="/images/founder-avinash.svg" alt="Founder and CEO of Dezora Technologies" width="280" height="360" loading="lazy" decoding="async" />
           </div>
           <div className="founder-person founder-right">
             <img src="/images/founder-narinder.svg" alt="Narinder Yadav, Co-Founder of Dezora Technologies" width="280" height="360" loading="lazy" decoding="async" />
@@ -335,11 +335,11 @@ const Co = () => {
               THE FOUNDER
             </span>
 
-            <h3>Avinash Khudia</h3>
+            <h3>Dezora Technologies</h3>
 
             <p>
-              <strong>Avinash Khudia</strong> is the <strong>Founder &amp; CEO</strong> of <strong>Dezora Technologies</strong>.
-              With over <strong>5 years of professional experience</strong>, he leads the company with expertise in <strong>Website Development, Custom Software Development, SEO, Google Ads, Digital Marketing, Branding, Graphic Design, Video Editing, and UI/UX Design</strong>, and innovative digital solutions. He is responsible for company strategy, client success, project management, and building high-performance digital experiences that help businesses grow online.
+              The <strong>Founder &amp; CEO</strong> of <strong>Dezora Technologies</strong> leads the company.
+              With over <strong>5 years of professional experience</strong>, with expertise in <strong>Website Development, Custom Software Development, SEO, Google Ads, Digital Marketing, Branding, Graphic Design, Video Editing, and UI/UX Design</strong>, and innovative digital solutions. The role is responsible for company strategy, client success, project management, and building high-performance digital experiences that help businesses grow online.
             </p>
 
           </div>

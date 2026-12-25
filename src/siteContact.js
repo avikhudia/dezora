@@ -8,7 +8,7 @@ export const BUSINESS_LOCALITY = "Abohar";
 export const BUSINESS_REGION = "Punjab";
 export const BUSINESS_POSTAL_CODE = "152116";
 export const BUSINESS_COUNTRY = "IN";
-export const BUSINESS_ADDRESS_DISPLAY = "South Avenue, Street No. 5, Abohar, Punjab - 152116";
+export const BUSINESS_ADDRESS_DISPLAY = "South Avenue, Street No. 5 - 152116";
 export const BUSINESS_MAPS_URL =
   "https://www.google.com/maps/search/?api=1&query=South+Avenue,+Street+No.+5,+Abohar,+Punjab+152116";
 export const BUSINESS_HOURS_DISPLAY = "Monday – Saturday";

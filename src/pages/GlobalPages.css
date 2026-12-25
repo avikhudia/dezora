@@ -28,6 +28,14 @@
   letter-spacing: -0.04em;
 }
 
+.dz-global-hero .dz-article p {
+  color: #d5dbde;
+}
+
+.dz-global-hero .dz-article .dz-global-kicker {
+  color: #c5ccd1;
+}
+
 .dz-global-hero p {
   max-width: 780px;
   margin: 0;

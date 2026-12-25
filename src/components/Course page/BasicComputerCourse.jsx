@@ -65,11 +65,11 @@ function BasicComputerCourse() {
             </div>
 
             <h1 className="dz-course-title">
-              Basic Computer Course in Abohar
+              Basic Computer Course
             </h1>
 
             <p className="dz-course-desc">
-              Learn computer basics in Abohar: Windows, MS Word, Excel, PowerPoint, internet and email. Simple classes for students and beginners. Topics also include online forms and payments. Who can join: school students, homemakers, job seekers and shop owners. Duration is about 2–3 months. Contact us for current batch timings and fees.
+              Learn computer basics with us: Windows, MS Word, Excel, PowerPoint, internet and email. Simple classes for students and beginners. Topics also include online forms and payments. Who can join: school students, homemakers, job seekers and shop owners. Duration is about 2–3 months. Contact us for current batch timings and fees.
             </p>
 
             <div className="dz-course-meta-tags">
@@ -88,7 +88,7 @@ function BasicComputerCourse() {
             </div>
 
             <div className="dz-hero-cta-group">
-              <Link to="/contact" className="dz-btn-primary">
+              <Link to="#contact-form" className="dz-btn-primary">
                 <span>Enroll Now</span>
                 <div className="arrow-circle"><i className="bi bi-arrow-up-right"></i></div>
               </Link>
@@ -249,12 +249,12 @@ function BasicComputerCourse() {
             Gain the confidence to use computers effortlessly at home, college, or
             in any corporate office job.
           </p>
-          <Link to="/contact" className="dz-btn-primary">
+          <Link to="#contact-form" className="dz-btn-primary">
             <span>Book Free Demo Class</span>
             <div className="arrow-circle"><i className="bi bi-arrow-up-right"></i></div>
           </Link>
           <div className="dz-enroll-stamp">
-            DEZORA TECHNOLOGIES • ABOHAR, PUNJAB • CALL +91 78378 78383
+            DEZORA TECHNOLOGIES • CALL +91 78378 78383
           </div>
         </div>
       </div>

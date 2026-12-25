@@ -114,14 +114,14 @@ const HowIt = () => {
 
         {/* Bottom CTA */}
         <div className="dz-bottom-area">
-          <Link to="/contact" className="dz-main-btn">
+          <Link to="/contact#contact-form" className="dz-main-btn">
             Start Your Project
             <span>
               <i className="bi bi-arrow-right"></i>
             </span>
           </Link>
 
-          <Link to="/contact" className="dz-trust-info" style={{ textDecoration: 'none' }}>
+          <Link to="/contact#contact-form" className="dz-trust-info" style={{ textDecoration: 'none' }}>
             <div className="dz-trust-icon">
               <i className="bi bi-chat-dots"></i>
             </div>

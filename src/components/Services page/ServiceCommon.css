@@ -16,7 +16,7 @@
 .dz-service-page-wrapper {
   background-color: var(--dz-service-light);
   color: var(--dz-service-text-dark);
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: "Poppins", -apple-system, BlinkMacSystemFont, sans-serif;
   overflow-x: hidden;
   min-height: 100vh;
 }

@@ -7,7 +7,7 @@
   color: #ffffff;
   padding: 80px 0 35px 0;
   border-top: 1px solid rgba(255, 255, 255, 0.08);
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-family: "Poppins", -apple-system, BlinkMacSystemFont, sans-serif;
   position: relative;
   overflow: hidden;
 }
@@ -377,3 +377,7 @@
     font-size: 12.5px;
   }
 }
+
+/* Keep footer legal links clear of the floating call/WhatsApp/top buttons */
+.dz-footer-bottom{padding-right:92px}
+@media(max-width:768px){.dz-footer-bottom{padding-right:0;padding-bottom:170px}}

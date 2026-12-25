@@ -83,7 +83,7 @@ const Support = () => {
               <i className="bi bi-shield-check" /> 100% Dedicated Team
             </span>
             <span className="dz-support-meta-item">
-              <i className="bi bi-geo-alt" /> Abohar, Punjab, India
+              <i className="bi bi-geo-alt" /> India
             </span>
           </div>
         </div>
@@ -221,7 +221,7 @@ const Support = () => {
                     <i className="bi bi-geo-alt-fill" />
                     <div>
                       <span style={{ color: "#5c656a" }}>Location: </span>
-                      <strong style={{ color: "#171a1d" }}>South Avenue, Street No. 5, Abohar, Punjab - 152116</strong>
+                      <strong style={{ color: "#171a1d" }}>South Avenue, Street No. 5 - 152116</strong>
                     </div>
                   </div>
                 </div>

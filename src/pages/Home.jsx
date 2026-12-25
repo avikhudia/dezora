@@ -30,14 +30,14 @@ function Home() {
             <h2>Why Choose Dezora</h2>
             <ul>
               <li>Website, marketing and training under one roof</li>
-              <li>Local team in Abohar, easy to meet and easy to reach</li>
+              <li>Local team, easy to meet and easy to reach</li>
               <li>Clear pricing and regular progress updates</li>
               <li>Real projects, not just theory</li>
-              <li>Practical project-based training for students in Abohar</li>
+              <li>Practical project-based training for students</li>
               <li>Remote delivery for clients in the USA, UK, Canada, Australia and beyond</li>
             </ul>
             <p>
-              <Link to="/courses" className="dz-home-text-link">View all courses in Abohar</Link>
+              <Link to="/courses" className="dz-home-text-link">View all courses</Link>
               {" · "}
               <Link to="/international" className="dz-home-text-link">Web development for international clients</Link>
               {" · "}
@@ -65,7 +65,7 @@ function Home() {
             <div className="dz-home-inquiry-actions">
               <a href={BUSINESS_PHONE_TEL} className="dz-home-cta">Call {BUSINESS_PHONE_DISPLAY}</a>
               <a href={whatsAppLink()} target="_blank" rel="noreferrer" className="dz-home-cta dz-home-cta-secondary">WhatsApp</a>
-              <Link to="/contact" className="dz-home-cta">Contact Page</Link>
+              <Link to="/contact#contact-form" className="dz-home-cta">Contact Page</Link>
             </div>
           </div>
         </div>

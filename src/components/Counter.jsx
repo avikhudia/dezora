@@ -17,8 +17,8 @@ const stats = [
   },
   {
     number: "15",
-    title: "Free Online Tools",
-    text: "Useful tools anyone can use free, with no sign-up.",
+    title: "Online Tools",
+    text: "Useful tools for students, shops and offices, with no sign-up.",
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
         <path d="M14.5 6.5a4.2 4.2 0 0 1 5.6-4L17.6 5l1.4 2.4 2.9-.6a4.2 4.2 0 0 1-5.5 3.7L8 19.1a2 2 0 0 1-2.8 0l-1.3-1.3a2 2 0 0 1 0-2.8l8.6-8.5z" />
@@ -55,11 +55,12 @@ const stats = [
   },
 ];
 
-// Animates "360+" from 0 to 360 (keeping the +) when it scrolls into view.
+// Shows the real number first (including in prerendered HTML), then
+// animates "360+" from 0 to 360 (keeping the +) when it scrolls into view.
 function AnimatedNumber({ value, start }) {
   const target = parseInt(value, 10) || 0;
   const suffix = value.replace(/[0-9]/g, "");
-  const [display, setDisplay] = useState(0);
+  const [display, setDisplay] = useState(null);
 
   useEffect(() => {
     if (!start) return;
@@ -80,7 +81,7 @@ function AnimatedNumber({ value, start }) {
 
   return (
     <>
-      {display}
+      {display ?? target}
       {suffix}
     </>
   );
@@ -136,7 +137,7 @@ function Counter() {
           <h2>
             Dezora in <span>Numbers</span>
           </h2>
-          <p>Real work, real tools and global delivery from one team in Abohar.</p>
+          <p>Real work, real tools and global delivery from one team.</p>
         </div>
         <div className="counter-grid">
           {stats.map((item, index) => (

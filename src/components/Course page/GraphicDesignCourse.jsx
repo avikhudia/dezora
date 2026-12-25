@@ -65,11 +65,11 @@ function GraphicDesignCourse() {
             </div>
 
             <h1 className="dz-course-title">
-              Graphic Design Course in Abohar
+              Graphic Design Course
             </h1>
 
             <p className="dz-course-desc">
-              Learn graphic design in Abohar with hands-on practice. Topics include design basics, colour and typography, Photoshop, Illustrator, Canva, logo design, social media creatives and print design. Projects include a logo, brand kit, poster and social post set. Duration is about 3–6 months. Contact us for current batch timings and fees.
+              Learn graphic design with us with hands-on practice. Topics include design basics, colour and typography, Photoshop, Illustrator, Canva, logo design, social media creatives and print design. Projects include a logo, brand kit, poster and social post set. Duration is about 3–6 months. Contact us for current batch timings and fees.
             </p>
 
             <div className="dz-course-meta-tags">
@@ -88,7 +88,7 @@ function GraphicDesignCourse() {
             </div>
 
             <div className="dz-hero-cta-group">
-              <Link to="/contact" className="dz-btn-primary">
+              <Link to="#contact-form" className="dz-btn-primary">
                 <span>Enroll Now</span>
                 <div className="arrow-circle"><i className="bi bi-arrow-up-right"></i></div>
               </Link>
@@ -249,12 +249,12 @@ function GraphicDesignCourse() {
             Join hundreds of creative designers who launched successful design
             studios and agency careers with Dezora Technologies.
           </p>
-          <Link to="/contact" className="dz-btn-primary">
+          <Link to="#contact-form" className="dz-btn-primary">
             <span>Book Free Demo Class</span>
             <div className="arrow-circle"><i className="bi bi-arrow-up-right"></i></div>
           </Link>
           <div className="dz-enroll-stamp">
-            DEZORA TECHNOLOGIES • ABOHAR, PUNJAB • CALL +91 78378 78383
+            DEZORA TECHNOLOGIES • CALL +91 78378 78383
           </div>
         </div>
       </div>

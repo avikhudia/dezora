@@ -8,6 +8,7 @@ const SERVICES = [
   "Software Development",
   "App Development",
   "SEO Services",
+  "Digital Marketing",
   "Google Ads",
   "Social Media Marketing",
   "Graphic Design",

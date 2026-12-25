@@ -65,11 +65,11 @@ function UIUXDesignCourse() {
             </div>
 
             <h1 className="dz-course-title">
-              UI/UX Design Course in Abohar
+              UI/UX Design Course
             </h1>
 
             <p className="dz-course-desc">
-              Learn UI/UX design in Abohar: user research, wireframes, prototypes and Figma. Topics include design thinking, user research, wireframes, prototyping, design systems and portfolio case studies. Projects include a website redesign and mobile app screens. Duration is about 3–6 months. Contact us for current batch timings and fees.
+              Learn UI/UX design with us: user research, wireframes, prototypes and Figma. Topics include design thinking, user research, wireframes, prototyping, design systems and portfolio case studies. Projects include a website redesign and mobile app screens. Duration is about 3–6 months. Contact us for current batch timings and fees.
             </p>
 
             <div className="dz-course-meta-tags">
@@ -88,7 +88,7 @@ function UIUXDesignCourse() {
             </div>
 
             <div className="dz-hero-cta-group">
-              <Link to="/contact" className="dz-btn-primary">
+              <Link to="#contact-form" className="dz-btn-primary">
                 <span>Enroll Now</span>
                 <div className="arrow-circle"><i className="bi bi-arrow-up-right"></i></div>
               </Link>
@@ -249,12 +249,12 @@ function UIUXDesignCourse() {
             Master product psychology, wireframing, and interactive design systems
             with live mentorship at Dezora Technologies.
           </p>
-          <Link to="/contact" className="dz-btn-primary">
+          <Link to="#contact-form" className="dz-btn-primary">
             <span>Book Free Demo Class</span>
             <div className="arrow-circle"><i className="bi bi-arrow-up-right"></i></div>
           </Link>
           <div className="dz-enroll-stamp">
-            DEZORA TECHNOLOGIES • ABOHAR, PUNJAB • CALL +91 78378 78383
+            DEZORA TECHNOLOGIES • CALL +91 78378 78383
           </div>
         </div>
       </div>

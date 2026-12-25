@@ -18,16 +18,16 @@ function CoursesHub() {
             <div className="col-lg-8">
               <div className="dz-hero-badge" style={{ display: "inline-flex", alignItems: "center", gap: "8px", background: "rgba(255, 255, 255, 0.08)", border: "1px solid rgba(255, 255, 255, 0.15)", color: "#ffffff", fontSize: "13px", fontWeight: 700, letterSpacing: "1px", padding: "8px 18px", borderRadius: "50px", marginBottom: "22px" }}>
                 <span style={{ width: "8px", height: "8px", borderRadius: "50%", background: "#8b9398", boxShadow: "0 0 10px #8b9398" }}></span>
-                DEZORA TECHNOLOGIES • ABOHAR, PUNJAB
+                DEZORA TECHNOLOGIES
               </div>
               <h1 className="display-3 fw-bold text-white mb-4" style={{ letterSpacing: "-2px", lineHeight: 1.1 }}>
-                Computer and IT Training Courses in Abohar
+                Computer and IT Training Courses
               </h1>
               <p className="fs-5 text-secondary mb-5" style={{ maxWidth: "650px", lineHeight: 1.7 }}>
                 Learn job-ready skills at Dezora Tech Institute. Every course is practical: you build real projects, get trainer guidance and finish with a portfolio. Choose a course below, then call or fill the form to book a demo class.
               </p>
               <div className="d-flex flex-wrap gap-3 align-items-center">
-                <Link to="/contact" className="dz-btn-pill-arrow" style={{ background: "#ffffff", color: "#0b0d10" }}>
+                <Link to="#contact-form" className="dz-btn-pill-arrow" style={{ background: "#ffffff", color: "#0b0d10" }}>
                   <span style={{ color: "#0b0d10" }}>Book Free Demo Class</span>
                   <span className="arrow-circle" style={{ background: "#0b0d10", color: "#ffffff" }}><i className="fas fa-arrow-right"></i></span>
                 </Link>
@@ -38,7 +38,7 @@ function CoursesHub() {
             </div>
             <div className="col-lg-4 text-center d-none d-lg-block">
               <div style={{ background: "rgba(255,255,255,0.04)", border: "1px solid rgba(255,255,255,0.1)", borderRadius: "28px", padding: "35px", backdropFilter: "blur(10px)" }}>
-                <div style={{ fontSize: "48px", fontWeight: 900, color: "#0b0d10", lineHeight: 1, marginBottom: "8px" }}>100%</div>
+                <div style={{ fontSize: "48px", fontWeight: 900, color: "#ffffff", lineHeight: 1, marginBottom: "8px" }}>100%</div>
                 <div style={{ fontSize: "18px", fontWeight: 700, color: "#ffffff", marginBottom: "20px" }}>Practical Lab Training</div>
                 <hr style={{ borderColor: "rgba(255,255,255,0.1)", margin: "20px 0" }} />
                 <div className="row g-3 text-start">
@@ -432,11 +432,11 @@ function CoursesHub() {
                 Take the First Step Toward Your Tech Career
               </h2>
               <p className="text-secondary fs-5 mb-0" style={{ maxWidth: "600px" }}>
-                Visit our campus in Abohar or call our counselor to book your free career consultation and demo session.
+                Visit our campus or call our counselor to book your free career consultation and demo session.
               </p>
             </div>
             <div className="col-lg-4 text-lg-end">
-              <Link to="/contact" className="dz-btn-pill-arrow" style={{ background: "#ffffff", color: "#0b0d10" }}>
+              <Link to="#contact-form" className="dz-btn-pill-arrow" style={{ background: "#ffffff", color: "#0b0d10" }}>
                 <span style={{ color: "#0b0d10" }}>Contact Us</span>
                 <span className="arrow-circle" style={{ background: "#0b0d10", color: "#ffffff" }}><i className="fas fa-arrow-right"></i></span>
               </Link>

@@ -412,7 +412,7 @@ const PrivacyPolicy = () => {
                   </li>
                   <li>
                     <i className="bi bi-geo-alt-fill" />
-                    <strong>Location:</strong> South Avenue, Street No. 5, Abohar, Punjab - 152116
+                    <strong>Location:</strong> South Avenue, Street No. 5 - 152116
                   </li>
                 </ul>
                 <p style={{ marginTop: "14px", fontSize: "14px", color: "#5c656a", lineHeight: 1.6 }}>
@@ -434,7 +434,7 @@ const PrivacyPolicy = () => {
                 </p>
               </div>
               <div className="dz-legal-bottom-banner-actions">
-                <Link to="/contact" className="dz-legal-btn dz-legal-btn-primary">
+                <Link to="/contact#contact-form" className="dz-legal-btn dz-legal-btn-primary">
                   <span>Contact Our Team</span>
                   <i className="bi bi-arrow-up-right" />
                 </Link>

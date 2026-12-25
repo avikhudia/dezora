@@ -727,3 +727,14 @@
     transition:none !important;
   }
 }
+/* Mobile/tablet: stacked visual, no overlap, full accordion text */
+@media(max-width:767px){
+  .dzabout-visual{min-height:0;display:flex;flex-direction:column;gap:14px;padding-right:0}
+  .dzabout-main-image,.dzabout-secondary-image,.dzabout-experience-card,.dzabout-digital-card{position:relative;inset:auto;width:100%;height:auto;min-width:0}
+  .dzabout-main-image,.dzabout-secondary-image{height:240px}
+  .dzabout-experience-card{width:100%}
+  .dzabout-image-tag{max-width:calc(100% - 24px);flex-wrap:wrap}
+  .dzabout-content{padding-left:0}
+  .dzabout-accordion-body.open{max-height:900px}
+  .dzabout-accordion-content{padding:0 4px 18px}
+}

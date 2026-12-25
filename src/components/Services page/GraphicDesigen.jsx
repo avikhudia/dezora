@@ -37,7 +37,7 @@ function GraphicDesigen() {
               </div>
 
               <h1>
-                Graphic Design Services in Abohar
+                Graphic Design Services
               </h1>
 
               <p className="wdx-hero-copy">
@@ -547,7 +547,7 @@ function GraphicDesigen() {
                   <li><i className="bi bi-check2"></i>Business card print design</li>
                 </ul>
 
-                <a href="/contact" className="wdx-price-btn">
+                <a href="#contact-form" className="wdx-price-btn">
                   Start Logo Design
                   <i className="bi bi-arrow-up-right"></i>
                 </a>
@@ -577,7 +577,7 @@ function GraphicDesigen() {
                   <li><i className="bi bi-check2"></i>Unlimited revisions on chosen direction</li>
                 </ul>
 
-                <a href="/contact" className="wdx-price-btn">
+                <a href="#contact-form" className="wdx-price-btn">
                   Choose Complete Brand
                   <i className="bi bi-arrow-up-right"></i>
                 </a>
@@ -606,7 +606,7 @@ function GraphicDesigen() {
                   <li><i className="bi bi-check2"></i>Direct Slack / WhatsApp channel</li>
                 </ul>
 
-                <a href="/contact" className="wdx-price-btn">
+                <a href="#contact-form" className="wdx-price-btn">
                   Request Retainer
                   <i className="bi bi-arrow-up-right"></i>
                 </a>
@@ -750,7 +750,7 @@ function GraphicDesigen() {
                   requirements. We’ll build a visual identity you'll be proud of.
                 </p>
 
-                <a href="/contact" className="wdx-primary-btn">
+                <a href="#contact-form" className="wdx-primary-btn">
                   Start Design Project
                   <i className="bi bi-arrow-up-right"></i>
                 </a>

@@ -37,7 +37,7 @@ function SEOServices() {
               </div>
 
               <h1>
-                SEO Services in Abohar: Get Found on Google
+                SEO Services: Get Found on Google
               </h1>
 
               <p className="wdx-hero-copy">
@@ -552,7 +552,7 @@ function SEOServices() {
                   <li><i className="bi bi-check2"></i>Monthly performance report</li>
                 </ul>
 
-                <a href="/contact" className="wdx-price-btn">
+                <a href="#contact-form" className="wdx-price-btn">
                   Start Local SEO
                   <i className="bi bi-arrow-up-right"></i>
                 </a>
@@ -582,7 +582,7 @@ function SEOServices() {
                   <li><i className="bi bi-check2"></i>Bi-weekly ranking & conversion reports</li>
                 </ul>
 
-                <a href="/contact" className="wdx-price-btn">
+                <a href="#contact-form" className="wdx-price-btn">
                   Choose Growth SEO
                   <i className="bi bi-arrow-up-right"></i>
                 </a>
@@ -611,7 +611,7 @@ function SEOServices() {
                   <li><i className="bi bi-check2"></i>Weekly executive strategy calls</li>
                 </ul>
 
-                <a href="/contact" className="wdx-price-btn">
+                <a href="#contact-form" className="wdx-price-btn">
                   Request Custom Quote
                   <i className="bi bi-arrow-up-right"></i>
                 </a>
@@ -746,7 +746,7 @@ function SEOServices() {
                   prepare a complimentary 100+ point technical SEO diagnostic audit.
                 </p>
 
-                <a href="/contact" className="wdx-primary-btn">
+                <a href="#contact-form" className="wdx-primary-btn">
                   Get Free SEO Audit
                   <i className="bi bi-arrow-up-right"></i>
                 </a>
