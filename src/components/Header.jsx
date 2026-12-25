@@ -2,7 +2,6 @@ import { useEffect, useState } from "react";
 import { Link, useNavigate, useLocation } from "react-router-dom";
 import "./Header.css";
 import logo from "../assets/dezora-logo.webp";
-import { BUSINESS_PHONE_DISPLAY, BUSINESS_PHONE_TEL } from "../siteContact";
 
 const menuData = [
   {
@@ -219,14 +218,6 @@ function Header() {
           </li>
         </ul>
 
-        <a
-          href={BUSINESS_PHONE_TEL}
-          className="dezora-header-call"
-          aria-label={`Call Dezora Technologies on ${BUSINESS_PHONE_DISPLAY}`}
-        >
-          <i className="bi bi-telephone-fill" aria-hidden="true"></i>
-          <span>{BUSINESS_PHONE_DISPLAY}</span>
-        </a>
 
         <button
           type="button"

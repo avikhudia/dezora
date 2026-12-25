@@ -1215,3 +1215,10 @@
         animation: none !important;
     }
 }
+/* Mobile: dark solution cards stacked and readable */
+@media(max-width:767px){
+  .dzt-orbit-stage{height:auto;min-height:280px;padding:20px 0}
+  .dzt-orbit-lg{width:230px;height:230px}
+  .dzt-orbit-sm{width:165px;height:165px}
+  .dzt-center-core{width:112px;height:112px}
+}
