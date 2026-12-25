@@ -745,3 +745,11 @@
   .dz-about-visual{display:flex;flex-direction:column;gap:16px;height:auto!important}
   .dz-about-main-img,.dz-about-secondary-img{position:static!important;width:100%!important;height:auto!important}
 }
+
+/* Mobile: About visual in normal flow, nothing over text */
+@media(max-width:767px){
+  .dzabout-visual{display:flex!important;flex-direction:column;gap:16px;height:auto!important;min-height:0!important}
+  .dzabout-main-image,.dzabout-secondary-image,.dzabout-experience-card,.dzabout-tech-strip{position:static!important;transform:none!important;width:100%!important;height:auto!important;margin:0!important}
+  .dzabout-main-image img,.dzabout-secondary-image img{width:100%;height:auto;display:block}
+  .dzabout-image-tag,.dzabout-secondary-label{position:static!important;margin-top:10px}
+}
