@@ -738,3 +738,10 @@
   .dzabout-accordion-body.open{max-height:900px}
   .dzabout-accordion-content{padding:0 4px 18px}
 }
+
+/* Mobile: approach/experience box in normal flow, no overlap over text */
+@media(max-width:767px){
+  .dz-about-experience,.dz-about-tag{position:static!important;transform:none!important;width:100%;margin-top:16px}
+  .dz-about-visual{display:flex;flex-direction:column;gap:16px;height:auto!important}
+  .dz-about-main-img,.dz-about-secondary-img{position:static!important;width:100%!important;height:auto!important}
+}

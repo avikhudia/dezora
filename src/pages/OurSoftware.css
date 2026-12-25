@@ -141,3 +141,9 @@
     padding: 14px 22px;
   }
 }
+
+/* Tool cards: left image, right heading, paragraph below */
+.dz-software-head{display:flex;gap:16px;align-items:center;margin-bottom:14px}
+.dz-software-img{width:104px;height:104px;object-fit:cover;border-radius:14px;flex:0 0 auto}
+.dz-software-head h2{margin:6px 0 0}
+@media(max-width:560px){.dz-software-img{width:84px;height:84px}}

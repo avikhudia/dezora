@@ -131,8 +131,20 @@ export default function OurSoftware() {
           <div className="dz-software-grid">
             {tools.map((tool) => (
               <article className="dz-software-card" key={tool.name}>
-                <span className="dz-software-category">{tool.category}</span>
-                <h2>{tool.name}</h2>
+                <div className="dz-software-head">
+                  <img
+                    className="dz-software-img"
+                    src={`${TOOLS_ORIGIN}/assets/tool-images/${tool.href.split("/").pop().replace(".html", ".webp")}`}
+                    alt={`${tool.name} preview`}
+                    width="800"
+                    height="800"
+                    loading="lazy"
+                  />
+                  <div>
+                    <span className="dz-software-category">{tool.category}</span>
+                    <h2>{tool.name}</h2>
+                  </div>
+                </div>
                 <p>{tool.description}</p>
                 <a
                   className="dz-software-button"
