@@ -45,15 +45,15 @@ Dezora Technologies is a web development, digital marketing, and computer traini
 - Canada: https://dezoratechnologies.com/international/canada
 - Australia: https://dezoratechnologies.com/international/australia
 - Projects: https://dezoratechnologies.com/projects
-- Our Software (free online tools): https://dezoratechnologies.com/our-software
-- Free tools website: https://tools.dezoratechnologies.com/
+- Our Software (online tools): https://dezoratechnologies.com/our-software
+- Tools website: https://tools.dezoratechnologies.com/
 - Blog and guides: https://dezoratechnologies.com/blog
 - E-commerce website cost checklist: https://dezoratechnologies.com/blog/ecommerce-website-cost-checklist
 - Signs your website needs a redesign: https://dezoratechnologies.com/blog/website-redesign-signs
 - Privacy policy: https://dezoratechnologies.com/privacy-policy
 - Terms and conditions: https://dezoratechnologies.com/terms-conditions
 
-## Free online tools (Tools by Dezora)
+## Online tools (Tools by Dezora)
 
 - All tools: https://tools.dezoratechnologies.com/
 - Exam Photo and Signature Resize: https://tools.dezoratechnologies.com/exam-photo-resize.html
@@ -68,3 +68,6 @@ Dezora Technologies is a web development, digital marketing, and computer traini
 - Quotation Maker with GST: https://tools.dezoratechnologies.com/quotation-maker.html
 - Background Remover: https://tools.dezoratechnologies.com/background-remover.html
 - Object Remover: https://tools.dezoratechnologies.com/object-remover.html
+- Local Business Growth Pack: https://tools.dezoratechnologies.com/local-business-growth-pack.html
+- Institute Micro-Suite: https://tools.dezoratechnologies.com/institute-micro-suite.html
+- Digital Product Pack (paid, Rs. 499 one-time): https://tools.dezoratechnologies.com/digital-product-pack.html

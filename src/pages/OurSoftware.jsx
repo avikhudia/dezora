@@ -88,6 +88,28 @@ const tools = [
       "Paint over any unwanted object or person in your photo and remove it, so the photo looks neat and clean.",
     href: `${TOOLS_ORIGIN}/object-remover.html`,
   },
+  {
+    name: "Local Business Growth Pack",
+    category: "Business",
+    description:
+      "Make a digital visiting card, Google review QR standee, UPI payment QR standee, menu or price list PDF and WhatsApp order link for your shop.",
+    href: `${TOOLS_ORIGIN}/local-business-growth-pack.html`,
+  },
+  {
+    name: "Institute Micro-Suite",
+    category: "Education",
+    description:
+      "Upload one student list to make bulk certificates, print-ready ID card sheets and fee receipts for schools, coaching classes and institutes.",
+    href: `${TOOLS_ORIGIN}/institute-micro-suite.html`,
+  },
+  {
+    name: "Digital Product Pack",
+    category: "Business",
+    description:
+      "Get 115 ready WhatsApp messages for offers, festivals, reviews and payment reminders, plus a 30-day social media caption calendar. One-time price: ₹499.",
+    href: `${TOOLS_ORIGIN}/digital-product-pack.html`,
+    buttonLabel: "View the Pack",
+  },
 ];
 
 export default function OurSoftware() {
@@ -96,9 +118,9 @@ export default function OurSoftware() {
       <section className="dz-software-hero">
         <div className="container">
           <p className="dz-software-kicker">Our Software</p>
-          <h1>Free online tools by Dezora</h1>
+          <h1>Online tools by Dezora</h1>
           <p>
-            Simple tools we built for students, shops and offices. They run
+            Simple tools we built for students, shops and offices. Most run
             free in your browser, work on mobile, and your files never leave
             your phone or computer.
           </p>
@@ -117,9 +139,14 @@ export default function OurSoftware() {
                   href={tool.href}
                   target="_blank"
                   rel="noreferrer"
-                  aria-label={`Use the free ${tool.name} tool (opens in a new tab)`}
+                  aria-label={
+                    tool.buttonLabel
+                      ? `View the ${tool.name} (opens in a new tab)`
+                      : `Use the free ${tool.name} tool (opens in a new tab)`
+                  }
                 >
-                  Use Free Tool <span aria-hidden="true">→</span>
+                  {tool.buttonLabel || "Use Free Tool"}{" "}
+                  <span aria-hidden="true">→</span>
                 </a>
               </article>
             ))}

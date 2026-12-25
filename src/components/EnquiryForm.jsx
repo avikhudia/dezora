@@ -1,5 +1,5 @@
 import React, { useState } from "react";
-import "./Enquiry.css";
+import "./EnquiryForm.css";
 
 const SERVICES = [
   "Website Development",

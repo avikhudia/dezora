@@ -202,9 +202,9 @@ const pages = {
       "See websites, apps, branding and marketing projects built by Dezora Technologies for businesses in India, USA, UK, Canada and Australia.",
   },
   "/our-software": {
-    title: "Our Software | Free Online Tools by Dezora Technologies",
+    title: "Our Software | Online Tools by Dezora Technologies",
     description:
-      "Free online tools by Dezora: PDF editor, QR code generator, background remover, object remover, passport photo sheet, typing test, resume builder and quotation maker.",
+      "Explore 15 online tools by Dezora Technologies, including PDF tools, QR codes, a local business growth pack, an institute micro-suite and a WhatsApp message pack.",
     softwareTools: true,
   },
   "/blog": {
@@ -460,7 +460,7 @@ export function resolvePageMeta(pathname) {
   if (page.softwareTools) {
     graph.push({
       "@type": "ItemList",
-      name: "Free online tools by Dezora Technologies",
+      name: "Online tools by Dezora Technologies",
       url,
       itemListElement: [
         ["PDF Editor", "https://tools.dezoratechnologies.com/pdf-editor.html"],
@@ -475,7 +475,10 @@ export function resolvePageMeta(pathname) {
         ["Quotation Maker", "https://tools.dezoratechnologies.com/quotation-maker.html"],
         ["Background Remover", "https://tools.dezoratechnologies.com/background-remover.html"],
         ["Object Remover", "https://tools.dezoratechnologies.com/object-remover.html"],
-      ].map(([name, itemUrl], index) => ({
+        ["Local Business Growth Pack", "https://tools.dezoratechnologies.com/local-business-growth-pack.html"],
+        ["Institute Micro-Suite", "https://tools.dezoratechnologies.com/institute-micro-suite.html"],
+        ["Digital Product Pack", "https://tools.dezoratechnologies.com/digital-product-pack.html", "499"],
+      ].map(([name, itemUrl, price = "0"], index) => ({
         "@type": "ListItem",
         position: index + 1,
         item: {
@@ -484,7 +487,7 @@ export function resolvePageMeta(pathname) {
           url: itemUrl,
           applicationCategory: "UtilitiesApplication",
           operatingSystem: "Any",
-          offers: { "@type": "Offer", price: "0", priceCurrency: "INR" },
+          offers: { "@type": "Offer", price, priceCurrency: "INR" },
           publisher: { "@id": `${SITE_ORIGIN}/#organization` },
         },
       })),
