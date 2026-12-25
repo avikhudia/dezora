@@ -114,14 +114,14 @@ function Header() {
   return (
     <header className={`dezora-header-shell ${isScrolled ? "dz-scrolled-state" : ""}`}>
       <div className="dezora-container">
-        {/* Logo ko Link banaya */}
+        {/* Logo as a link */}
         <Link to="/" className="dezora-brand-identity">
           <img src={logo} alt="Dezora Technologies" className="dezora-logo" width="640" height="166" decoding="async" fetchPriority="high" />
         </Link>
 
         <ul className={`dezora-menu-cluster ${isMenuOpen ? "dz-cluster-visible" : ""}`}>
           <li>
-            {/* Home Link ko sahi kiya */}
+            {/* Home link */}
             <Link to="/" className="dz-active-link" onClick={closeMenu}>
               Home
             </Link>
@@ -168,12 +168,17 @@ function Header() {
             </Link>
           </li>
           <li>
+            <Link to="/our-software" className="dz-active-link" onClick={closeMenu}>
+              Our Software
+            </Link>
+          </li>
+          <li>
             <Link to="/about-us" className="dz-active-link" onClick={closeMenu}>
               About Us
             </Link>
           </li>
           <li>
-            {/* 2. Contact link ko exact '/contact' route par point kiya aur Link use kiya */}
+            {/* Contact link points to the exact '/contact' route */}
             <Link to="/contact" onClick={closeMenu}>
               Contact Us
             </Link>

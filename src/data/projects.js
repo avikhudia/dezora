@@ -1,5 +1,45 @@
+<<<<<<< HEAD
 const shot = (url) =>
   `https://s0.wp.com/mshots/v1/${encodeURIComponent(url)}?w=1122`;
+=======
+// Projects
+// --------
+// Avi: to add a new project, add a new entry to the list below.
+// It will show in the /projects page grid. The first 4 entries show
+// on the homepage below the hero.
+// Each entry has these fields:
+//   title       - project name
+//   category    - project type (for example "Restaurant Website", "Mobile App")
+//   description - one line about the project
+//   image       - project image. Put a new image in src/assets, import
+//                 it above, then use it here.
+//   link        - client website URL. Clicking the card opens it in a
+//                 new tab. Demo projects use an example.com placeholder;
+//                 replace it with the real client URL.
+//
+// NOTE: The "Demo Project" entries below are only placeholders.
+// Replace them with your real project names, photos and links.
+import stemoid from "../assets/stemoid.webp";
+import zavora from "../assets/zavora.webp";
+import winker from "../assets/smartmove.webp";
+import smartMove from "../assets/asess.webp";
+import webDesign from "../assets/web design.webp";
+import webDesign1 from "../assets/web design1.webp";
+import digitalMarketing from "../assets/digital marketing.webp";
+import digitalMarketing1 from "../assets/digital marketing1.webp";
+import graphicDesign from "../assets/graphic design.webp";
+import videoEdit from "../assets/video edit.webp";
+import smo from "../assets/smo.webp";
+import socialMedia from "../assets/social media management.webp";
+import contentCreating from "../assets/content creating.webp";
+import afterImg from "../assets/after.webp";
+import beforeImg from "../assets/before.webp";
+import zavoraAfter from "../assets/zavoragroupafter.webp";
+import zavoraBefore from "../assets/zavoragroupbefore.webp";
+import basicComputer from "../assets/basic computer.webp";
+import typingImg from "../assets/Typeing.webp";
+import heroImg from "../assets/hero.png";
+>>>>>>> cd079f4d3f8dcf527eb9821edf619708702a6870
 
 const rawProjects = [
    { id: 1, category: "E-commerce Website", title: "Narbada Ayurveda", description: "Ayurvedic Wellness Store", link: "https://narbadaayurveda.com/" },

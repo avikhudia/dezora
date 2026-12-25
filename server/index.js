@@ -149,7 +149,7 @@ function nextSeriesId(values, defaultPrefix, defaultNumber) {
       }
     }
   }
-  const nextNum = maxNum > 0 ? maxNum + 1 : defaultNumber;
+  const nextNum = Math.max(maxNum + 1, defaultNumber);
   return `${prefix}${String(nextNum).padStart(padLength, "0")}`;
 }
 
@@ -336,7 +336,7 @@ app.get("/api/admin/next-ids", requireAdmin, async (req, res, next) => {
     const [rows] = await pool.query("SELECT certificate_id, student_id FROM certificates");
     res.json({
       certificate_id: nextSeriesId(rows.map((row) => row.certificate_id), "DTB", 1001),
-      student_id: nextSeriesId(rows.map((row) => row.student_id), "DT", 2026001),
+      student_id: nextSeriesId(rows.map((row) => row.student_id), "DT", 2026101),
     });
   } catch (error) {
     next(error);

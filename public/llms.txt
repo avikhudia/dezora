@@ -45,8 +45,26 @@ Dezora Technologies is a web development, digital marketing, and computer traini
 - Canada: https://dezoratechnologies.com/international/canada
 - Australia: https://dezoratechnologies.com/international/australia
 - Projects: https://dezoratechnologies.com/projects
+- Our Software (free online tools): https://dezoratechnologies.com/our-software
+- Free tools website: https://tools.dezoratechnologies.com/
 - Blog and guides: https://dezoratechnologies.com/blog
 - E-commerce website cost checklist: https://dezoratechnologies.com/blog/ecommerce-website-cost-checklist
 - Signs your website needs a redesign: https://dezoratechnologies.com/blog/website-redesign-signs
 - Privacy policy: https://dezoratechnologies.com/privacy-policy
 - Terms and conditions: https://dezoratechnologies.com/terms-conditions
+
+## Free online tools (Tools by Dezora)
+
+- All tools: https://tools.dezoratechnologies.com/
+- Exam Photo and Signature Resize: https://tools.dezoratechnologies.com/exam-photo-resize.html
+- PDF Tools (compress, JPG to PDF, PDF to JPG, merge, split): https://tools.dezoratechnologies.com/sarkari-document-pdf.html
+- QR Code Generator: https://tools.dezoratechnologies.com/google-review-qr.html
+- Image Converter: https://tools.dezoratechnologies.com/image-converter.html
+- PDF Editor: https://tools.dezoratechnologies.com/pdf-editor.html
+- Passport Photo Print Sheet Maker: https://tools.dezoratechnologies.com/passport-photo-sheet.html
+- Typing Test: https://tools.dezoratechnologies.com/typing-test.html
+- Age Calculator: https://tools.dezoratechnologies.com/age-calculator.html
+- Resume Builder for Freshers: https://tools.dezoratechnologies.com/resume-builder.html
+- Quotation Maker with GST: https://tools.dezoratechnologies.com/quotation-maker.html
+- Background Remover: https://tools.dezoratechnologies.com/background-remover.html
+- Object Remover: https://tools.dezoratechnologies.com/object-remover.html

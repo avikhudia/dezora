@@ -140,7 +140,7 @@ const VideoSection = () => {
     object-fit:cover;
     display:block;
     border-radius:20px;
-    pointer-events:none;   /* Click nahi hoga */
+    pointer-events:none;   /* Not clickable */
     user-select:none;
 }
 

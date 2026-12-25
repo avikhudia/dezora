@@ -35,6 +35,7 @@ import {
   BlogHub,
   BlogPost,
   Projects,
+  OurSoftware,
 } from "./routePages";
 import { redirectDestination } from "./siteMeta";
 
@@ -128,7 +129,7 @@ function App() {
             <Route path="/privacy-policy" element={<FadeRouteShell><PrivacyPolicy /></FadeRouteShell>} />
             <Route path="/terms-conditions" element={<FadeRouteShell><TermsConditions /></FadeRouteShell>} />
             <Route path="/support" element={<FadeRouteShell><Support /></FadeRouteShell>} />
-            <Route path="/admin/*" element={<FadeRouteShell><Admin /></FadeRouteShell>} />
+            <Route path="/admin/*" element={<Admin />} />
 
             <Route path="/services/web-development" element={<FadeRouteShell><WebDevelopment /></FadeRouteShell>} />
             <Route path="/services/web-design" element={<FadeRouteShell><WebDesign /></FadeRouteShell>} />
@@ -155,6 +156,7 @@ function App() {
             <Route path="/international/canada" element={<FadeRouteShell><CountryPage slug="canada" /></FadeRouteShell>} />
             <Route path="/international/australia" element={<FadeRouteShell><CountryPage slug="australia" /></FadeRouteShell>} />
             <Route path="/projects" element={<FadeRouteShell><Projects /></FadeRouteShell>} />
+            <Route path="/our-software" element={<FadeRouteShell><OurSoftware /></FadeRouteShell>} />
             <Route path="/blog" element={<FadeRouteShell><BlogHub /></FadeRouteShell>} />
             <Route path="/blog/website-cost-usa-2027" element={<FadeRouteShell><BlogPost slug="website-cost-usa-2027" /></FadeRouteShell>} />
             <Route path="/blog/hire-web-developer-from-india-safely" element={<FadeRouteShell><BlogPost slug="hire-web-developer-from-india-safely" /></FadeRouteShell>} />

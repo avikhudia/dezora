@@ -54,7 +54,7 @@ function nextSeriesId(values, defaultPrefix, defaultNumber) {
       }
     }
   }
-  const nextNum = maxNum > 0 ? maxNum + 1 : defaultNumber;
+  const nextNum = Math.max(maxNum + 1, defaultNumber);
   return `${prefix}${String(nextNum).padStart(padLength, "0")}`;
 }
 async function readResponse(response) {
@@ -180,7 +180,7 @@ function AdminDashboard({ admin, csrfToken, onLogout, onProfileUpdate }) {
       setForm({
         ...emptyForm,
         certificate_id: nextSeriesId(records.map((r) => r.certificate_id), "DTB", 1001),
-        student_id: nextSeriesId(records.map((r) => r.student_id), "DT", 2026001),
+        student_id: nextSeriesId(records.map((r) => r.student_id), "DT", 2026101),
       });
     }
   }
@@ -388,7 +388,7 @@ function AdminDashboard({ admin, csrfToken, onLogout, onProfileUpdate }) {
           return {
             ...current,
             certificate_id: nextSeriesId(records.map((r) => r.certificate_id), "DTB", 1001),
-            student_id: nextSeriesId(records.map((r) => r.student_id), "DT", 2026001),
+            student_id: nextSeriesId(records.map((r) => r.student_id), "DT", 2026101),
           };
         });
       });
@@ -466,7 +466,7 @@ function AdminDashboard({ admin, csrfToken, onLogout, onProfileUpdate }) {
               <form className="dz-admin-form" id="admin-certificate-form" onSubmit={handleSave}>
                 <div className="dz-admin-form-grid">
 <label>Certificate No.<input required maxLength={80} value={form.certificate_id} onChange={(event) => setForm({ ...form, certificate_id: event.target.value })} onBlur={() => setForm((current) => ({ ...current, certificate_id: formatReference(current.certificate_id, "DTB") }))} placeholder="DTB1027" /></label>
-                 <label>Student Reg. ID No.<input required maxLength={80} value={form.student_id} onChange={(event) => setForm({ ...form, student_id: event.target.value })} onBlur={() => setForm((current) => ({ ...current, student_id: formatReference(current.student_id, "DT") }))} placeholder="DT2026127" /></label>
+                 <label>Student Reg. ID No.<input required maxLength={80} value={form.student_id} onChange={(event) => setForm({ ...form, student_id: event.target.value })} onBlur={() => setForm((current) => ({ ...current, student_id: formatReference(current.student_id, "DT") }))} placeholder="DT2026101" /></label>
                   <label>Student name<input required maxLength={160} value={form.student_name} onChange={(event) => setForm({ ...form, student_name: event.target.value })} /></label>
                   <div className="dz-admin-photo-field dz-admin-form-full">
                     <label htmlFor="student-photo">Student photo <span>Optional · JPG, PNG or WebP · up to 4 MB</span></label>

@@ -29,6 +29,7 @@ export const loadAppDevelopmentCourse = () => import("./components/Course page/A
 export const loadInternational = () => import("./pages/International");
 export const loadBlog = () => import("./pages/Blog");
 export const loadProjects = () => import("./pages/Projects");
+export const loadOurSoftware = () => import("./pages/OurSoftware");
 
 // Components for the route the page was prerendered for are loaded before
 // hydration (see preloadRoute) and cached here, so the first client render
@@ -79,6 +80,7 @@ export const CountryPage = makeRoute(loadInternational, "CountryPage");
 export const BlogHub = makeRoute(loadBlog, "BlogHub");
 export const BlogPost = makeRoute(loadBlog, "BlogPost");
 export const Projects = makeRoute(loadProjects);
+export const OurSoftware = makeRoute(loadOurSoftware);
 
 const ROUTE_LOADERS = {
   "/about-us": loadAboutUs,
@@ -112,10 +114,13 @@ const ROUTE_LOADERS = {
   "/international/australia": loadInternational,
   "/blog": loadBlog,
   "/projects": loadProjects,
+  "/our-software": loadOurSoftware,
   "/blog/website-cost-usa-2027": loadBlog,
   "/blog/hire-web-developer-from-india-safely": loadBlog,
   "/blog/seo-timeline-small-business": loadBlog,
   "/blog/website-cost-abohar": loadBlog,
+  "/blog/ecommerce-website-cost-checklist": loadBlog,
+  "/blog/website-redesign-signs": loadBlog,
 };
 
 async function preloadLoader(loader) {

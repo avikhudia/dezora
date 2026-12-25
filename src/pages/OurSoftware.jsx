@@ -1,0 +1,136 @@
+import React from "react";
+import "./OurSoftware.css";
+
+const TOOLS_ORIGIN = "https://tools.dezoratechnologies.com";
+
+const tools = [
+  {
+    name: "PDF Editor",
+    category: "Documents",
+    description:
+      "Edit any PDF in your browser: add or change text, sign, add photos and draw. No upload to a server.",
+    href: `${TOOLS_ORIGIN}/pdf-editor.html`,
+  },
+  {
+    name: "PDF Tools",
+    category: "Documents",
+    description:
+      "Compress a PDF to an exact size like 100 KB, convert JPG to PDF and PDF to JPG, merge and split PDFs.",
+    href: `${TOOLS_ORIGIN}/sarkari-document-pdf.html`,
+  },
+  {
+    name: "Exam Photo & Signature Resize",
+    category: "Exam Forms",
+    description:
+      "Resize photo and signature to the exact KB and pixel size asked in government exam forms.",
+    href: `${TOOLS_ORIGIN}/exam-photo-resize.html`,
+  },
+  {
+    name: "QR Code Generator",
+    category: "Business",
+    description:
+      "Create a custom QR code for any link: Google reviews, WhatsApp, UPI, Instagram and more, with your logo and colours.",
+    href: `${TOOLS_ORIGIN}/google-review-qr.html`,
+  },
+  {
+    name: "Image Converter",
+    category: "Images",
+    description:
+      "Convert JPG, PNG and WebP images in bulk, resize them and download everything as a ZIP file.",
+    href: `${TOOLS_ORIGIN}/image-converter.html`,
+  },
+  {
+    name: "Passport Photo Print Sheet Maker",
+    category: "Photos",
+    description:
+      "Make a print-ready sheet of passport size photos on A4 or 4x6 paper, ready to print at home or in a shop.",
+    href: `${TOOLS_ORIGIN}/passport-photo-sheet.html`,
+  },
+  {
+    name: "Typing Test",
+    category: "Practice",
+    description:
+      "Check your typing speed and accuracy in a 1, 2 or 5 minute English typing test.",
+    href: `${TOOLS_ORIGIN}/typing-test.html`,
+  },
+  {
+    name: "Age Calculator",
+    category: "Calculators",
+    description:
+      "Calculate your exact age in years, months and days, and check age eligibility for government exams.",
+    href: `${TOOLS_ORIGIN}/age-calculator.html`,
+  },
+  {
+    name: "Resume Builder",
+    category: "Jobs",
+    description:
+      "Build a clean, professional resume for fresher jobs and download it as a PDF in minutes.",
+    href: `${TOOLS_ORIGIN}/resume-builder.html`,
+  },
+  {
+    name: "Quotation Maker",
+    category: "Business",
+    description:
+      "Create a professional quotation or estimate with GST, discount and totals, and download it as a PDF.",
+    href: `${TOOLS_ORIGIN}/quotation-maker.html`,
+  },
+  {
+    name: "Background Remover",
+    category: "Photos",
+    description:
+      "Remove the background from any photo and add colours, gradients, design backgrounds or a photo frame. Download a transparent PNG.",
+    href: `${TOOLS_ORIGIN}/background-remover.html`,
+  },
+  {
+    name: "Object Remover",
+    category: "Photos",
+    description:
+      "Paint over any unwanted object or person in your photo and remove it, so the photo looks neat and clean.",
+    href: `${TOOLS_ORIGIN}/object-remover.html`,
+  },
+];
+
+export default function OurSoftware() {
+  return (
+    <div className="dz-software-page">
+      <section className="dz-software-hero">
+        <div className="container">
+          <p className="dz-software-kicker">Our Software</p>
+          <h1>Free online tools by Dezora</h1>
+          <p>
+            Simple tools we built for students, shops and offices. They run
+            free in your browser, work on mobile, and your files never leave
+            your phone or computer.
+          </p>
+        </div>
+      </section>
+      <section className="dz-software-grid-section">
+        <div className="container">
+          <div className="dz-software-grid">
+            {tools.map((tool) => (
+              <article className="dz-software-card" key={tool.name}>
+                <span className="dz-software-category">{tool.category}</span>
+                <h2>{tool.name}</h2>
+                <p>{tool.description}</p>
+                <a
+                  className="dz-software-button"
+                  href={tool.href}
+                  target="_blank"
+                  rel="noreferrer"
+                  aria-label={`Use the free ${tool.name} tool (opens in a new tab)`}
+                >
+                  Use Free Tool <span aria-hidden="true">→</span>
+                </a>
+              </article>
+            ))}
+          </div>
+          <p className="dz-software-note">
+            Need a tool or software built for your own business?{" "}
+            <a href="/services/software">See our custom software service</a> or{" "}
+            <a href="/contact">talk to us</a>.
+          </p>
+        </div>
+      </section>
+    </div>
+  );
+}
