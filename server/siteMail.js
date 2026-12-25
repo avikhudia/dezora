@@ -4,6 +4,12 @@ import nodemailer from "nodemailer";
 
 export const BUSINESS_EMAIL = "info@dezoratechnologies.com";
 
+// Har enquiry in dono email par jayegi
+export const ENQUIRY_RECIPIENTS = [
+  BUSINESS_EMAIL,
+  "dezoratechnologies@gmail.com",
+];
+
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
 const MAX_HITS = 8;
 const WINDOW_MS = 15 * 60 * 1000;
@@ -90,7 +96,7 @@ export async function sendSiteMail({ subject, text, replyTo }, transport) {
   const mailer = transport || buildTransportFromEnv();
   await mailer.sendMail({
     from: process.env.SMTP_FROM || process.env.SMTP_USER,
-    to: BUSINESS_EMAIL,
+    to: ENQUIRY_RECIPIENTS,
     replyTo,
     subject: oneLine(subject, 180),
     text,
@@ -136,6 +142,7 @@ export function createPublicMailRouter({ sendMail = sendSiteMail } = {}) {
       });
       return res.json({ ok: true });
     } catch (error) {
+      console.error("Enquiry email failed:", error);
       const status = error.status || 502;
       const message = status === 503
         ? `The form could not send email yet. Please write to ${BUSINESS_EMAIL}.`
@@ -165,6 +172,7 @@ export function createPublicMailRouter({ sendMail = sendSiteMail } = {}) {
       });
       return res.json({ ok: true });
     } catch (error) {
+      console.error("Newsletter email failed:", error);
       const status = error.status || 502;
       const message = status === 503
         ? `Subscriptions are not sending yet. Please write to ${BUSINESS_EMAIL}.`

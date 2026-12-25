@@ -38,14 +38,11 @@ function LogoSlider() {
          <div className="section-title text-center">
  
 
-  <h2>
+  <h3>
     Brands and Businesses <span>We Design and Build For</span>
-  </h2>
+  </h3>
 
-  <p>
-    Web development, digital marketing, branding and software work for
-    startups, educational institutions and growing businesses.
-  </p>
+  
 </div>
         
         <div className="logo-slider">

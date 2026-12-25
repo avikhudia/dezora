@@ -12,6 +12,7 @@
   padding-inline: clamp(16px, 3vw, 32px);
   position: relative;
   z-index: 2;
+  box-sizing: border-box;
 }
 
 .counter-bg {
@@ -69,9 +70,7 @@
 }
 
 .counter-heading h2 span {
- color: #8B9397;
-  -webkit-background-clip: text;
-  background-clip: text;
+  color: #8b9397;
 }
 
 .counter-heading p {
@@ -144,6 +143,7 @@
   border-radius: 999px;
   background: linear-gradient(90deg, #68df82, #0b0d10);
   opacity: 0.95;
+  z-index: 2;
 }
 
 .counter-shine {
@@ -161,10 +161,18 @@
   transform: rotate(18deg);
   animation: shineMove 5.5s linear infinite;
   pointer-events: none;
+  z-index: 0;
+}
+
+.counter-icon-wrap,
+.counter-number,
+.counter-title,
+.counter-text {
+  position: relative;
+  z-index: 1;
 }
 
 .counter-icon-wrap {
-  position: relative;
   width: 62px;
   height: 62px;
   margin: 0 auto 14px;
@@ -201,6 +209,17 @@
   box-shadow:
     0 10px 20px rgba(11, 13, 16, 0.20),
     0 0 16px rgba(104, 223, 130, 0.16);
+  transition: transform 0.4s ease;
+}
+
+.counter-card:hover .counter-icon {
+  transform: scale(1.08) rotate(-4deg);
+}
+
+.counter-icon svg {
+  width: 25px;
+  height: 25px;
+  display: block;
 }
 
 .counter-number {
@@ -320,6 +339,11 @@
     font-size: 18px;
   }
 
+  .counter-icon svg {
+    width: 23px;
+    height: 23px;
+  }
+
   .counter-number {
     font-size: 1.85rem;
   }
@@ -330,5 +354,15 @@
 
   .counter-text {
     font-size: 13px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .counter-card,
+  .counter-bg-1,
+  .counter-bg-2,
+  .counter-shine,
+  .counter-icon-glow {
+    animation: none;
   }
 }

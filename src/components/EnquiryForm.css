@@ -15,6 +15,12 @@
   border-radius: 20px;
   box-shadow: 0 16px 40px rgba(11, 13, 16, 0.06);
   font-family: Inter, sans-serif;
+  animation: dzEnquiryIn 0.6s ease both;
+}
+
+@keyframes dzEnquiryIn {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
 }
 
 .dz-enquiry-kicker {
@@ -34,16 +40,185 @@
   color: #0b0d10;
 }
 
-.dz-enquiry-copy p:last-child {
+.dz-enquiry-copy > p:last-of-type {
   margin: 0;
   color: #5c6770;
   line-height: 1.6;
+}
+
+.dz-enquiry-orbit {
+  position: relative;
+  width: 250px;
+  height: 250px;
+  max-width: 100%;
+  margin: 26px auto 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.dz-enquiry-ring {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  border-radius: 50%;
+  border: 1px solid rgba(15, 18, 22, 0.10);
+  pointer-events: none;
+}
+
+.dz-enquiry-ring-outer {
+  width: 196px;
+  height: 196px;
+  margin: -98px 0 0 -98px;
+  border-style: dashed;
+  animation: dzEnquirySpin 28s linear infinite;
+}
+
+.dz-enquiry-ring-inner {
+  width: 146px;
+  height: 146px;
+  margin: -73px 0 0 -73px;
+  animation: dzEnquirySpinReverse 22s linear infinite;
+}
+
+.dz-enquiry-dot-track {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 196px;
+  height: 196px;
+  margin: -98px 0 0 -98px;
+  border-radius: 50%;
+  pointer-events: none;
+  animation: dzEnquirySpin 9s linear infinite;
+}
+
+.dz-enquiry-orbit-dot {
+  position: absolute;
+  top: -4px;
+  left: 50%;
+  width: 9px;
+  height: 9px;
+  margin-left: -4.5px;
+  border-radius: 50%;
+  background: #0b0d10;
+  box-shadow: 0 0 0 5px rgba(15, 18, 22, 0.06);
+}
+
+.dz-enquiry-orbit:hover .dz-enquiry-dot-track,
+.dz-enquiry-orbit:hover .dz-enquiry-ring-outer,
+.dz-enquiry-orbit:hover .dz-enquiry-ring-inner {
+  animation-play-state: paused;
+}
+
+.dz-enquiry-orbit-center {
+  position: relative;
+  z-index: 4;
+  width: 118px;
+  height: 118px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  border-radius: 50%;
+  color: #ffffff;
+  background: linear-gradient(145deg, #202429, #080a0d);
+  box-shadow: 0 18px 40px rgba(15, 18, 22, 0.16);
+  animation: dzEnquiryCoreFloat 6s ease-in-out infinite;
+}
+
+.dz-enquiry-live-dot {
+  width: 8px;
+  height: 8px;
+  margin-bottom: 8px;
+  border-radius: 50%;
+  background: #75e98b;
+  box-shadow: 0 0 0 5px rgba(117, 233, 139, 0.10);
+  animation: dzEnquiryPulse 2.2s ease-in-out infinite;
+}
+
+.dz-enquiry-orbit-center strong {
+  font-size: 13px;
+  line-height: 1.45;
+  font-weight: 600;
+}
+
+.dz-enquiry-pill {
+  position: absolute;
+  z-index: 5;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 11px;
+  border-radius: 999px;
+  color: #202327;
+  background: #ffffff;
+  border: 1px solid rgba(15, 18, 22, 0.08);
+  box-shadow: 0 8px 18px rgba(25, 30, 35, 0.07);
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.dz-enquiry-pill i {
+  color: #747c81;
+}
+
+.dz-enquiry-pill-webdev {
+  top: 14px;
+  left: 0;
+  animation: dzEnquiryFloat 6s ease-in-out infinite;
+}
+
+.dz-enquiry-pill-seo {
+  top: 42px;
+  right: 0;
+  animation: dzEnquiryFloat 6s ease-in-out infinite 0.5s;
+}
+
+.dz-enquiry-pill-branding {
+  bottom: 34px;
+  left: 0;
+  animation: dzEnquiryFloat 6s ease-in-out infinite 0.8s;
+}
+
+.dz-enquiry-pill-marketing {
+  right: 4px;
+  bottom: 8px;
+  animation: dzEnquiryFloat 6s ease-in-out infinite 1s;
+}
+
+@keyframes dzEnquirySpin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+@keyframes dzEnquirySpinReverse {
+  from { transform: rotate(360deg); }
+  to { transform: rotate(0deg); }
+}
+
+@keyframes dzEnquiryFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+
+@keyframes dzEnquiryCoreFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-4px); }
+}
+
+@keyframes dzEnquiryPulse {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(0.86); opacity: 0.7; }
 }
 
 .dz-enquiry-fields {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 14px;
+  align-content: start;
 }
 
 .dz-enquiry-fields label {
@@ -65,15 +240,42 @@
 }
 
 .dz-enquiry-fields input,
+.dz-enquiry-fields select,
 .dz-enquiry-fields textarea {
   width: 100%;
   border: 1px solid rgba(15, 18, 22, 0.16);
   border-radius: 10px;
-  padding: 12px 12px;
+  padding: 12px;
   font: inherit;
   font-weight: 500;
   color: #171a1d;
   background: #f7f8f7;
+  outline: none;
+  transition: border-color 0.25s ease, background 0.25s ease, box-shadow 0.25s ease;
+}
+
+.dz-enquiry-fields input:focus,
+.dz-enquiry-fields select:focus,
+.dz-enquiry-fields textarea:focus {
+  background: #ffffff;
+  border-color: rgba(15, 18, 22, 0.32);
+  box-shadow: 0 8px 20px rgba(25, 30, 35, 0.06);
+}
+
+.dz-enquiry-fields select {
+  appearance: none;
+  -webkit-appearance: none;
+  padding-right: 40px;
+  color: #6f777c;
+  cursor: pointer;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5 6 6.5 11 1.5' fill='none' stroke='%23555c61' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+}
+
+.dz-enquiry-fields select.is-filled {
+  color: #171a1d;
+  font-weight: 600;
 }
 
 .dz-enquiry-fields textarea {
@@ -91,6 +293,13 @@
   font-weight: 700;
   padding: 12px 22px;
   cursor: pointer;
+  box-shadow: 0 12px 28px rgba(15, 18, 22, 0.14);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, opacity 0.25s ease;
+}
+
+.dz-enquiry-fields button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 34px rgba(15, 18, 22, 0.18);
 }
 
 .dz-enquiry-fields button:disabled {
@@ -102,16 +311,23 @@
 .dz-enquiry-success {
   grid-column: 1 / -1;
   margin: 0;
+  padding: 12px 14px;
+  border-radius: 10px;
   font-size: 14px;
+  font-weight: 600;
   line-height: 1.5;
 }
 
 .dz-enquiry-error {
   color: #b42318;
+  background: rgba(255, 245, 245, 0.95);
+  border: 1px solid rgba(205, 60, 60, 0.25);
 }
 
 .dz-enquiry-success {
   color: #067647;
+  background: rgba(94, 205, 118, 0.08);
+  border: 1px solid rgba(54, 150, 80, 0.18);
 }
 
 .dz-enquiry-honeypot {
@@ -130,5 +346,16 @@
 
   .dz-enquiry-card {
     padding: 22px 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .dz-enquiry-card,
+  .dz-enquiry-ring,
+  .dz-enquiry-dot-track,
+  .dz-enquiry-orbit-center,
+  .dz-enquiry-pill,
+  .dz-enquiry-live-dot {
+    animation: none !important;
   }
 }

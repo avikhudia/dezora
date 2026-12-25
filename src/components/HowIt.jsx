@@ -47,7 +47,7 @@ const HowIt = () => {
 
               <div className="dz-core">
                 <div className="dz-core-inner">
-                  <span>DX</span>
+                  <span>Dezora</span>
                 </div>
               </div>
 

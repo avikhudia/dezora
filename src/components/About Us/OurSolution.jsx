@@ -48,8 +48,8 @@ const DztSuccessSection = () => {
 
             <div className="dzt-center-core">
               <div className="dzt-core-ring"></div>
-              <div className="dzt-core-logo">DZ</div>
-              <small>CREATE • GROW</small>
+              <div className="dzt-core-logo">Dezora</div>
+              
             </div>
 
             <div className="dzt-service-chip dzt-chip-1">
@@ -153,7 +153,7 @@ const DztSuccessSection = () => {
         </div>
 
         <div className="dzt-side-badge">
-          <strong>5+</strong>
+          <strong>7+</strong>
 
           <span>
             Years of

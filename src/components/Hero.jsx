@@ -83,47 +83,47 @@ const Hero = () => {
         </div>
       </section>
 
-      <section className="portfolio-section">
-        <div className="container">
-          <h2 className="visually-hidden">Featured client projects</h2>
-          <div className="portfolio-grid">
-            {projects.slice(0, 4).map((project) => (
-              <div
-                className="project-card"
-                key={project.id}
-              >
-                <img
-                  src={project.image}
-                  alt={`${project.title} ${project.category} project by Dezora Technologies`}
-                  className="project-image"
-                  width="1122"
-                  height="1402"
-                  loading="lazy"
-                  decoding="async"
-                />
-
-                <div className="project-name">
-                  <h3>{project.title}</h3>
-                </div>
-
-                <div className="project-overlay">
-                  <span className="category">{project.category}</span>
-                  <p className="project-overlay-title">{project.title}</p>
-                  <p>{project.description}</p>
-                  <Link to={project.link} aria-label={`View ${project.title} ${project.category} service`}>
-                    View service <span>→</span>
-                  </Link>
-                </div>
-              </div>
-            ))}
+     <section className="portfolio-section">
+  <div className="container">
+    <h2 className="visually-hidden">Featured client projects</h2>
+    <div className="portfolio-grid">
+      {projects.slice(0, 4).map((project) => (
+        <a
+          className="project-card"
+          key={project.id}
+          href={project.link}
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label={`View ${project.title} ${project.category}`}
+        >
+          <img
+            src={project.image}
+            alt={`${project.title} ${project.category} project by Dezora Technologies`}
+            className="project-image"
+            width="1122"
+            height="1402"
+            loading="lazy"
+            decoding="async"
+          />
+          <div className="project-name">
+            <h3>{project.title}</h3>
           </div>
-          <div className="portfolio-more">
-            <Link to="/projects" className="portfolio-more-btn">
-              View More Projects <span aria-hidden="true">→</span>
-            </Link>
+          <div className="project-overlay">
+            <span className="category">{project.category}</span>
+            <p className="project-overlay-title">{project.title}</p>
+            <p>{project.description}</p>
+            <span>View service →</span>
           </div>
-        </div>
-      </section>
+        </a>
+      ))}
+    </div>
+    <div className="portfolio-more">
+      <Link to="/projects" className="portfolio-more-btn">
+        View More Projects <span aria-hidden="true">→</span>
+      </Link>
+    </div>
+  </div>
+</section>
     </>
   );
 };

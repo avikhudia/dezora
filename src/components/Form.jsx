@@ -1,7 +1,34 @@
-import React, { useState } from 'react';
+import React, { useState } from "react";
 import { trackLead } from "../analytics";
 import "./Form.css";
-import "./EnquiryForm.css";
+
+const SERVICES = [
+  "Website Development",
+  "Web Design",
+  "UI/UX Design",
+  "Software Development",
+  "App Development",
+  "SEO Services",
+  "Google Ads",
+  "Social Media Marketing",
+  "Graphic Design",
+  "Video Editing",
+  "Branding",
+];
+
+const COURSES = [
+  "Basic Computer",
+  "Web Development",
+  "Digital Marketing",
+  "Graphic Design",
+  "Video Editing",
+  "UI/UX Designing",
+  "App Development",
+  "Typing Course",
+  "MS Office",
+  "Advanced Excel",
+  "AI Tools",
+];
 
 const Form = () => {
   const [formData, setFormData] = useState({
@@ -11,9 +38,8 @@ const Form = () => {
     company: "",
     message: "",
   });
-
-  const [selectedServices, setSelectedServices] = useState([]);
-  const [selectedCourses, setSelectedCourses] = useState([]);
+  const [selectedService, setSelectedService] = useState("");
+  const [selectedCourse, setSelectedCourse] = useState("");
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [error, setError] = useState("");
@@ -24,44 +50,42 @@ const Form = () => {
     setFormData((prev) => ({ ...prev, [name]: value }));
   };
 
-  const toggleService = (service) => {
-    setSelectedServices((prev) =>
-      prev.includes(service)
-        ? prev.filter((item) => item !== service)
-        : [...prev, service]
-    );
-  };
-
-  const toggleCourse = (course) => {
-    setSelectedCourses((prev) =>
-      prev.includes(course)
-        ? prev.filter((item) => item !== course)
-        : [...prev, course]
-    );
-  };
-
   const handleSubmit = async (e) => {
     e.preventDefault();
     setError("");
+    setIsSubmitted(false);
+
+    if (!formData.name.trim()) {
+      setError("Enter your name.");
+      return;
+    }
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(formData.email.trim())) {
       setError("Enter a valid email address.");
       return;
     }
-    setIsSubmitting(true);
+    if (!selectedService && !selectedCourse) {
+      setError("Select a service or a training course.");
+      return;
+    }
+    if (!formData.message.trim()) {
+      setError("Enter your message.");
+      return;
+    }
 
+    setIsSubmitting(true);
     try {
       const response = await fetch("/api/inquiries", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
           kind: "contact",
-          name: formData.name,
-          email: formData.email,
-          phone: formData.phone,
-          company: formData.company,
-          message: formData.message,
-          services: selectedServices,
-          courses: selectedCourses,
+          name: formData.name.trim(),
+          email: formData.email.trim(),
+          phone: formData.phone.trim(),
+          company: formData.company.trim(),
+          message: formData.message.trim(),
+          services: selectedService ? [selectedService] : [],
+          courses: selectedCourse ? [selectedCourse] : [],
           website: honeypot,
         }),
       });
@@ -69,8 +93,11 @@ const Form = () => {
       if (!response.ok) throw new Error(data.error || "The message could not be sent.");
       trackLead("contact");
       setIsSubmitted(true);
+      setFormData({ name: "", email: "", phone: "", company: "", message: "" });
+      setSelectedService("");
+      setSelectedCourse("");
     } catch (requestError) {
-      setError(requestError.message);
+      setError(requestError.message || "The message could not be sent. Please try again.");
     } finally {
       setIsSubmitting(false);
     }
@@ -78,26 +105,19 @@ const Form = () => {
 
   return (
     <section className="dzform-section" id="contact-form">
-
-      {/* Decorative Background */}
       <div className="dzform-grid"></div>
       <div className="dzform-orb dzform-orb-one"></div>
       <div className="dzform-orb dzform-orb-two"></div>
 
       <div className="container position-relative">
         <div className="row g-4 g-xl-5 align-items-stretch">
-          {/* =================================================
-               LEFT CONTENT
-          ================================================== */}
           <div className="col-lg-5">
             <div className="dzform-intro">
-              {/* Kicker */}
               <div className="dzform-kicker">
                 <span className="dzform-kicker-line"></span>
                 CONTACT DEZORA TECHNOLOGIES
               </div>
 
-              {/* Heading */}
               <h2>
                 Let's Build Your
                 <span> Digital Success.</span>
@@ -109,15 +129,14 @@ const Form = () => {
                 our experts will help you grow your business.
               </p>
 
-              {/* =========================================
-                   AVAILABILITY VISUAL
-              ========================================== */}
-              <div className="dzform-availability">
-                {/* animated rings */}
+              <div className="dzform-availability" aria-hidden="true">
                 <div className="dzform-ring dzform-ring-one"></div>
                 <div className="dzform-ring dzform-ring-two"></div>
 
-                {/* center */}
+                <div className="dzform-dot-track">
+                  <span className="dzform-orbit-dot"></span>
+                </div>
+
                 <div className="dzform-availability-core p-2">
                   <span className="dzform-live-dot"></span>
                   <strong>
@@ -127,34 +146,28 @@ const Form = () => {
                   </strong>
                 </div>
 
-                {/* floating labels */}
                 <div className="dzform-float-tag dzform-tag-one">
                   <i className="bi bi-code-slash"></i>
                   Web Dev
                 </div>
-
                 <div className="dzform-float-tag dzform-tag-two">
                   <i className="bi bi-graph-up-arrow"></i>
                   SEO
                 </div>
-
                 <div className="dzform-float-tag dzform-tag-three">
                   <i className="bi bi-palette2"></i>
                   Branding
                 </div>
-
                 <div className="dzform-float-tag dzform-tag-four">
                   <i className="bi bi-megaphone"></i>
                   Marketing
                 </div>
               </div>
 
-              {/* Bottom Trust */}
               <div className="dzform-trust">
                 <div className="dzform-trust-icon">
                   <i className="bi bi-shield-check"></i>
                 </div>
-
                 <div>
                   <small>100% CONFIDENTIAL</small>
                   <strong>Secure consultation with no spam.</strong>
@@ -163,22 +176,16 @@ const Form = () => {
             </div>
           </div>
 
-          {/* =================================================
-               RIGHT FORM
-          ================================================== */}
           <div className="col-lg-7">
             <div className="dzform-card">
-              {/* Card Header */}
               <div className="dzform-card-header">
                 <div>
                   <span>CONTACT DEZORA TECHNOLOGIES</span>
                   <h3>Let's Discuss Your Project or Course.</h3>
                 </div>
-
                 <div className="dzform-header-mark">DZ</div>
               </div>
 
-              {/* FORM */}
               <form
                 className="dzform-main"
                 id="dezoraContactForm"
@@ -195,7 +202,7 @@ const Form = () => {
                   tabIndex={-1}
                   autoComplete="off"
                 />
-                {/* Name + Email */}
+
                 <div className="row g-3">
                   <div className="col-md-6">
                     <div className="dzform-field">
@@ -234,7 +241,6 @@ const Form = () => {
                   </div>
                 </div>
 
-                {/* Phone + Company */}
                 <div className="row g-3 mt-1">
                   <div className="col-md-6">
                     <div className="dzform-field">
@@ -271,114 +277,83 @@ const Form = () => {
                   </div>
                 </div>
 
-                {/* =====================================
-                     SERVICE SELECTION
-                ====================================== */}
-                <div className="dzform-group-block">
-                  <div className="dzform-group-title">
-                    <span>01</span>
-                    <div>
-                      <strong>Select Required Service</strong>
-                      <small>Choose one or more services</small>
+                {/* Service + Course half-half */}
+                <div className="dzform-select-row">
+                  <div className="dzform-group-block">
+                    <div className="dzform-group-title">
+                      <span>01</span>
+                      <div>
+                        <strong>Select Required Service</strong>
+                        <small>Choose the service you need</small>
+                      </div>
+                    </div>
+
+                    <div className="dzform-select-wrap">
+                      <select
+                        id="dzService"
+                        name="service"
+                        value={selectedService}
+                        onChange={(e) => setSelectedService(e.target.value)}
+                        className={selectedService ? "is-filled" : ""}
+                        aria-label="Select required service"
+                      >
+                        <option value="">Select a service</option>
+                        {SERVICES.map((service) => (
+                          <option key={service} value={service}>
+                            {service}
+                          </option>
+                        ))}
+                      </select>
+                      <span className="dzform-select-chevron" aria-hidden="true"></span>
                     </div>
                   </div>
 
-                  <div className="dzform-service-options">
-                    {[
-                      { label: "Website Development", icon: "bi-code-slash" },
-                      { label: "Web Design", icon: "bi-window" },
-                      { label: "UI/UX Design", icon: "bi-columns-gap" },
-                      { label: "Software Development", icon: "bi-window-stack" },
-                      { label: "App Development", icon: "bi-phone" },
-                      { label: "SEO Services", icon: "bi-search" },
-                      { label: "Google Ads", icon: "bi-badge-ad" },
-                      { label: "Social Media Marketing", icon: "bi-instagram" },
-                      { label: "Graphic Design", icon: "bi-palette2" },
-                      { label: "Video Editing", icon: "bi-camera-video" },
-                      { label: "Branding", icon: "bi-stars" },
-                    ].map((service) => (
-                      <label
-                        className="dzform-choice"
-                        key={service.label}
-                        onClick={(e) => {
-                          e.preventDefault();
-                          toggleService(service.label);
-                        }}
-                      >
-                        <input
-                          type="checkbox"
-                          name="services[]"
-                          value={service.label}
-                          checked={selectedServices.includes(service.label)}
-                          readOnly
-                        />
-                        <span>
-                          <i className={`bi ${service.icon}`}></i>
-                          {service.label}
-                        </span>
-                      </label>
-                    ))}
-                  </div>
-                </div>
+                  <div className="dzform-group-block">
+                    <div className="dzform-group-title">
+                      <span>02</span>
+                      <div>
+                        <strong>Select Training Course</strong>
+                        <small>Choose your preferred course (optional)</small>
+                      </div>
+                    </div>
 
-                {/* =====================================
-                     COURSE SELECTION
-                ====================================== */}
-                <div className="dzform-group-block">
-                  <div className="dzform-group-title">
-                    <span>02</span>
-                    <div>
-                      <strong>Select Training Course</strong>
-                      <small>Choose your preferred course</small>
+                    <div className="dzform-select-wrap">
+                      <select
+                        id="dzCourse"
+                        name="course"
+                        value={selectedCourse}
+                        onChange={(e) => setSelectedCourse(e.target.value)}
+                        className={selectedCourse ? "is-filled" : ""}
+                        aria-label="Select training course"
+                      >
+                        <option value="">No training course</option>
+                        {COURSES.map((course) => (
+                          <option key={course} value={course}>
+                            {course}
+                          </option>
+                        ))}
+                      </select>
+                      <span className="dzform-select-chevron" aria-hidden="true"></span>
                     </div>
                   </div>
-
-                  <div className="dzform-service-options">
-                    {[
-                      { label: "Basic Computer", icon: "bi-pc-display" },
-                      { label: "Web Development", icon: "bi-code-slash" },
-                      { label: "Digital Marketing", icon: "bi-graph-up-arrow" },
-                      { label: "Graphic Design", icon: "bi-palette2" },
-                      { label: "Video Editing", icon: "bi-camera-video" },
-                      { label: "UI/UX Designing", icon: "bi-columns-gap" },
-                      { label: "App Development", icon: "bi-phone" },
-                      { label: "Typing Course", icon: "bi-keyboard" },
-                      { label: "MS Office", icon: "bi-file-earmark-word" },
-                      { label: "Advanced Excel", icon: "bi-file-earmark-excel" },
-                      { label: "AI Tools", icon: "bi-cpu" },
-                    ].map((course) => (
-                      <label
-                        className="dzform-choice"
-                        key={course.label}
-                        onClick={(e) => {
-                          e.preventDefault();
-                          toggleCourse(course.label);
-                        }}
-                      >
-                        <input
-                          type="checkbox"
-                          name="courses[]"
-                          value={course.label}
-                          checked={selectedCourses.includes(course.label)}
-                          readOnly
-                        />
-                        <span>
-                          <i className={`bi ${course.icon}`}></i>
-                          {course.label}
-                        </span>
-                      </label>
-                    ))}
-                  </div>
                 </div>
 
-                {/* =====================================
-                     MESSAGE
-                ====================================== */}
+                {(selectedService || selectedCourse) && (
+                  <p className="dzform-selected-summary">
+                    Selected: <strong>{selectedService || "—"}</strong>
+                    {selectedCourse && (
+                      <>
+                        {" "}· Course: <strong>{selectedCourse}</strong>
+                      </>
+                    )}
+                  </p>
+                )}
+
                 <div className="dzform-message-field">
                   <textarea
                     id="dzMessage"
                     name="message"
-                    rows="5"
+                    rows="3"
                     value={formData.message}
                     onChange={handleInputChange}
                     placeholder=" "
@@ -392,9 +367,6 @@ const Form = () => {
                   </span>
                 </div>
 
-                {/* =====================================
-                     SUBMIT AREA
-                ====================================== */}
                 {error && (
                   <p className="dz-enquiry-error" role="alert">{error}</p>
                 )}
@@ -419,7 +391,6 @@ const Form = () => {
                   </button>
                 </div>
 
-                {/* Success Message */}
                 <div
                   className={`dzform-success ${isSubmitted ? "show" : ""}`}
                   id="dzFormSuccess"

@@ -34,7 +34,7 @@ const Before = () => {
                 }`}
                 onClick={() => setIsAfter(false)}
               >
-                Before
+                 After
               </button>
 
               <button
@@ -44,7 +44,8 @@ const Before = () => {
                 }`}
                 onClick={() => setIsAfter(true)}
               >
-                After
+                Before
+               
               </button>
             </div>
 
