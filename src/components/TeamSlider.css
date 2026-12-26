@@ -1,272 +1,339 @@
-.dz-team {
-  overflow: hidden;
-  padding: clamp(10px, 9vw, 12px) 0;
-  background: linear-gradient(180deg, #f5f6f3 0%, #ffffff 100%);
-  color: #0b0d10;
+.dz-team,
+.dz-team *,
+.dz-team *::before,
+.dz-team *::after {
+ box-sizing: border-box;
 }
 
-/* Section poori screen ki chaudai lega: aam .container 1200px par rok deta
-   tha, isliye peeche wale members sikude hue dikhte the */
+.dz-team {
+ overflow: hidden;
+ padding: clamp(20px, 6vw, 40px) 0 clamp(18px, 4vw, 28px);
+ background: linear-gradient(180deg, #f5f6f3 0%, #ffffff 100%);
+ color: #0b0d10;
+}
+
 .dz-team .container {
-  width: 100%;
-  max-width: none;
+ width: 100%;
+ max-width: none;
 }
 
 .dz-team-heading {
-  max-width: 760px;
-  margin: 0 auto 18px;
-  text-align: center;
+ max-width: 760px;
+ margin: 0 auto 18px;
+ padding: 0 20px;
+ text-align: center;
 }
 
 .dz-team-kicker {
-  margin: 0 0 10px;
-  color: #4f585d;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+ margin: 0 0 10px;
+ color: #4f585d;
+ font-size: 12px;
+ font-weight: 700;
+ letter-spacing: 0.14em;
+ text-transform: uppercase;
 }
 
 .dz-team-heading h2 {
-  margin: 0 0 14px;
-  font-size: clamp(1.9rem, 4vw, 3.2rem);
-  line-height: 1.08;
-  letter-spacing: -0.03em;
+ margin: 0 0 14px;
+ font-size: clamp(1.9rem, 4vw, 3.2rem);
+ line-height: 1.08;
+ letter-spacing: -0.03em;
 }
 
 .dz-team-heading p:last-child {
-  margin: 0;
-  color: #3f474c;
-  line-height: 1.75;
+ margin: 0;
+ color: #3f474c;
+ line-height: 1.75;
 }
 
 .dz-team-stage {
-  position: relative;
-  width: 100%;
-  height: clamp(350px, 56vw, 370px);
-  margin-top: 12px;
-  perspective: 1200px;
-  outline: none;
-  touch-action: pan-y;
+ position: relative;
+ width: 100%;
+ height: clamp(380px, 30vw, 410px);
+ margin-top: 12px;
+ perspective: 1200px;
+ outline: none;
+ touch-action: pan-y;
 }
 
 .dz-team-stage:focus-visible {
-  border-radius: 28px;
-  box-shadow: 0 0 0 3px rgba(11, 13, 16, 0.22);
+ border-radius: 28px;
+ box-shadow: 0 0 0 3px rgba(11, 13, 16, 0.22);
 }
 
 .dz-team-card {
-  /* Spacing chaudi rakhi hai taaki 13 ke 13 card (6 idhar, center, 6 udhar)
-     poori screen mein khule dikhen, peeche wale bhi saaf nazar aayein,
-     phir bhi koi card screen se kata na ho */
-  --spacing: clamp(46px, 6.2vw, 120px);
-  --scale-step: 0.04;
-  position: absolute;
-  top: 50%;
-  left: 50%;
-  display: flex;
-  width: clamp(230px, 26vw, 260px);
-  min-height: clamp(350px, 44vw, 370px);
-  flex-direction: column;
-  align-items: flex-start;
-  justify-content: flex-end;
-  gap: 4px;
-  padding: 22px;
-  overflow: hidden;
-  border: 1px solid rgba(11, 13, 16, 0.1);
-  border-radius: 28px;
-  background: #0b0d10;
-  color: #ffffff;
-  text-align: left;
-  /* Shadow sirf paas wale cards par, door walon par band (lag kam) */
-  box-shadow: none;
-  cursor: pointer;
-  opacity: calc(1 - var(--abs-offset) * 0.07);
-  transform:
-    translate3d(-50%, -50%, 0)
-    translateX(calc(var(--offset) * var(--spacing)))
-    translateZ(calc(var(--abs-offset) * -45px))
-    rotateY(calc(var(--offset) * -6deg))
-    scale(calc(1 - var(--abs-offset) * var(--scale-step)));
-  /* Shadow transition nahi: har slide par repaint ka bojh padta tha */
-  transition: transform 550ms cubic-bezier(0.22, 1, 0.36, 1), opacity 550ms ease;
+ --spacing: clamp(70px, 6vw, 88px);
+ --scale-step: 0.04;
+ position: absolute;
+ top: 50%;
+ left: 50%;
+ display: flex;
+ width: clamp(215px, 19vw, 250px);
+ height: clamp(340px, 26vw, 370px);
+ min-height: clamp(340px, 26vw, 370px);
+ flex-direction: column;
+ align-items: flex-start;
+ justify-content: flex-end;
+ gap: 4px;
+ padding: 22px;
+ overflow: hidden;
+ border: 1px solid rgba(11, 13, 16, 0.1);
+ border-radius: 28px;
+ background: #0b0d10;
+ color: #ffffff;
+ text-align: left;
+ box-shadow: none;
+ cursor: pointer;
+ opacity: calc(1 - var(--abs-offset) * 0.07);
+ transform:
+ translate3d(-50%, -50%, 0)
+ translateX(calc(var(--offset) * var(--spacing)))
+ translateZ(calc(var(--abs-offset) * -45px))
+ rotateY(calc(var(--offset) * -6deg))
+ scale(calc(1 - var(--abs-offset) * var(--scale-step)));
+ transition: transform 550ms cubic-bezier(0.22, 1, 0.36, 1), opacity 550ms ease;
 }
 
-/* GPU par sirf dikhne wale paas ke card rahenge */
 .dz-team-card.is-near {
-  will-change: transform;
-  box-shadow: 0 18px 42px rgba(11, 13, 16, 0.13);
+ will-change: transform;
+ box-shadow: 0 18px 42px rgba(11, 13, 16, 0.13);
 }
 
 .dz-team-card.is-active {
-  border-color: rgba(11, 13, 16, 0.22);
-  box-shadow: 0 30px 70px rgba(11, 13, 16, 0.2);
-  cursor: default;
+ border-color: rgba(11, 13, 16, 0.22);
+ box-shadow: 0 30px 70px rgba(11, 13, 16, 0.2);
+ cursor: default;
 }
 
 .dz-team-card:focus-visible {
-  outline: 3px solid rgba(11, 13, 16, 0.35);
-  outline-offset: 4px;
+ outline: 3px solid rgba(11, 13, 16, 0.35);
+ outline-offset: 4px;
 }
 
-/* Full-card image: photo poore card mein bhari rehti hai, circle nahi */
 .dz-team-avatar,
 .dz-team-photo {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  border-radius: inherit;
+ position: absolute;
+ inset: 0;
+ width: 100%;
+ height: 100%;
+ border-radius: inherit;
 }
 
-/* Neeche transparent dark gradient, taaki safed text image par saaf padha jaye */
 .dz-team-card::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  background: linear-gradient(
-    180deg,
-    rgba(11, 13, 16, 0) 42%,
-    rgba(11, 13, 16, 0.55) 68%,
-    rgba(11, 13, 16, 0.88) 100%
-  );
-  pointer-events: none;
+ content: "";
+ position: absolute;
+ inset: 0;
+ border-radius: inherit;
+ background: linear-gradient(
+ 180deg,
+ rgba(11, 13, 16, 0) 42%,
+ rgba(11, 13, 16, 0.55) 68%,
+ rgba(11, 13, 16, 0.88) 100%
+ );
+ pointer-events: none;
 }
 
 .dz-team-avatar {
-  display: grid;
-  place-items: center;
-  background:
-    radial-gradient(circle at 30% 25%, hsl(var(--hue) 70% 82%), transparent 55%),
-    linear-gradient(145deg, hsl(var(--hue) 45% 32%), #0b0d10);
-  color: #ffffff;
-  font-size: clamp(1.6rem, 3vw, 2.2rem);
-  font-weight: 800;
-  letter-spacing: 0.04em;
-  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.24), 0 18px 36px rgba(11, 13, 16, 0.2);
+ display: grid;
+ place-items: center;
+ background:
+ radial-gradient(circle at 30% 25%, hsl(var(--hue) 70% 82%), transparent 55%),
+ linear-gradient(145deg, hsl(var(--hue) 45% 32%), #0b0d10);
+ color: #ffffff;
+ font-size: clamp(1.6rem, 3vw, 2.2rem);
+ font-weight: 800;
+ letter-spacing: 0.04em;
+ box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.24), 0 18px 36px rgba(11, 13, 16, 0.2);
 }
 
 .dz-team-photo {
-  object-fit: cover;
+ object-fit: cover;
+ object-position: center top;
 }
 
-/* Text ke peeche transparent hissa. Blur sirf center card par hai,
-   side walon par band hai (13 card ka blur hi lag ki sabse badi wajah tha),
-   wahan background thoda gehra hai taaki text waisa hi saaf padha jaye */
 .dz-team-meta {
-  position: relative;
-  z-index: 1;
-  display: flex;
-  width: 100%;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
-  gap: 3px;
-  padding: 14px 16px;
-  border: 1px solid rgba(255, 255, 255, 0.18);
-  border-radius: 18px;
-  background: rgba(11, 13, 16, 0.55);
+ position: relative;
+ z-index: 1;
+ display: flex;
+ width: 100%;
+ flex-direction: column;
+ align-items: center;
+ text-align: center;
+ gap: 3px;
+ padding: 14px 16px;
+ border: 1px solid rgba(255, 255, 255, 0.18);
+ border-radius: 18px;
+ background: rgba(11, 13, 16, 0.55);
 }
 
 .dz-team-card.is-active .dz-team-meta {
-  background: rgba(11, 13, 16, 0.38);
-  -webkit-backdrop-filter: blur(10px);
-  backdrop-filter: blur(10px);
+ background: rgba(11, 13, 16, 0.38);
+ -webkit-backdrop-filter: blur(10px);
+ backdrop-filter: blur(10px);
 }
 
 .dz-team-name,
 .dz-team-role,
 .dz-team-focus {
-  color: #ffffff;
-  text-shadow: 0 1px 8px rgba(11, 13, 16, 0.45);
+ color: #ffffff;
+ text-shadow: 0 1px 8px rgba(11, 13, 16, 0.45);
 }
 
 .dz-team-name {
-  font-size: clamp(1.15rem, 2vw, 1.45rem);
-  font-weight: 800;
-  line-height: 1.2;
+ font-size: clamp(1.15rem, 2vw, 1.45rem);
+ font-weight: 800;
+ line-height: 1.2;
 }
 
 .dz-team-role {
-  color: #68df82;
-  font-size: 0.92rem;
-  font-weight: 700;
+ color: #68df82;
+ font-size: 0.92rem;
+ font-weight: 700;
 }
 
 .dz-team-focus {
-  max-width: 260px;
-  color: rgba(255, 255, 255, 0.85);
-  font-size: 0.9rem;
-  line-height: 1.5;
+ max-width: 260px;
+ color: rgba(255, 255, 255, 0.85);
+ font-size: 0.9rem;
+ line-height: 1.5;
 }
 
 .dz-team-controls {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 18px;
-  margin-top: 4px;
+ display: flex;
+ align-items: center;
+ justify-content: center;
+ gap: 18px;
+ margin-top: 4px;
+ padding: 0 20px;
 }
 
 .dz-team-controls button {
-  display: grid;
-  width: 48px;
-  height: 48px;
-  place-items: center;
-  border: 1px solid rgba(11, 13, 16, 0.16);
-  border-radius: 50%;
-  background: #0b0d10;
-  color: #ffffff;
-  font-size: 1.25rem;
-  cursor: pointer;
+ display: grid;
+ flex: 0 0 auto;
+ width: 48px;
+ height: 48px;
+ place-items: center;
+ border: 1px solid rgba(11, 13, 16, 0.16);
+ border-radius: 50%;
+ background: #0b0d10;
+ color: #ffffff;
+ font-size: 1.25rem;
+ cursor: pointer;
 }
 
 .dz-team-controls button:focus-visible {
-  outline: 3px solid rgba(11, 13, 16, 0.3);
-  outline-offset: 3px;
+ outline: 3px solid rgba(11, 13, 16, 0.3);
+ outline-offset: 3px;
 }
 
 .dz-team-controls p {
-  min-width: min(420px, 58vw);
-  margin: 0;
-  color: #3f474c;
-  font-size: 0.92rem;
-  font-weight: 600;
-  text-align: center;
+ min-width: min(420px, 58vw);
+ margin: 0;
+ color: #3f474c;
+ font-size: 0.92rem;
+ font-weight: 600;
+ text-align: center;
 }
 
+/* Large screen / LCD / LED: 1440px and above */
+@media (min-width: 1440px) {
+ .dz-team-stage {
+ height: clamp(430px, 26vw, 500px);
+ }
+
+ .dz-team-card {
+ --spacing: clamp(95px, 6vw, 128px);
+ width: clamp(260px, 16vw, 320px);
+ height: clamp(390px, 23vw, 455px);
+ min-height: clamp(390px, 23vw, 455px);
+ padding: 26px;
+ border-radius: 32px;
+ }
+
+ .dz-team-name {
+ font-size: 1.55rem;
+ }
+
+ .dz-team-focus {
+ max-width: 300px;
+ font-size: 0.98rem;
+ }
+}
+
+/* Tablet: 768px to 1023px */
+@media (min-width: 768px) and (max-width: 1023px) {
+ .dz-team-stage {
+ height: 335px;
+ }
+
+ .dz-team-card {
+ --spacing: clamp(60px, 5.6vw, 52px);
+ --scale-step: 0.045;
+ width: clamp(250px, 26vw, 260px);
+ height: 290px;
+ min-height: 270px;
+ padding: 20px;
+ border-radius: 26px;
+ }
+
+ .dz-team-name {
+ font-size: 1.2rem;
+ }
+
+ .dz-team-focus {
+ font-size: 0.86rem;
+ }
+}
+
+/* Mobile: 767px and below */
 @media (max-width: 767px) {
-  .dz-team-stage {
-    height: 500px;
-  }
+ .dz-team-stage {
+ height: 270px;
+ }
 
-  .dz-team-card {
-    /* Mobile par bhi 13 ke 13 card screen ke andar, kata koi na ho */
-    --spacing: clamp(16px, 4.9vw, 26px);
-    --scale-step: 0.055;
-    width: min(248px, 59vw);
-    min-height: 420px;
-    padding: 20px 18px;
-    border-radius: 24px;
-  }
+ .dz-team-card {
+ --spacing: clamp(25px, 4vw, 55px);
+ /* --scale-step: 0.055; */
+ width: min(228px, 45vw);
+ height: 260px;
+ min-height: 260px;
+ padding: 20px 18px;
+ border-radius: 24px;
+ }
 
-  .dz-team-controls {
-    gap: 10px;
-  }
+ .dz-team-controls {
+ gap: 10px;
+ }
 
-  .dz-team-controls p {
-    min-width: 0;
-    flex: 1;
-  }
+ .dz-team-controls p {
+ min-width: 0;
+ flex: 1;
+ }
+}
+
+/* Small mobile: 400px and below */
+@media (max-width: 400px) {
+ .dz-team-card {
+ --spacing: clamp(16px, 4vw, 20px);
+ width: min(240px, 64vw);
+ }
+
+ .dz-team-meta {
+ padding: 12px;
+ }
+
+ .dz-team-name {
+ font-size: 1.05rem;
+ }
+
+ .dz-team-role,
+ .dz-team-focus {
+ font-size: 0.84rem;
+ }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .dz-team-card {
-    transition: none;
-  }
+ .dz-team-card {
+ transition: none;
+ }
 }
-
-/* Our Team: wider cards/side width */
-.dz-team-card{width:clamp(240px,27vw,285px);--spacing:clamp(70px,9vw,150px)}
-@media(max-width:767px){.dz-team-card{width:min(225px,54vw);--spacing:clamp(24px,7vw,34px)}}
