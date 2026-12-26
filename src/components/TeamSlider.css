@@ -266,3 +266,7 @@
     transition: none;
   }
 }
+
+/* Our Team: wider cards/side width */
+.dz-team-card{width:clamp(290px,33vw,350px)}
+@media(max-width:767px){.dz-team-card{width:min(310px,80vw)}}

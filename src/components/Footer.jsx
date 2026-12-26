@@ -223,7 +223,7 @@ const Footer = () => {
                 className="dz-newsletter-input"
               />
               <button type="submit" className="dz-newsletter-btn" disabled={sending}>
-                {sending ? "Sending..." : "Subscribe"}
+                {sending ? "Sending..." : "Send"}
               </button>
             </form>
             {subscribeError && (

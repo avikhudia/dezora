@@ -1732,3 +1732,10 @@
   .founders-intro{position:static!important;margin-bottom:20px}
   .founders-box{margin-top:20px}
 }
+
+/* Founder + Co-Founder images side by side like laptop, smaller, never over text */
+@media(max-width:767px){
+  .founders-visual{flex-direction:row!important;align-items:flex-start}
+  .founder-person{flex:1 1 0;min-width:0}
+  .founder-person img{width:100%;height:auto;object-fit:cover;border-radius:14px}
+}
