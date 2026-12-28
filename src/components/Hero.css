@@ -715,3 +715,9 @@ body {
     grid-template-columns: 1fr;
   }
 }
+
+/* Hero contrast fix: white section, clear dark heading/paragraph */
+.hero-section{background:#ffffff !important}
+.hero-title{color:#0b0d10 !important;opacity:1 !important}
+.hero-desc{color:#333a42 !important;opacity:1 !important}
+.hero-tag{color:#0b0d10 !important;opacity:1 !important}

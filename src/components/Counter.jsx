@@ -16,7 +16,7 @@ const stats = [
     ),
   },
   {
-    number: "15",
+    number: "17",
     title: "Online Tools",
     text: "Useful tools for students, shops and offices, with no sign-up.",
     icon: (

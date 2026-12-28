@@ -103,6 +103,20 @@ const tools = [
     href: `${TOOLS_ORIGIN}/institute-micro-suite.html`,
   },
   {
+    name: "Presentation Maker",
+    category: "Presentations",
+    description:
+      "Type or speak your content and turn it into ready slides with themes, images, charts and fonts. Download as PPTX or PDF.",
+    href: `${TOOLS_ORIGIN}/presentation-maker.html`,
+  },
+  {
+    name: "Video Compressor",
+    category: "Video",
+    description:
+      "Compress any video to your target size, like 3 MB, right in your browser. Your file never leaves your phone or computer.",
+    href: `${TOOLS_ORIGIN}/video-compressor.html`,
+  },
+  {
     name: "Digital Product Pack",
     category: "Business",
     description:

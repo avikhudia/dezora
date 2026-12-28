@@ -204,7 +204,7 @@ const pages = {
  "/our-software": {
  title: "Our Software | Online Tools by Dezora Technologies",
  description:
- "Explore 15 online tools by Dezora Technologies, including PDF tools, QR codes, a local business growth pack, an institute micro-suite and a WhatsApp message pack.",
+ "Explore 17 online tools by Dezora Technologies, including PDF tools, QR codes, a local business growth pack, an institute micro-suite and a WhatsApp message pack.",
  softwareTools: true,
  },
  "/blog": {
@@ -477,6 +477,8 @@ export function resolvePageMeta(pathname) {
  ["Object Remover", "https://tools.dezoratechnologies.com/object-remover.html"],
  ["Local Business Growth Pack", "https://tools.dezoratechnologies.com/local-business-growth-pack.html"],
  ["Institute Micro-Suite", "https://tools.dezoratechnologies.com/institute-micro-suite.html"],
+ ["Presentation Maker", "https://tools.dezoratechnologies.com/presentation-maker.html"],
+    ["Video Compressor", "https://tools.dezoratechnologies.com/video-compressor.html"],
  ["Digital Product Pack", "https://tools.dezoratechnologies.com/digital-product-pack.html", "499"],
  ].map(([name, itemUrl, price = "0"], index) => ({
  "@type": "ListItem",

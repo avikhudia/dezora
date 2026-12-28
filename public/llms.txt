@@ -70,4 +70,6 @@ Dezora Technologies is a web development, digital marketing, and computer traini
 - Object Remover: https://tools.dezoratechnologies.com/object-remover.html
 - Local Business Growth Pack: https://tools.dezoratechnologies.com/local-business-growth-pack.html
 - Institute Micro-Suite: https://tools.dezoratechnologies.com/institute-micro-suite.html
+- Presentation Maker: https://tools.dezoratechnologies.com/presentation-maker.html
+- Video Compressor: https://tools.dezoratechnologies.com/video-compressor.html
 - Digital Product Pack (paid, Rs. 499 one-time): https://tools.dezoratechnologies.com/digital-product-pack.html
