@@ -204,7 +204,7 @@ const pages = {
  "/our-software": {
  title: "Our Software | Online Tools by Dezora Technologies",
  description:
- "Explore 20 online tools by Dezora Technologies, including PDF tools, QR codes, a local business growth pack, an institute micro-suite and a WhatsApp message pack.",
+ "Explore 21 online tools by Dezora Technologies, including PDF tools, QR codes, a local business growth pack, an institute micro-suite and a WhatsApp message pack.",
  softwareTools: true,
  },
  "/blog": {
@@ -476,6 +476,7 @@ export function resolvePageMeta(pathname) {
  ["Background Remover", "https://tools.dezoratechnologies.com/background-remover.html"],
  ["Object Remover", "https://tools.dezoratechnologies.com/object-remover.html"],
  ["Local Business Growth Pack", "https://tools.dezoratechnologies.com/local-business-growth-pack.html"],
+ ["Google Review & WhatsApp Follow-up", "https://tools.dezoratechnologies.com/review-whatsapp-followup.html"],
  ["Institute Micro-Suite", "https://tools.dezoratechnologies.com/institute-micro-suite.html"],
  ["Presentation Maker", "https://tools.dezoratechnologies.com/presentation-maker.html"],
     ["Video Compressor", "https://tools.dezoratechnologies.com/video-compressor.html"],
