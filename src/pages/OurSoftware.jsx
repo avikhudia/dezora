@@ -169,7 +169,7 @@ export default function OurSoftware() {
                 <div className="dz-software-head">
                   <img
                     className="dz-software-img"
-                    src={`${TOOLS_ORIGIN}/assets/tool-images/${tool.href.split("/").pop().replace(".html", ".webp")}?v=3`}
+                    src={`${TOOLS_ORIGIN}/assets/tool-images/${tool.href.split("/").pop().replace(".html", ".webp")}?v=4`}
                     alt={`${tool.name} preview`}
                     width="800"
                     height="800"
