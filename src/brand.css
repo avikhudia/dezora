@@ -96,3 +96,8 @@ a.dz-indtech-btn.dz-indtech-btn-light:hover {
 .btn:focus-visible {
   box-shadow: 0 0 0 0.2rem rgba(11, 13, 16, 0.16);
 }
+
+/* Poppins + crisp hover */
+html,body,button,input,select,textarea,a{font-family:"Poppins",sans-serif!important}
+body{-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+button:hover,a:hover{filter:none!important;text-shadow:none!important}
