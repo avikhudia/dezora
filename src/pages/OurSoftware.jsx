@@ -117,6 +117,27 @@ const tools = [
     href: `${TOOLS_ORIGIN}/video-compressor.html`,
   },
   {
+    name: "Invoice Maker",
+    category: "Business",
+    description:
+      "Make a GST invoice with CGST, SGST or IGST, discount and amount in words. Print or download as PDF, free.",
+    href: `${TOOLS_ORIGIN}/invoice-maker.html`,
+  },
+  {
+    name: "Marriage Biodata Maker",
+    category: "Documents",
+    description:
+      "Create a neat marriage biodata with photo, family and contact details in ready templates. Print or download as PDF.",
+    href: `${TOOLS_ORIGIN}/marriage-biodata-maker.html`,
+  },
+  {
+    name: "ID Card Maker",
+    category: "Documents",
+    description:
+      "Design front and back ID cards with photo and logo for school, office or institute. Download PNG or print.",
+    href: `${TOOLS_ORIGIN}/id-card-maker.html`,
+  },
+  {
     name: "Digital Product Pack",
     category: "Business",
     description:
