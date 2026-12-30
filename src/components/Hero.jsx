@@ -33,17 +33,17 @@ const Hero = () => {
                 <Link
                   to="/contact#contact-form"
                   className="hero-btn"
-                  data-cta="Get a Free Website Consultation"
+                  data-cta="Free Consultancy"
                 >
-                  <span className="text first">Get a Free Website Consultation</span>
-                  <span className="text second">Get a Free Website Consultation</span>
+                  <span className="text first">Free Consultancy</span>
+                  <span className="text second">Free Consultancy</span>
                 </Link>
 
                 <Link
                   to="/contact#contact-form"
                   className="hero-arrow"
-                  aria-label="Get a Free Website Consultation"
-                  data-cta="Get a Free Website Consultation"
+                  aria-label="Free Consultancy"
+                  data-cta="Free Consultancy"
                 >
                   <span className="icon first">
                     <FaArrowUpRightFromSquare />
@@ -58,17 +58,17 @@ const Hero = () => {
                 <Link
                   to="/courses"
                   className="hero-btn"
-                  data-cta="Explore Our Courses"
+                  data-cta="Explore Courses"
                 >
-                  <span className="text first">Explore Our Courses</span>
-                  <span className="text second">Explore Our Courses</span>
+                  <span className="text first">Explore Courses</span>
+                  <span className="text second">Explore Courses</span>
                 </Link>
 
                 <Link
                   to="/courses"
                   className="hero-arrow"
-                  aria-label="Explore Our Courses"
-                  data-cta="Explore Our Courses"
+                  aria-label="Explore Courses"
+                  data-cta="Explore Courses"
                 >
                   <span className="icon first">
                     <FaArrowUpRightFromSquare />
