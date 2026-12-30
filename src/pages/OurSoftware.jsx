@@ -96,6 +96,13 @@ const tools = [
     href: `${TOOLS_ORIGIN}/local-business-growth-pack.html`,
   },
   {
+    name: "Google Review and WhatsApp Follow-up",
+    category: "Business",
+    description:
+      "Send Google review requests, one polite reminder and festival messages to your customers on WhatsApp, one at a time. Your customer list stays on your device.",
+    href: `${TOOLS_ORIGIN}/review-whatsapp-followup.html`,
+  },
+  {
     name: "Institute Micro-Suite",
     category: "Education",
     description:
